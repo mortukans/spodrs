@@ -42,7 +42,7 @@ final class ScreensUITests: XCTestCase {
         shot(app, "04-Today")
         app.swipeUp(); sleep(1); shot(app, "04-Today-scrolled")
         app.swipeDown()
-        app.buttons.matching(NSPredicate(format: "label BEGINSWITH 'Šodien'")).firstMatch.tap()
+        app.buttons.matching(NSPredicate(format: "label BEGINSWITH 'Mazgāšanas indekss'")).firstMatch.tap()
         sleep(1); shot(app, "07-Day detail")
         app.buttons["Atpakaļ"].firstMatch.tap()
         sleep(1)
