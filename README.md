@@ -5,7 +5,7 @@ days) and "Where?" (car washes on a map, filtered by what suits the weather). La
 
 - `handoff/package/` — designer developer handoff v1.2 (source of truth: `docs/Spodrs-Spec-v1.2.md`, `TASKS.md`, screens).
 - `app/` — native SwiftUI app (iOS 17+), XcodeGen `project.yml`, generated on the CI runner.
-- `tools/osm/` — OpenStreetMap import → `app/Spodrs/Resources/locations.json` (340 car washes).
+- `tools/xlsx/import.py` — owner-checked list (Spodrs-Latvia-Checked.xlsx, 20 Dec 2026) → `app/Spodrs/Resources/locations.json` (403 car washes). `tools/osm/` is the earlier raw OSM import, kept for refreshes.
 
 ## On-phone phase (owner decision 2026-12-20)
 No server yet. The phone fetches Open-Meteo (forecast with `past_days=3` + pollen) and scores it with
