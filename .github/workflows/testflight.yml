@@ -1,0 +1,110 @@
+name: iOS → TestFlight
+
+# Manual only (private repo: macOS minutes count 10×). Runs the unit + UI tests, keeps the
+# screenshots, then builds a signed App Store IPA and uploads it to TestFlight.
+on:
+  workflow_dispatch:
+    inputs:
+      release_notes:
+        description: What to test (shown to testers)
+        required: false
+        default: ''
+      upload:
+        description: Upload to TestFlight (false = tests + screenshots only)
+        type: boolean
+        default: true
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ios-testflight
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: macos-26
+    timeout-minutes: 75
+    defaults:
+      run:
+        working-directory: app
+    env:
+      ASC_KEY_ID: ${{ secrets.ASC_KEY_ID }}
+      ASC_ISSUER_ID: ${{ secrets.ASC_ISSUER_ID }}
+      ASC_KEY_P8: ${{ secrets.ASC_KEY_P8 }}
+      APPLE_TEAM_ID: ${{ secrets.APPLE_TEAM_ID }}
+      DIST_CERT_P12: ${{ secrets.DIST_CERT_P12 }}
+      DIST_CERT_PASSWORD: ${{ secrets.DIST_CERT_PASSWORD }}
+      DIST_CERT_ID: RPL8T52MWC
+      BUILD_NUMBER: ${{ github.run_number }}
+      RELEASE_NOTES: ${{ inputs.release_notes }}
+      FASTLANE_SKIP_UPDATE_CHECK: '1'
+      LC_ALL: en_US.UTF-8
+      LANG: en_US.UTF-8
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Select Xcode
+        run: |
+          X=$(ls -d /Applications/Xcode_26*.app 2>/dev/null | sort -V | tail -1)
+          [ -z "$X" ] && X=$(ls -d /Applications/Xcode_*.app 2>/dev/null | sort -V | tail -1)
+          sudo xcode-select -s "$X"
+          xcodebuild -version
+
+      - name: Generate Xcode project
+        run: |
+          brew install xcodegen
+          xcodegen generate
+
+      - name: Unit + UI tests (keeps screenshots)
+        run: |
+          SIM=$(xcrun simctl list devices available | grep -E "iPhone 1[6-7] Pro \(" | head -1 | sed -E 's/.*\(([0-9A-F-]+)\).*/\1/')
+          [ -z "$SIM" ] && SIM=$(xcrun simctl list devices available | grep -E "iPhone" | head -1 | sed -E 's/.*\(([0-9A-F-]+)\).*/\1/')
+          set -o pipefail
+          xcodebuild test -project Spodrs.xcodeproj -scheme Spodrs -destination "id=$SIM" \
+            -resultBundlePath build/Tests.xcresult CODE_SIGNING_ALLOWED=NO | tail -150
+        continue-on-error: true
+        id: tests
+
+      - name: Export screenshots
+        if: always()
+        run: |
+          mkdir -p build/screens
+          xcrun xcresulttool export attachments --path build/Tests.xcresult --output-path build/screens 2>/dev/null || true
+          ls build/screens | head -50
+
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: screens
+          path: app/build/screens
+          retention-days: 14
+          if-no-files-found: ignore
+
+      - name: Stop if tests failed
+        if: steps.tests.outcome == 'failure'
+        run: exit 1
+
+      - uses: ruby/setup-ruby@v1
+        if: inputs.upload
+        with:
+          ruby-version: '3.3'
+
+      - name: Build + upload to TestFlight
+        if: inputs.upload
+        run: |
+          for v in ASC_KEY_ID ASC_ISSUER_ID ASC_KEY_P8 APPLE_TEAM_ID DIST_CERT_P12 DIST_CERT_PASSWORD; do
+            if [ -z "${!v}" ]; then echo "::error::$v is empty"; exit 1; fi
+          done
+          gem install fastlane --no-document -q
+          fastlane ios beta
+
+      - uses: actions/upload-artifact@v4
+        if: always() && inputs.upload
+        with:
+          name: build-output
+          path: |
+            app/build/*.ipa
+            ~/Library/Logs/gym/*.log
+          retention-days: 7
+          if-no-files-found: ignore

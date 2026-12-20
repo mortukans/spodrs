@@ -1,0 +1,20 @@
+{
+  "sourceLanguage" : "lv",
+  "strings" : {
+    "NSLocationWhenInUseUsageDescription" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "We use your location for the local forecast and to find nearby car washes." } },
+        "lv" : { "stringUnit" : { "state" : "translated", "value" : "Atrašanās vietu izmantojam vietējai prognozei un tuvāko mazgātavu meklēšanai." } }
+      }
+    },
+    "CFBundleDisplayName" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Spodrs" } },
+        "lv" : { "stringUnit" : { "state" : "translated", "value" : "Spodrs" } }
+      }
+    }
+  },
+  "version" : "1.0"
+}

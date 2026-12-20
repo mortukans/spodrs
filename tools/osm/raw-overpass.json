@@ -1,0 +1,6751 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-20T19:24:10Z",
+    "timestamp_areas_base": "2026-12-20T17:32:21Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 292841095,
+  "lat": 56.9582211,
+  "lon": 24.2338332,
+  "tags": {
+    "addr:city": "Rīga",
+    "addr:country": "LV",
+    "addr:housenumber": "121A",
+    "addr:postcode": "LV-1021",
+    "addr:street": "Biķernieku iela",
+    "amenity": "car_wash",
+    "automated": "yes",
+    "brand": "Circle K",
+    "brand:wikidata": "Q3268010",
+    "brand:wikipedia": "en:Circle K",
+    "check_date": "2026-07-01",
+    "name": "Circle K",
+    "ref:LV:addr": "104572826",
+    "self_service": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 292895785,
+  "lat": 56.9372923,
+  "lon": 24.0478262,
+  "tags": {
+    "addr:city": "Rīga",
+    "addr:country": "LV",
+    "addr:housenumber": "88",
+    "addr:postcode": "LV-1046",
+    "addr:street": "Kalnciema iela",
+    "amenity": "car_wash",
+    "automated": "no",
+    "name": "Circle K",
+    "ref:LV:addr": "101120424"
+  }
+},
+{
+  "type": "node",
+  "id": 293854443,
+  "lat": 56.9427879,
+  "lon": 24.2299708,
+  "tags": {
+    "addr:city": "Rīga",
+    "addr:country": "LV",
+    "addr:housenumber": "164C",
+    "addr:postcode": "LV-1021",
+    "addr:street": "Augusta Deglava iela",
+    "amenity": "car_wash",
+    "automated": "yes",
+    "brand": "Circle K",
+    "brand:wikidata": "Q3268010",
+    "check_date": "2026-06-28",
+    "internet_access": "wlan",
+    "name": "Circle K",
+    "opening_hours": "24/7",
+    "ref:LV:addr": "105345402",
+    "self_service": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 293862734,
+  "lat": 56.9430531,
+  "lon": 24.2520338,
+  "tags": {
+    "addr:city": "Dreiliņi",
+    "addr:country": "LV",
+    "addr:district": "Ropažu novads",
+    "addr:housenumber": "166",
+    "addr:postcode": "LV-2130",
+    "addr:street": "Lubānas iela",
+    "addr:subdistrict": "Stopiņu pagasts",
+    "amenity": "car_wash",
+    "ref:LV:addr": "102786892"
+  }
+},
+{
+  "type": "node",
+  "id": 293884235,
+  "lat": 56.9478065,
+  "lon": 24.1335875,
+  "tags": {
+    "addr:city": "Rīga",
+    "addr:country": "LV",
+    "addr:housenumber": "78A",
+    "addr:postcode": "LV-1011",
+    "addr:street": "Lāčplēša iela",
+    "amenity": "car_wash",
+    "automated": "no",
+    "check_date": "2026-05-27",
+    "name": "Nemo Wash",
+    "ref:LV:addr": "105449642",
+    "self_service": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 304042319,
+  "lat": 56.9579828,
+  "lon": 24.1895806,
+  "tags": {
+    "addr:city": "Rīga",
+    "addr:country": "LV",
+    "addr:housenumber": "7",
+    "addr:postcode": "LV-1084",
+    "addr:street": "Gunāra Astras iela",
+    "amenity": "car_wash",
+    "automated": "no",
+    "name": "Viada",
+    "opening_hours": "24/7",
+    "ref:LV:addr": "101892658"
+  }
+},
+{
+  "type": "node",
+  "id": 316999011,
+  "lat": 56.9584057,
+  "lon": 24.0526994,
+  "tags": {
+    "addr:city": "Rīga",
+    "addr:country": "LV",
+    "addr:housenumber": "40",
+    "addr:postcode": "LV-1007",
+    "addr:street": "Dzirciema iela",
+    "amenity": "car_wash",
+    "automated": "yes",
+    "brand": "Circle K",
+    "brand:wikidata": "Q3268010",
+    "brand:wikipedia": "en:Circle K",
+    "name": "Circle K",
+    "ref:LV:addr": "101827367",
+    "self_service": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 370135913,
+  "lat": 56.9551641,
+  "lon": 23.6332555,
+  "tags": {
+    "addr:city": "Jūrmala",
+    "addr:country": "LV",
+    "addr:housenumber": "5",
+    "addr:postcode": "LV-2011",
+    "addr:street": "Staiceles iela",
+    "amenity": "car_wash",
+    "ref:LV:addr": "101739735"
+  }
+},
+{
+  "type": "node",
+  "id": 389640642,
+  "lat": 57.0790550,
+  "lon": 24.3179763,
+  "tags": {
+    "addr:city": "Ādaži",
+    "addr:country": "LV",
+    "addr:district": "Ādažu novads",
+    "addr:housenumber": "45",
+    "addr:postcode": "LV-2164",
+    "addr:street": "Rīgas gatve",
+    "amenity": "car_wash",
+    "name": "Indafa",
+    "ref:LV:addr": "101093626"
+  }
+},
+{
+  "type": "node",
+  "id": 418397458,
+  "lat": 56.5243400,
+  "lon": 27.3407348,
+  "tags": {
+    "addr:city": "Rēzekne",
+    "addr:country": "LV",
+    "addr:housenumber": "143B",
+    "addr:postcode": "LV-4604",
+    "addr:street": "Atbrīvošanas aleja",
+    "amenity": "car_wash",
+    "automated": "yes",
+    "brand": "Circle K",
+    "brand:wikidata": "Q3268010",
+    "check_date": "2025-01-10",
+    "name": "Circle K",
+    "ref:LV:addr": "105906211",
+    "self_service": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 450028527,
+  "lat": 57.2546512,
+  "lon": 24.4138580,
+  "tags": {
+    "addr:city": "Saulkrasti",
+    "addr:country": "LV",
+    "addr:district": "Saulkrastu novads",
+    "addr:housenumber": "94F",
+    "addr:postcode": "LV-2160",
+    "addr:street": "Rīgas iela",
+    "amenity": "car_wash",
+    "ref:LV:addr": "103674665"
+  }
+},
+{
+  "type": "node",
+  "id": 451789107,
+  "lat": 56.9476059,
+  "lon": 24.1365869,
+  "tags": {
+    "addr:city": "Rīga",
+    "addr:country": "LV",
+    "addr:housenumber": "8",
+    "addr:postcode": "LV-1009",
+    "addr:street": "Kurbada iela",
+    "amenity": "car_wash",
+    "automated": "yes",
+    "brand": "Circle K",
+    "brand:wikidata": "Q3268010",
+    "check_date": "2026-11-25",
+    "name": "Circle K",
+    "ref:LV:addr": "101846467",
+    "self_service": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 460001547,
+  "lat": 55.8746167,
+  "lon": 26.5450135,
+  "tags": {
+    "addr:city": "Daugavpils",
+    "addr:country": "LV",
+    "addr:housenumber": "28",
+    "addr:postcode": "LV-5404",
+    "addr:street": "Ventspils iela",
+    "amenity": "car_wash",
+    "brand": "Circle K",
+    "brand:wikidata": "Q3268010",
+    "brand:wikipedia": "en:Circle K",
+    "name": "Circle K",
+    "operator": "Circle K",
+    "ref:LV:addr": "102585240"
+  }
+},
+{
+  "type": "node",
+  "id": 484580127,
+  "lat": 56.9483856,
+  "lon": 24.1860591,
+  "tags": {
+    "addr:city": "Rīga",
+    "addr:country": "LV",
+    "addr:housenumber": "1",
+    "addr:postcode": "LV-1082",
+    "addr:street": "Dārzciema iela",
+    "amenity": "car_wash",
+    "automated": "no",
+    "check_date": "2025-05-08",
+    "name": "Forauto",
+    "opening_hours": "Mo-Su 08:00-22:00",
+    "ref:LV:addr": "105288805",
+    "self_service": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 511124508,
+  "lat": 57.4218439,
+  "lon": 25.9147921,
+  "tags": {
+    "addr:city": "Smiltene",
+    "addr:country": "LV",
+    "addr:district": "Smiltenes novads",
+    "addr:housenumber": "25",
+    "addr:postcode": "LV-4729",
+    "addr:street": "Dārza iela",
+    "amenity": "car_wash",
+    "name": "Sinhro C",
+    "ref:LV:addr": "101191687",
+    "shop": "car_repair"
+  }
+},
+{
+  "type": "node",
+  "id": 683174264,
+  "lat": 56.9702447,
+  "lon": 23.1686970,
+  "tags": {
+    "addr:city": "Tukums",
+    "addr:country": "LV",
+    "addr:district": "Tukuma novads",
+    "addr:housenumber": "30",
+    "addr:postcode": "LV-3101",
+    "addr:street": "Meža iela",
+    "amenity": "car_wash",
+    "automated": "yes",
+    "name": "Circle K",
+    "ref:LV:addr": "101211816",
+    "self_service": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 723169995,
+  "lat": 56.9309126,
+  "lon": 24.0135768,
+  "tags": {
+    "addr:city": "Rīga",
+    "addr:country": "LV",
+    "addr:housenumber": "180",
+    "addr:postcode": "LV-1046",
+    "addr:street": "Šampētera iela",
+    "amenity": "car_wash",
+    "ref:LV:addr": "101828143"
+  }
+},
+{
+  "type": "node",
+  "id": 815613089,
+  "lat": 57.2985380,
+  "lon": 25.3003819,
+  "tags": {
+    "addr:city": "Cēsis",
+    "addr:country": "LV",
+    "addr:district": "Cēsu novads",
+    "addr:housenumber": "91",
+    "addr:postcode": "LV-4101",
+    "addr:street": "Piebalgas iela",
+    "amenity": "car_wash",
+    "name": "Circle K",
+    "operator": "Circle K",
+    "ref:LV:addr": "101587400"
+  }
+},
+{
+  "type": "node",
+  "id": 817837147,
+  "lat": 57.3082013,
+  "lon": 25.2852205,
+  "tags": {
+    "addr:city": "Cēsis",
+    "addr:country": "LV",
+    "addr:district": "Cēsu novads",
+    "addr:housenumber": "1",
+    "addr:postcode": "LV-4101",
+    "addr:street": "Vilku iela",
+    "amenity": "car_wash",
+    "ref:LV:addr": "102296215"
+  }
+},
+{
+  "type": "node",
+  "id": 890849876,
+  "lat": 56.5332323,
+  "lon": 21.0573165,
+  "tags": {
+    "addr:city": "Liepāja",
+    "addr:country": "LV",
+    "addr:housenumber": "1",
+    "addr:postcode": "LV-3401",
+    "addr:street": "Cukura iela",
+    "amenity": "car_wash",
+    "ref:LV:addr": "101691746"
+  }
+},
+{
+  "type": "node",
+  "id": 892139366,
+  "lat": 56.9392325,
+  "lon": 24.2144092,
+  "tags": {
+    "addr:city": "Rīga",
+    "addr:country": "LV",
+    "addr:housenumber": "1B",
+    "addr:postcode": "LV-1021",
+    "addr:street": "Ulbrokas iela",
+    "amenity": "car_wash",
+    "ref:LV:addr": "106701257"
+  }
+},
+{
+  "type": "node",
+  "id": 897046205,
+  "lat": 56.5317176,
+  "lon": 21.0416355,
+  "tags": {
+    "addr:city": "Liepāja",
+    "addr:country": "LV",
+    "addr:housenumber": "117",
+    "addr:postcode": "LV-3401",
+    "addr:street": "Brīvības iela",
+    "amenity": "car_wash",
+    "ref:LV:addr": "102398283"
+  }
+},
+{
+  "type": "node",
+  "id": 908084019,
+  "lat": 56.9535105,
+  "lon": 23.9993811,
+  "tags": {
+    "addr:city": "Rīga",
+    "addr:country": "LV",
+    "addr:housenumber": "101A",
+    "addr:postcode": "LV-1069",
+    "addr:street": "Jūrmalas gatve",
+    "amenity": "car_wash",
+    "automated": "no",
+    "ref:LV:addr": "101839404",
+    "self_service": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 960104373,
+  "lat": 56.9291913,
+  "lon": 24.0187517,
+  "tags": {
+    "addr:city": "Rīga",
+    "addr:country": "LV",
+    "addr:housenumber": "94",
+    "addr:postcode": "LV-1046",
+    "addr:street": "Kārļa Ulmaņa gatve",
+    "amenity": "car_wash",
+    "automated": "no",
+    "name": "Enri",
+    "ref:LV:addr": "105869933",
+    "self_service": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 1016159054,
+  "lat": 56.9167940,
+  "lon": 24.0870496,
+  "tags": {
+    "addr:city": "Rīga",
+    "addr:country": "LV",
+    "addr:housenumber": "77",
+    "addr:postcode": "LV-1004",
+    "addr:street": "Vienības gatve",
+    "amenity": "car_wash",
+    "automated": "no",
+    "name": "Jabofa",
+    "opening_hours:signed": "no",
+    "ref:LV:addr": "102022127",
+    "self_service": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 1049633262,
+  "lat": 56.9116896,
+  "lon": 24.0953484,
+  "tags": {
+    "addr:city": "Rīga",
+    "addr:country": "LV",
+    "addr:housenumber": "33",
+    "addr:postcode": "LV-1058",
+    "addr:street": "Valdeķu iela",
+    "amenity": "car_wash",
+    "automated": "no",
+    "ref:LV:addr": "103357008",
+    "self_service": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 1051240816,
+  "lat": 56.9643947,
+  "lon": 23.6023700,
+  "tags": {
+    "addr:city": "Jūrmala",
+    "addr:country": "LV",
+    "addr:housenumber": "68",
+    "addr:postcode": "LV-2016",
+    "addr:street": "Talsu šoseja",
+    "amenity": "car_wash",
+    "automated": "no",
+    "check_date": "2022-06-29",
+    "name": "Automazgātuve",
+    "opening_hours": "Mo-Su 09:00-20:00",
+    "phone": "+37167740146",
+    "ref:LV:addr": "102486460",
+    "self_service": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 1086533823,
+  "lat": 56.9830895,
+  "lon": 24.1352678,
+  "tags": {
+    "addr:city": "Rīga",
+    "addr:country": "LV",
+    "addr:housenumber": "15A",
+    "addr:postcode": "LV-1005",
+    "addr:street": "Duntes iela",
+    "amenity": "car_wash",
+    "ref:LV:addr": "105705718"
+  }
+},
+{
+  "type": "node",
+  "id": 1215236349,
+  "lat": 56.9619549,
+  "lon": 24.1094040,
+  "tags": {
+    "addr:city": "Rīga",
+    "addr:country": "LV",
+    "addr:housenumber": "3",
+    "addr:postcode": "LV-1010",
+    "addr:street": "Ganu iela",
+    "amenity": "car_wash",
+    "name": "Tīrs Auto",
+    "ref:LV:addr": "101889362"
+  }
+},
+{
+  "type": "node",
+  "id": 1264225791,
+  "lat": 56.9618827,
+  "lon": 24.0356648,
+  "tags": {
+    "addr:city": "Rīga",
+    "addr:country": "LV",
+    "addr:housenumber": "15A",
+    "addr:postcode": "LV-1067",
+    "addr:street": "Kurzemes prospekts",
+    "amenity": "car_wash",
+    "automated": "no",
+    "name": "1un2",
+    "ref:LV:addr": "101921636",
+    "self_service": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 1300756561,
+  "lat": 56.8552613,
+  "lon": 24.3279068,
+  "tags": {
+    "addr:city": "Salaspils",
+    "addr:country": "LV",
+    "addr:district": "Salaspils novads",
+    "addr:housenumber": "10A",
+    "addr:postcode": "LV-2121",
+    "addr:street": "Celtnieku iela",
+    "amenity": "car_wash",
+    "ref:LV:addr": "105970541"
+  }
+},
+{
+  "type": "node",
+  "id": 1306016703,
+  "lat": 57.0015314,
+  "lon": 24.2852716,
+  "tags": {
+    "addr:city": "Berģi",
+    "addr:country": "LV",
+    "addr:district": "Ropažu novads",
+    "addr:housename": "Rīgas-Siguldas šoseja 2",
+    "addr:postcode": "LV-1024",
+    "addr:subdistrict": "Garkalnes pagasts",
+    "amenity": "car_wash",
+    "automated": "no",
+    "opening_hours": "Mo-Fr 08:30-21:00; Sa-Su 09:00-20:00",
+    "ref:LV:addr": "105597957",
+    "self_service": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 1307005073,
+  "lat": 56.9517702,
+  "lon": 24.1906991,
+  "tags": {
+    "addr:city": "Rīga",
+    "addr:country": "LV",
+    "addr:housenumber": "36",
+    "addr:postcode": "LV-1082",
+    "addr:street": "Pūces iela",
+    "amenity": "car_wash",
+    "name": "Pūce",
+    "opening_hours": "Mo-Sa 09:00-20:00",
+    "ref:LV:addr": "106746500"
+  }
+},
+{
+  "type": "node",
+  "id": 1388349953,
+  "lat": 56.8366314,
+  "lon": 24.4991181,
+  "tags": {
+    "addr:city": "Ikšķile",
+    "addr:country": "LV",
+    "addr:district": "Ogres novads",
+    "addr:housenumber": "1B",
+    "addr:postcode": "LV-5052",
+    "addr:street": "Melioratoru iela",
+    "amenity": "car_wash",
+    "automated": "no",
+    "name": "Rekords",
+    "opening_hours": "Mo-Su 09:00-18:00",
+    "ref:LV:addr": "102800947",
+    "self_service": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 1440675136,
+  "lat": 57.0401829,
+  "lon": 24.0875722,
+  "tags": {
+    "addr:city": "Rīga",
+    "addr:country": "LV",
+    "addr:housenumber": "23",
+    "addr:postcode": "LV-1015",
+    "addr:street": "Atlantijas iela",
+    "amenity": "car_wash",
+    "ref:LV:addr": "102637592"
+  }
+},
+{
+  "type": "node",
+  "id": 1596654592,
+  "lat": 56.9388604,
+  "lon": 24.2053144,
+  "tags": {
+    "addr:city": "Rīga",
+    "addr:country": "LV",
+    "addr:housenumber": "28",
+    "addr:postcode": "LV-1021",
+    "addr:street": "Brāļu Kaudzīšu iela",
+    "amenity": "car_wash",
+    "name": "S.O.S.",
+    "ref:LV:addr": "106701755"
+  }
+},
+{
+  "type": "node",
+  "id": 1642956540,
+  "lat": 56.9488913,
+  "lon": 24.1500972,
+  "tags": {
+    "addr:city": "Rīga",
+    "addr:country": "LV",
+    "addr:housenumber": "100",
+    "addr:postcode": "LV-1009",
+    "addr:street": "Matīsa iela",
+    "amenity": "car_wash",
+    "automated": "no",
+    "check_date": "2026-07-06",
+    "name": "Divi vienā",
+    "opening_hours": "24/7",
+    "operator": "Puto",
+    "ref:LV:addr": "101121065",
+    "self_service": "only"
+  }
+},
+{
+  "type": "node",
+  "id": 1643333295,
+  "lat": 56.9790780,
+  "lon": 24.1841407,
+  "tags": {
+    "addr:city": "Rīga",
+    "addr:country": "LV",
+    "addr:housenumber": "265",
+    "addr:postcode": "LV-1006",
+    "addr:street": "Brīvības gatve",
+    "amenity": "car_wash",
+    "automated": "yes",
+    "brand": "Circle K",
+    "brand:wikidata": "Q3268010",
+    "check_date": "2026-08-17",
+    "name": "Circle K",
+    "opening_hours": "24/7",
+    "ref:LV:addr": "101127051",
+    "self_service": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 1643581557,
+  "lat": 56.9974451,
+  "lon": 24.1164971,
+  "tags": {
+    "addr:city": "Rīga",
+    "addr:country": "LV",
+    "addr:housenumber": "3A",
+    "addr:postcode": "LV-1005",
+    "addr:street": "Tvaika iela",
+    "amenity": "car_wash",
+    "name": "LatHold",
+    "ref:LV:addr": "107024784"
+  }
+},
+{
+  "type": "node",
+  "id": 1643952574,
+  "lat": 56.9802076,
+  "lon": 24.1887148,
+  "tags": {
+    "addr:city": "Rīga",
+    "addr:country": "LV",
+    "addr:housenumber": "281A",
+    "addr:postcode": "LV-1006",
+    "addr:street": "Brīvības gatve",
+    "amenity": "car_wash",
+    "name": "Automazgātava Nr. 1",
+    "ref:LV:addr": "106687860"
+  }
+},
+{
+  "type": "node",
+  "id": 1721668229,
+  "lat": 56.9290988,
+  "lon": 24.0981451,
+  "tags": {
+    "addr:city": "Rīga",
+    "addr:country": "LV",
+    "addr:housenumber": "8",
+    "addr:postcode": "LV-1004",
+    "addr:street": "Bieķensalas iela",
+    "amenity": "car_wash",
+    "ref:LV:addr": "106615790"
+  }
+},
+{
+  "type": "node",
+  "id": 1765206208,
+  "lat": 57.5096675,
+  "lon": 22.3474741,
+  "tags": {
+    "addr:city": "Dundaga",
+    "addr:country": "LV",
+    "addr:district": "Talsu novads",
+    "addr:housenumber": "14A",
+    "addr:postcode": "LV-3270",
+    "addr:street": "Talsu iela",
+    "addr:subdistrict": "Dundagas pagasts",
+    "amenity": "car_wash",
+    "ref:LV:addr": "105398622"
+  }
+},
+{
+  "type": "node",
+  "id": 1772657480,
+  "lat": 56.9444821,
+  "lon": 24.1660854,
+  "tags": {
+    "addr:city": "Rīga",
+    "addr:country": "LV",
+    "addr:housenumber": "27",
+    "addr:postcode": "LV-1035",
+    "addr:street": "Vestienas iela",
+    "amenity": "car_wash",
+    "ref:LV:addr": "102021037"
+  }
+},
+{
+  "type": "node",
+  "id": 1779135553,
+  "lat": 56.7450328,
+  "lon": 24.7192892,
+  "tags": {
+    "addr:city": "Ķegums",
+    "addr:country": "LV",
+    "addr:district": "Ogres novads",
+    "addr:housenumber": "1A",
+    "addr:postcode": "LV-5020",
+    "addr:street": "Ķeguma prospekts",
+    "amenity": "car_wash",
+    "ref:LV:addr": "101376535"
+  }
+},
+{
+  "type": "node",
+  "id": 1926547643,
+  "lat": 56.8976723,
+  "lon": 24.2108594,
+  "tags": {
+    "addr:city": "Rīga",
+    "addr:country": "LV",
+    "addr:housenumber": "427B",
+    "addr:postcode": "LV-1063",
+    "addr:street": "Latgales iela",
+    "amenity": "car_wash",
+    "check_date": "2025-02-26",
+    "name": "1un2",
+    "ref:LV:addr": "104586998"
+  }
+},
+{
+  "type": "node",
+  "id": 1937188172,
+  "lat": 56.5435381,
+  "lon": 27.7117023,
+  "tags": {
+    "addr:city": "Ludza",
+    "addr:country": "LV",
+    "addr:district": "Ludzas novads",
+    "addr:housenumber": "68",
+    "addr:postcode": "LV-5701",
+    "addr:street": "Latgales iela",
+    "amenity": "car_wash",
+    "automated": "yes",
+    "name": "Blinnaja",
+    "ref:LV:addr": "103451711",
+    "self_service": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 1937210362,
+  "lat": 56.5427061,
+  "lon": 27.6991216,
+  "tags": {
+    "addr:city": "Ludza",
+    "addr:country": "LV",
+    "addr:district": "Ludzas novads",
+    "addr:housenumber": "2",
+    "addr:postcode": "LV-5701",
+    "addr:street": "Rūpniecības iela",
+    "amenity": "car_wash",
+    "ref:LV:addr": "101417536"
+  }
+},
+{
+  "type": "node",
+  "id": 1939991556,
+  "lat": 56.9244585,
+  "lon": 24.1882449,
+  "tags": {
+    "addr:city": "Rīga",
+    "addr:country": "LV",
+    "addr:housenumber": "6B",
+    "addr:postcode": "LV-1073",
+    "addr:street": "Krustpils iela",
+    "amenity": "car_wash",
+    "ref:LV:addr": "106827440"
+  }
+},
+{
+  "type": "node",
+  "id": 1960114714,
+  "lat": 56.9515307,
+  "lon": 24.0612389,
+  "tags": {
+    "addr:city": "Rīga",
+    "addr:country": "LV",
+    "addr:housenumber": "2",
+    "addr:postcode": "LV-1007",
+    "addr:street": "Jūrmalas gatve",
+    "amenity": "car_wash",
+    "automated": "no",
+    "check_date": "2025-09-19",
+    "name": "Enri",
+    "opening_hours": "Mo-Fr 08:00-22:00;Sa 09:00-21:00",
+    "ref:LV:addr": "101841056",
+    "roof:shape": "gabled",
+    "self_service": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 2015771849,
+  "lat": 56.9495934,
+  "lon": 24.0832454,
+  "tags": {
+    "addr:city": "Rīga",
+    "addr:country": "LV",
+    "addr:housenumber": "5",
+    "addr:postcode": "LV-1048",
+    "addr:street": "Āzenes iela",
+    "amenity": "car_wash",
+    "automated": "no",
+    "level": "0",
+    "ref:LV:addr": "103646941",
+    "self_service": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 2020025171,
+  "lat": 56.9706080,
+  "lon": 24.1563234,
+  "tags": {
+    "addr:city": "Rīga",
+    "addr:country": "LV",
+    "addr:housenumber": "195 k-5",
+    "addr:postcode": "LV-1039",
+    "addr:street": "Brīvības gatve",
+    "amenity": "car_wash",
+    "ref:LV:addr": "106690914"
+  }
+},
+{
+  "type": "node",
+  "id": 2022917091,
+  "lat": 56.8891535,
+  "lon": 24.1468103,
+  "tags": {
+    "addr:city": "Krustkalni",
+    "addr:country": "LV",
+    "addr:district": "Ķekavas novads",
+    "addr:housename": "Cerības",
+    "addr:postcode": "LV-2111",
+    "addr:subdistrict": "Ķekavas pagasts",
+    "amenity": "car_wash",
+    "ref:LV:addr": "106028400"
+  }
+},
+{
+  "type": "node",
+  "id": 2051204036,
+  "lat": 56.3520932,
+  "lon": 26.1794129,
+  "tags": {
+    "addr:city": "Līvāni",
+    "addr:country": "LV",
+    "addr:district": "Līvānu novads",
+    "addr:housenumber": "21",
+    "addr:postcode": "LV-5316",
+    "addr:street": "Dzelzceļa iela",
+    "amenity": "car_wash",
+    "ref:LV:addr": "102141138"
+  }
+},
+{
+  "type": "node",
+  "id": 2056118203,
+  "lat": 56.9642840,
+  "lon": 24.1508295,
+  "tags": {
+    "addr:city": "Rīga",
+    "addr:country": "LV",
+    "addr:housenumber": "7",
+    "addr:postcode": "LV-1012",
+    "addr:street": "Pērnavas iela",
+    "amenity": "car_wash",
+    "automated": "yes",
+    "brand": "Circle K",
+    "brand:wikidata": "Q3268010",
+    "check_date": "2026-10-06",
+    "name": "Circle K",
+    "ref:LV:addr": "101112400",
+    "self_service": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 2074470945,
+  "lat": 56.9285074,
+  "lon": 24.1017796,
+  "tags": {
+    "addr:city": "Rīga",
+    "addr:country": "LV",
+    "addr:housenumber": "28",
+    "addr:postcode": "LV-1004",
+    "addr:street": "Bieķensalas iela",
+    "amenity": "car_wash",
+    "automated": "no",
+    "name": "Sostaksi",
+    "ref:LV:addr": "106618103",
+    "self_service": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 2154763111,
+  "lat": 56.9401155,
+  "lon": 24.1836964,
+  "tags": {
+    "addr:city": "Rīga",
+    "addr:country": "LV",
+    "addr:housenumber": "69",
+    "addr:postcode": "LV-1073",
+    "addr:street": "Dārzciema iela",
+    "amenity": "car_wash",
+    "automated": "yes",
+    "name": "Viada",
+    "opening_hours": "24/7",
+    "ref:LV:addr": "102673908",
+    "self_service": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 2203511247,
+  "lat": 56.9494131,
+  "lon": 24.1813827,
+  "tags": {
+    "addr:city": "Rīga",
+    "addr:country": "LV",
+    "addr:housenumber": "82A",
+    "addr:postcode": "LV-1035",
+    "addr:street": "Augusta Deglava iela",
+    "amenity": "car_wash",
+    "automated": "no",
+    "check_date": "2025-05-08",
+    "name": "Genarts",
+    "opening_hours": "Mo-Fr 08:00-20:00; Sa-Su 09:00-20:00",
+    "ref:LV:addr": "106747166",
+    "self_service": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 2248184184,
+  "lat": 56.9021893,
+  "lon": 24.0910917,
+  "tags": {
+    "addr:city": "Rīga",
+    "addr:country": "LV",
+    "addr:housenumber": "25",
+    "addr:postcode": "LV-1058",
+    "addr:street": "Spulgas iela",
+    "amenity": "car_wash",
+    "ref:LV:addr": "106042532"
+  }
+},
+{
+  "type": "node",
+  "id": 2249638232,
+  "lat": 56.9556286,
+  "lon": 24.0971734,
+  "tags": {
+    "addr:city": "Rīga",
+    "addr:country": "LV",
+    "addr:housenumber": "1C",
+    "addr:postcode": "LV-1010",
+    "addr:street": "Eksporta iela",
+    "amenity": "car_wash",
+    "automated": "yes",
+    "brand": "Circle K",
+    "brand:wikidata": "Q3268010",
+    "brand:wikipedia": "en:Circle K",
+    "name": "Circle K",
+    "opening_hours": "24/7",
+    "ref:LV:addr": "104586916",
+    "self_service": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 2256104102,
+  "lat": 56.9629267,
+  "lon": 24.1506307,
+  "tags": {
+    "addr:city": "Rīga",
+    "addr:country": "LV",
+    "addr:housenumber": "24",
+    "addr:postcode": "LV-1012",
+    "addr:street": "Pērnavas iela",
+    "amenity": "car_wash",
+    "automated": "no",
+    "check_date": "2025-05-14",
+    "name": "Automazgātava",
+    "opening_hours": "Mo-Fr 08:00-20:00",
+    "ref:LV:addr": "101122307",
+    "self_service": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 2462537874,
+  "lat": 55.8989921,
+  "lon": 26.5243386,
+  "tags": {
+    "addr:city": "Daugavpils",
+    "addr:country": "LV",
+    "addr:housenumber": "17",
+    "addr:postcode": "LV-5422",
+    "addr:street": "Aveņu iela",
+    "amenity": "car_wash",
+    "opening_hours": "Mo-Su 09:00-18:00",
+    "phone": "+371 26840314",
+    "ref:LV:addr": "105140887"
+  }
+},
+{
+  "type": "node",
+  "id": 2553580174,
+  "lat": 56.5526845,
+  "lon": 21.0283757,
+  "tags": {
+    "addr:city": "Liepāja",
+    "addr:country": "LV",
+    "addr:housenumber": "33B",
+    "addr:postcode": "LV-3414",
+    "addr:street": "Ģenerāļa Baloža iela",
+    "amenity": "car_wash",
+    "name": "Kings",
+    "ref:LV:addr": "105237373"
+  }
+},
+{
+  "type": "node",
+  "id": 2657362731,
+  "lat": 57.4259352,
+  "lon": 27.0488017,
+  "tags": {
+    "addr:city": "Alūksne",
+    "addr:country": "LV",
+    "addr:district": "Alūksnes novads",
+    "addr:housenumber": "7",
+    "addr:postcode": "LV-4301",
+    "addr:street": "Dzirnavu iela",
+    "amenity": "car_wash",
+    "ref:LV:addr": "104204026"
+  }
+},
+{
+  "type": "node",
+  "id": 2912545019,
+  "lat": 56.9735241,
+  "lon": 24.0735924,
+  "tags": {
+    "addr:city": "Rīga",
+    "addr:country": "LV",
+    "addr:housenumber": "136A",
+    "addr:postcode": "LV-1007",
+    "addr:street": "Daugavgrīvas iela",
+    "amenity": "car_wash",
+    "automated": "yes",
+    "ref:LV:addr": "101825105",
+    "self_service": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 3797630848,
+  "lat": 57.2349261,
+  "lon": 22.5876901,
+  "tags": {
+    "addr:city": "Talsi",
+    "addr:country": "LV",
+    "addr:district": "Talsu novads",
+    "addr:housenumber": "5",
+    "addr:postcode": "LV-3201",
+    "addr:street": "Stendes iela",
+    "amenity": "car_wash",
+    "name": "AS Talsu Autotransports",
+    "ref:LV:addr": "102089992"
+  }
+},
+{
+  "type": "node",
+  "id": 3957028172,
+  "lat": 56.8820328,
+  "lon": 24.1505861,
+  "tags": {
+    "addr:city": "Baloži",
+    "addr:country": "LV",
+    "addr:district": "Ķekavas novads",
+    "addr:housenumber": "1C",
+    "addr:postcode": "LV-2128",
+    "addr:street": "Uzvaras prospekts",
+    "amenity": "car_wash",
+    "ref:LV:addr": "105006277"
+  }
+},
+{
+  "type": "node",
+  "id": 3999190308,
+  "lat": 56.9324270,
+  "lon": 24.1943654,
+  "tags": {
+    "addr:city": "Rīga",
+    "addr:country": "LV",
+    "addr:housenumber": "111 k-2",
+    "addr:postcode": "LV-1073",
+    "addr:street": "Lubānas iela",
+    "amenity": "car_wash",
+    "automated": "no",
+    "ref:LV:addr": "106748713",
+    "self_service": "only"
+  }
+},
+{
+  "type": "node",
+  "id": 4033014790,
+  "lat": 57.4343674,
+  "lon": 25.8964458,
+  "tags": {
+    "addr:city": "Smiltene",
+    "addr:country": "LV",
+    "addr:district": "Smiltenes novads",
+    "addr:housenumber": "1A",
+    "addr:postcode": "LV-4729",
+    "addr:street": "Rūpniecības iela",
+    "amenity": "car_wash",
+    "name": "Wash&Go",
+    "ref:LV:addr": "105969676"
+  }
+},
+{
+  "type": "node",
+  "id": 4061695594,
+  "lat": 56.9934622,
+  "lon": 24.1220427,
+  "tags": {
+    "addr:city": "Rīga",
+    "addr:country": "LV",
+    "addr:housenumber": "2A",
+    "addr:postcode": "LV-1005",
+    "addr:street": "Tvaika iela",
+    "amenity": "car_wash",
+    "automated": "yes",
+    "brand": "Circle K",
+    "brand:wikidata": "Q3268010",
+    "name": "Circle K",
+    "ref:LV:addr": "103366677"
+  }
+},
+{
+  "type": "node",
+  "id": 4132840635,
+  "lat": 56.9537144,
+  "lon": 24.0007920,
+  "tags": {
+    "addr:city": "Rīga",
+    "addr:country": "LV",
+    "addr:housenumber": "99A",
+    "addr:postcode": "LV-1069",
+    "addr:street": "Jūrmalas gatve",
+    "amenity": "car_wash",
+    "ref:LV:addr": "101839822"
+  }
+},
+{
+  "type": "node",
+  "id": 4141448667,
+  "lat": 55.8784829,
+  "lon": 26.5136829,
+  "tags": {
+    "addr:city": "Daugavpils",
+    "addr:country": "LV",
+    "addr:housenumber": "2",
+    "addr:postcode": "LV-5401",
+    "addr:street": "Balvu iela",
+    "amenity": "car_wash",
+    "automated": "no",
+    "opening_hours": "24/7",
+    "ref:LV:addr": "106522514",
+    "self_service": "only"
+  }
+},
+{
+  "type": "node",
+  "id": 4143002789,
+  "lat": 56.9615131,
+  "lon": 24.1967910,
+  "tags": {
+    "addr:city": "Rīga",
+    "addr:country": "LV",
+    "addr:housenumber": "1A",
+    "addr:postcode": "LV-1084",
+    "addr:street": "Gunāra Astras iela",
+    "amenity": "car_wash",
+    "automated": "no",
+    "name": "Auto Port",
+    "ref:LV:addr": "104643554",
+    "self_service": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 4159457997,
+  "lat": 56.9579253,
+  "lon": 24.1762475,
+  "tags": {
+    "addr:city": "Rīga",
+    "addr:country": "LV",
+    "addr:housenumber": "10",
+    "addr:postcode": "LV-1035",
+    "addr:street": "Nīcgales iela",
+    "amenity": "car_wash",
+    "automated": "yes",
+    "check_date": "2026-10-21",
+    "check_date:opening_hours": "2026-10-21",
+    "name": "Robot Wash",
+    "opening_hours": "24/7",
+    "ref:LV:addr": "101134233"
+  }
+},
+{
+  "type": "node",
+  "id": 4171863194,
+  "lat": 56.9585415,
+  "lon": 24.2045300,
+  "tags": {
+    "addr:city": "Rīga",
+    "addr:country": "LV",
+    "addr:housenumber": "72A",
+    "addr:postcode": "LV-1084",
+    "addr:street": "Lielvārdes iela",
+    "amenity": "car_wash",
+    "automated": "no",
+    "name": "Forauto",
+    "ref:LV:addr": "106701650",
+    "self_service": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 4366124995,
+  "lat": 56.9508130,
+  "lon": 24.1369957,
+  "tags": {
+    "addr:city": "Rīga",
+    "addr:country": "LV",
+    "addr:housenumber": "38C",
+    "addr:postcode": "LV-1009",
+    "addr:street": "Avotu iela",
+    "amenity": "car_wash",
+    "name": "greenwash",
+    "ref:LV:addr": "106774868"
+  }
+},
+{
+  "type": "node",
+  "id": 4385807590,
+  "lat": 56.9530355,
+  "lon": 24.1535451,
+  "tags": {
+    "addr:city": "Rīga",
+    "addr:country": "LV",
+    "addr:housenumber": "66",
+    "addr:postcode": "LV-1009",
+    "addr:street": "Pērnavas iela",
+    "amenity": "car_wash",
+    "automated": "no",
+    "check_date": "2026-03-04",
+    "name": "Avis Trans",
+    "opening_hours": "Mo-Sa 08:00-20:00",
+    "ref:LV:addr": "101122516",
+    "self_service": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 4511181289,
+  "lat": 56.4101675,
+  "lon": 24.1811931,
+  "tags": {
+    "addr:city": "Bauska",
+    "addr:country": "LV",
+    "addr:district": "Bauskas novads",
+    "addr:housenumber": "7",
+    "addr:postcode": "LV-3901",
+    "addr:street": "Rīgas iela",
+    "amenity": "car_wash",
+    "name": "Auto mazgātava",
+    "name:en": "\"Car wash\"",
+    "name:lv": "Auto mazgātava",
+    "ref:LV:addr": "101098772"
+  }
+},
+{
+  "type": "node",
+  "id": 4523439893,
+  "lat": 57.1756554,
+  "lon": 26.7464843,
+  "tags": {
+    "addr:city": "Gulbene",
+    "addr:country": "LV",
+    "addr:district": "Gulbenes novads",
+    "addr:housenumber": "66A",
+    "addr:postcode": "LV-4401",
+    "addr:street": "Brīvības iela",
+    "amenity": "car_wash",
+    "automated": "no",
+    "name": "EHRLE CarWash Gulbene",
+    "opening_hours": "24/7",
+    "operator": "EHRLE",
+    "payment:cash": "yes",
+    "payment:credit_cards": "yes",
+    "ref:LV:addr": "103750514",
+    "self_service": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 4646612489,
+  "lat": 56.9500458,
+  "lon": 24.2165497,
+  "tags": {
+    "addr:city": "Rīga",
+    "addr:country": "LV",
+    "addr:housenumber": "120G",
+    "addr:postcode": "LV-1021",
+    "addr:street": "Dzelzavas iela",
+    "amenity": "car_wash",
+    "automated": "no",
+    "name": "JXTS",
+    "opening_hours": "Mo-Fr 08:00-18:00",
+    "ref:LV:addr": "105676707",
+    "self_service": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 4705119890,
+  "lat": 56.6507400,
+  "lon": 23.7038082,
+  "tags": {
+    "addr:city": "Jelgava",
+    "addr:country": "LV",
+    "addr:housenumber": "1C",
+    "addr:postcode": "LV-3001",
+    "addr:street": "Māras iela",
+    "amenity": "car_wash",
+    "automated": "no",
+    "branch": "and Drive",
+    "brand": "Wash",
+    "brand:wikidata": "Q124568566",
+    "name": "Wash",
+    "name:en": "Car washing",
+    "name:lv": "Automazgātuve",
+    "opening_hours": "24/7",
+    "ref:LV:addr": "106621841",
+    "self_service": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 4862971821,
+  "lat": 57.4143735,
+  "lon": 27.0411377,
+  "tags": {
+    "addr:city": "Alūksne",
+    "addr:country": "LV",
+    "addr:district": "Alūksnes novads",
+    "addr:housenumber": "3B",
+    "addr:postcode": "LV-4301",
+    "addr:street": "Gulbenes iela",
+    "amenity": "car_wash",
+    "name": "Automazgātava",
+    "opening_hours": "24/7",
+    "ref:LV:addr": "106993226"
+  }
+},
+{
+  "type": "node",
+  "id": 4966908422,
+  "lat": 56.4056834,
+  "lon": 24.1967994,
+  "tags": {
+    "addr:city": "Bauska",
+    "addr:country": "LV",
+    "addr:district": "Bauskas novads",
+    "addr:housenumber": "10",
+    "addr:postcode": "LV-3901",
+    "addr:street": "Zaļā iela",
+    "amenity": "car_wash",
+    "automated": "yes",
+    "branch": "Bauska",
+    "brand": "Circle K",
+    "brand:wikidata": "Q3268010",
+    "name": "Circle K Bauska",
+    "operator": "Circle K",
+    "ref:LV:addr": "101103088",
+    "self_service": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 4974232276,
+  "lat": 56.9726794,
+  "lon": 24.1288119,
+  "tags": {
+    "addr:city": "Rīga",
+    "addr:country": "LV",
+    "addr:housenumber": "2",
+    "addr:postcode": "LV-1013",
+    "addr:street": "Zirņu iela",
+    "amenity": "car_wash",
+    "ref:LV:addr": "106159684",
+    "self_service": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 4993242838,
+  "lat": 56.6201662,
+  "lon": 23.2690094,
+  "tags": {
+    "addr:city": "Dobele",
+    "addr:country": "LV",
+    "addr:district": "Dobeles novads",
+    "addr:housenumber": "1A",
+    "addr:postcode": "LV-3701",
+    "addr:street": "Īles iela",
+    "amenity": "car_wash",
+    "opening_hours": "Mo-Fr 08:00-18:00, Su 09:00-17:00; Sa 09:00-15:00",
+    "operator": "SIA RE KA R",
+    "phone": "+37126755420",
+    "ref:LV:addr": "103427667",
+    "self_service": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 5003276345,
+  "lat": 56.9285649,
+  "lon": 24.0168559,
+  "tags": {
+    "addr:city": "Mārupe",
+    "addr:country": "LV",
+    "addr:district": "Mārupes novads",
+    "addr:housenumber": "127",
+    "addr:postcode": "LV-2167",
+    "addr:street": "Kārļa Ulmaņa gatve",
+    "amenity": "car_wash",
+    "automated": "no",
+    "name": "Ehrle CarWash",
+    "opening_hours": "24/7",
+    "payment:credit_cards": "yes",
+    "payment:debit_cards": "yes",
+    "ref:LV:addr": "103761375",
+    "self_service": "only"
+  }
+},
+{
+  "type": "node",
+  "id": 5044823634,
+  "lat": 56.5139419,
+  "lon": 21.0168527,
+  "tags": {
+    "addr:city": "Liepāja",
+    "addr:country": "LV",
+    "addr:housenumber": "3/5",
+    "addr:postcode": "LV-3401",
+    "addr:street": "Jaunā ostmala",
+    "amenity": "car_wash",
+    "name": "Bubbles Bay",
+    "ref:LV:addr": "104162281",
+    "self_service": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 5093461300,
+  "lat": 56.9262110,
+  "lon": 24.1612383,
+  "tags": {
+    "addr:city": "Rīga",
+    "addr:country": "LV",
+    "addr:housenumber": "78",
+    "addr:postcode": "LV-1019",
+    "addr:street": "Krasta iela",
+    "amenity": "car_wash",
+    "ref:LV:addr": "101843742"
+  }
+},
+{
+  "type": "node",
+  "id": 5257160157,
+  "lat": 56.9892769,
+  "lon": 24.2438399,
+  "tags": {
+    "addr:city": "Rīga",
+    "addr:country": "LV",
+    "addr:housenumber": "2C",
+    "addr:postcode": "LV-1024",
+    "addr:street": "Juglas iela",
+    "amenity": "car_wash",
+    "brand": "Circle K",
+    "brand:wikidata": "Q3268010",
+    "brand:wikipedia": "en:Circle K",
+    "check_date": "2026-07-14",
+    "name": "Circle K",
+    "ref:LV:addr": "101822751",
+    "self_service": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 5327938242,
+  "lat": 56.9518606,
+  "lon": 24.0574636,
+  "tags": {
+    "addr:city": "Rīga",
+    "addr:country": "LV",
+    "addr:housenumber": "3A",
+    "addr:postcode": "LV-1007",
+    "addr:street": "Jūrmalas gatve",
+    "amenity": "car_wash",
+    "automated": "no",
+    "name": "Biker toyz junior",
+    "ref:LV:addr": "101839654",
+    "self_service": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 5425525921,
+  "lat": 56.9706031,
+  "lon": 23.1560325,
+  "tags": {
+    "addr:city": "Tukums",
+    "addr:country": "LV",
+    "addr:district": "Tukuma novads",
+    "addr:housenumber": "17C",
+    "addr:postcode": "LV-3101",
+    "addr:street": "Raudas iela",
+    "amenity": "car_wash",
+    "automated": "no",
+    "name": "Ehrle",
+    "ref:LV:addr": "105027918",
+    "self_service": "only"
+  }
+},
+{
+  "type": "node",
+  "id": 5477544621,
+  "lat": 56.9853379,
+  "lon": 24.1336130,
+  "tags": {
+    "addr:city": "Rīga",
+    "addr:country": "LV",
+    "addr:floor": "1",
+    "addr:housenumber": "19A",
+    "addr:postcode": "LV-1005",
+    "addr:street": "Duntes iela",
+    "amenity": "car_wash",
+    "automated": "no",
+    "check_date": "2026-06-10",
+    "level": "0",
+    "name": "Wash & Drive",
+    "opening_hours": "24/7",
+    "operator": "Wash & Drive",
+    "payment:cash": "yes",
+    "payment:credit_cards": "yes",
+    "payment:debit_cards": "yes",
+    "ref:LV:addr": "105282136",
+    "self_service": "yes",
+    "website": "https://www.washanddrive.lv/"
+  }
+},
+{
+  "type": "node",
+  "id": 5819958964,
+  "lat": 56.6663493,
+  "lon": 23.7743697,
+  "tags": {
+    "addr:city": "Jelgava",
+    "addr:country": "LV",
+    "addr:housenumber": "32",
+    "addr:postcode": "LV-3004",
+    "addr:street": "Aviācijas iela",
+    "amenity": "car_wash",
+    "name": "Intransserviss",
+    "ref:LV:addr": "104885807"
+  }
+},
+{
+  "type": "node",
+  "id": 5882270044,
+  "lat": 56.8176011,
+  "lon": 24.5951549,
+  "tags": {
+    "addr:city": "Ogre",
+    "addr:country": "LV",
+    "addr:district": "Ogres novads",
+    "addr:housenumber": "14",
+    "addr:postcode": "LV-5001",
+    "addr:street": "Skolas iela",
+    "amenity": "car_wash",
+    "description": "Piedāvājam virsbūves un lukturu pulēšanu, kā arī apstrādi ar keramikas pārklājumu, salona ķīmisko tīrīšanu un logu apstrādi ar nano pārklājumu.Iztīrīsim Jūsu automašīnas salonu ļoti labā kvalitātē. Piesakiet savu auto, zvanot vai rakstot. Sarunāsim laik",
+    "email": "info@salonclean.lv",
+    "name": "SalonClean Ogre",
+    "opening_hours": "Mo-Su 09:00-20:00",
+    "payment:coins": "yes",
+    "payment:notes": "yes",
+    "phone": "+371 220 000 91",
+    "ref:LV:addr": "102809674",
+    "website": "https://www.salonclean.lv"
+  }
+},
+{
+  "type": "node",
+  "id": 6572705081,
+  "lat": 56.7808526,
+  "lon": 23.9347239,
+  "tags": {
+    "addr:city": "Olaine",
+    "addr:country": "LV",
+    "addr:district": "Olaines novads",
+    "addr:housenumber": "3",
+    "addr:postcode": "LV-2114",
+    "addr:street": "Stacijas iela",
+    "amenity": "car_wash",
+    "name": "Automazgātava",
+    "ref:LV:addr": "101273161"
+  }
+},
+{
+  "type": "node",
+  "id": 6584147490,
+  "lat": 56.9636326,
+  "lon": 24.1095836,
+  "tags": {
+    "addr:city": "Rīga",
+    "addr:country": "LV",
+    "addr:floor": "1",
+    "addr:housenumber": "2",
+    "addr:postcode": "LV-1045",
+    "addr:street": "Mihaila Tāla iela",
+    "amenity": "car_wash",
+    "brand": "Puto",
+    "check_date": "2025-06-06",
+    "fee": "yes",
+    "internet_access": "no",
+    "level": "0",
+    "name": "Puto",
+    "opening_hours": "24/7",
+    "payment:coins": "yes",
+    "payment:credit_cards": "no",
+    "payment:cryptocurrencies": "no",
+    "payment:debit_cards": "no",
+    "payment:electronic_purses": "no",
+    "payment:mobilly": "yes",
+    "ref:LV:addr": "106684260",
+    "self_service": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 6647093378,
+  "lat": 56.5164773,
+  "lon": 25.8560330,
+  "tags": {
+    "addr:city": "Jēkabpils",
+    "addr:country": "LV",
+    "addr:district": "Jēkabpils novads",
+    "addr:housenumber": "218G",
+    "addr:postcode": "LV-5202",
+    "addr:street": "Rīgas iela",
+    "amenity": "car_wash",
+    "automated": "yes",
+    "name": "Circle K",
+    "opening_hours": "24/7",
+    "ref:LV:addr": "104706765",
+    "self_service": "no",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 6765700358,
+  "lat": 56.9531345,
+  "lon": 24.2098134,
+  "tags": {
+    "addr:city": "Rīga",
+    "addr:country": "LV",
+    "addr:housenumber": "128",
+    "addr:postcode": "LV-1082",
+    "addr:street": "Lielvārdes iela",
+    "amenity": "car_wash",
+    "automated": "no",
+    "name": "CarWash Service",
+    "opening_hours": "24/7",
+    "ref:LV:addr": "106040826",
+    "self_service": "only"
+  }
+},
+{
+  "type": "node",
+  "id": 6788899015,
+  "lat": 56.9667321,
+  "lon": 23.7634331,
+  "tags": {
+    "addr:city": "Jūrmala",
+    "addr:country": "LV",
+    "addr:housenumber": "42A",
+    "addr:postcode": "LV-2015",
+    "addr:street": "Dubultu prospekts",
+    "amenity": "car_wash",
+    "automated": "yes",
+    "brand": "Circle K",
+    "brand:wikidata": "Q3268010",
+    "brand:wikipedia": "en:Circle K",
+    "name": "Circle K",
+    "operator": "Circle K",
+    "ref:LV:addr": "102461534",
+    "self_service": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 6788940332,
+  "lat": 56.9337594,
+  "lon": 24.0037107,
+  "tags": {
+    "addr:city": "Rīga",
+    "addr:country": "LV",
+    "addr:housenumber": "117",
+    "addr:postcode": "LV-1029",
+    "addr:street": "Kārļa Ulmaņa gatve",
+    "amenity": "car_wash",
+    "automated": "yes",
+    "brand": "Circle K",
+    "brand:wikidata": "Q3268010",
+    "brand:wikipedia": "en:Circle K",
+    "check_date": "2025-08-06",
+    "name": "Circle K",
+    "ref": "63005",
+    "ref:LV:addr": "101911110",
+    "self_service": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 6788944508,
+  "lat": 56.9346294,
+  "lon": 24.0063071,
+  "tags": {
+    "addr:city": "Rīga",
+    "addr:country": "LV",
+    "addr:housenumber": "110",
+    "addr:postcode": "LV-1029",
+    "addr:street": "Kārļa Ulmaņa gatve",
+    "amenity": "car_wash",
+    "automated": "yes",
+    "brand": "Circle K",
+    "brand:wikidata": "Q3268010",
+    "brand:wikipedia": "en:Circle K",
+    "name": "Circle K",
+    "ref": "63001",
+    "ref:LV:addr": "104582146",
+    "self_service": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 6789344359,
+  "lat": 56.9669901,
+  "lon": 24.0094829,
+  "tags": {
+    "addr:city": "Rīga",
+    "addr:country": "LV",
+    "addr:housenumber": "52A",
+    "addr:postcode": "LV-1069",
+    "addr:street": "Dammes iela",
+    "amenity": "car_wash",
+    "name": "D52",
+    "ref:LV:addr": "103280881"
+  }
+},
+{
+  "type": "node",
+  "id": 7037149885,
+  "lat": 56.4981525,
+  "lon": 27.3297924,
+  "tags": {
+    "addr:city": "Rēzekne",
+    "addr:country": "LV",
+    "addr:housenumber": "2",
+    "addr:postcode": "LV-4601",
+    "addr:street": "Kuldīgas iela",
+    "amenity": "car_wash",
+    "name": "EUROWASH",
+    "opening_hours": "24/7",
+    "ref:LV:addr": "105885048"
+  }
+},
+{
+  "type": "node",
+  "id": 7257190033,
+  "lat": 57.4206629,
+  "lon": 25.9170005,
+  "tags": {
+    "addr:city": "Smiltene",
+    "addr:country": "LV",
+    "addr:district": "Smiltenes novads",
+    "addr:housenumber": "36",
+    "addr:postcode": "LV-4729",
+    "addr:street": "Dārza iela",
+    "amenity": "car_wash",
+    "brand": "Circle K",
+    "brand:wikidata": "Q3268010",
+    "brand:wikipedia": "en:Circle K",
+    "name": "Circle K",
+    "ref:LV:addr": "102067163"
+  }
+},
+{
+  "type": "node",
+  "id": 7293202343,
+  "lat": 57.3850782,
+  "lon": 21.5859796,
+  "tags": {
+    "addr:city": "Ventspils",
+    "addr:country": "LV",
+    "addr:housenumber": "4",
+    "addr:postcode": "LV-3601",
+    "addr:street": "Rūpniecības iela",
+    "amenity": "car_wash",
+    "automated": "yes",
+    "brand": "Circle K",
+    "brand:wikidata": "Q3268010",
+    "brand:wikipedia": "en:Circle K",
+    "name": "Circle K",
+    "ref:LV:addr": "102915572",
+    "self_service": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 7326187051,
+  "lat": 56.7911024,
+  "lon": 23.9457763,
+  "tags": {
+    "addr:city": "Olaine",
+    "addr:country": "LV",
+    "addr:district": "Olaines novads",
+    "addr:housenumber": "2D",
+    "addr:postcode": "LV-2114",
+    "addr:street": "Zemgales iela",
+    "amenity": "car_wash",
+    "name": "Puto",
+    "opening_hours": "24/7",
+    "ref:LV:addr": "106685816",
+    "self_service": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 7347096585,
+  "lat": 56.9128568,
+  "lon": 24.1225760,
+  "tags": {
+    "addr:city": "Rīga",
+    "addr:country": "LV",
+    "addr:housenumber": "9",
+    "addr:postcode": "LV-1004",
+    "addr:street": "Dignājas iela",
+    "amenity": "car_wash",
+    "automated": "no",
+    "name": "Puto",
+    "opening_hours": "24/7",
+    "operator": "SIA \"Puto franšīze\"",
+    "ref:LV:addr": "106419461",
+    "self_service": "yes",
+    "website": "https://puto.lv/",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 7396359705,
+  "lat": 56.9287362,
+  "lon": 24.0392433,
+  "tags": {
+    "addr:city": "Rīga",
+    "addr:country": "LV",
+    "addr:housenumber": "30",
+    "addr:postcode": "LV-1046",
+    "addr:street": "Jaunmoku iela",
+    "amenity": "car_wash",
+    "check_date": "2024-11-23",
+    "name": "Puto",
+    "opening_hours": "24/7",
+    "ref:LV:addr": "101903216",
+    "self_service": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 7396359706,
+  "lat": 56.9350286,
+  "lon": 24.0052549,
+  "tags": {
+    "addr:city": "Rīga",
+    "addr:country": "LV",
+    "addr:housenumber": "3",
+    "addr:postcode": "LV-1029",
+    "addr:street": "Grenču iela",
+    "amenity": "car_wash",
+    "name": "Wash & Drive",
+    "opening_hours": "24/7",
+    "ref:LV:addr": "101833016",
+    "self_service": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 7396359707,
+  "lat": 56.9343897,
+  "lon": 24.0038821,
+  "tags": {
+    "addr:city": "Rīga",
+    "addr:country": "LV",
+    "addr:housenumber": "119",
+    "addr:postcode": "LV-1029",
+    "addr:street": "Kārļa Ulmaņa gatve",
+    "amenity": "car_wash",
+    "name": "Wash & Drive",
+    "opening_hours": "24/7",
+    "ref:LV:addr": "102611166",
+    "self_service": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 7498426866,
+  "lat": 57.0119477,
+  "lon": 24.9639866,
+  "tags": {
+    "addr:city": "Mālpils",
+    "addr:country": "LV",
+    "addr:district": "Siguldas novads",
+    "addr:housenumber": "3",
+    "addr:postcode": "LV-2152",
+    "addr:street": "Skulmes iela",
+    "addr:subdistrict": "Mālpils pagasts",
+    "amenity": "car_wash",
+    "ref:LV:addr": "105170573"
+  }
+},
+{
+  "type": "node",
+  "id": 7506503912,
+  "lat": 57.0342290,
+  "lon": 24.1169074,
+  "tags": {
+    "addr:city": "Rīga",
+    "addr:country": "LV",
+    "addr:housenumber": "1",
+    "addr:postcode": "LV-1015",
+    "addr:street": "Vecāķu prospekts",
+    "amenity": "car_wash",
+    "check_date": "2025-10-17",
+    "name": "Ehrle",
+    "opening_hours": "24/7",
+    "ref:LV:addr": "102017937",
+    "self_service": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 7578976820,
+  "lat": 57.1559685,
+  "lon": 24.8856393,
+  "tags": {
+    "addr:city": "Sigulda",
+    "addr:country": "LV",
+    "addr:district": "Siguldas novads",
+    "addr:housenumber": "111C",
+    "addr:postcode": "LV-2150",
+    "addr:street": "Pulkveža Brieža iela",
+    "amenity": "car_wash",
+    "name": "McClean",
+    "ref:LV:addr": "101290491"
+  }
+},
+{
+  "type": "node",
+  "id": 7683055096,
+  "lat": 56.5192162,
+  "lon": 27.3435395,
+  "tags": {
+    "addr:city": "Rēzekne",
+    "addr:country": "LV",
+    "addr:housenumber": "5A",
+    "addr:postcode": "LV-4601",
+    "addr:street": "Stacijas iela",
+    "amenity": "car_wash",
+    "automated": "no",
+    "name": "Eurowash",
+    "opening_hours": "24/7",
+    "operator": "Eurowash",
+    "payment:cash": "yes",
+    "ref:LV:addr": "106803380",
+    "self_service": "only"
+  }
+},
+{
+  "type": "node",
+  "id": 7683065377,
+  "lat": 56.9309012,
+  "lon": 24.1482630,
+  "tags": {
+    "addr:city": "Rīga",
+    "addr:country": "LV",
+    "addr:housenumber": "83B",
+    "addr:postcode": "LV-1019",
+    "addr:street": "Krasta iela",
+    "amenity": "car_wash",
+    "check_date": "2022-05-13",
+    "name": "Tertis",
+    "ref:LV:addr": "106469305"
+  }
+},
+{
+  "type": "node",
+  "id": 7724785984,
+  "lat": 56.9361133,
+  "lon": 24.1364519,
+  "tags": {
+    "addr:city": "Rīga",
+    "addr:country": "LV",
+    "addr:housenumber": "2A",
+    "addr:postcode": "LV-1003",
+    "addr:street": "Grebenščikova iela",
+    "amenity": "car_wash",
+    "automated": "no",
+    "check_date": "2023-08-27",
+    "name": "Puto",
+    "opening_hours": "Mo-Su 00:00-24:00",
+    "ref:LV:addr": "106935133",
+    "self_service": "only",
+    "wheelchair": "limited"
+  }
+},
+{
+  "type": "node",
+  "id": 7767831264,
+  "lat": 56.9619462,
+  "lon": 24.0376380,
+  "tags": {
+    "addr:city": "Rīga",
+    "addr:country": "LV",
+    "addr:housenumber": "124",
+    "addr:postcode": "LV-1067",
+    "addr:street": "Slokas iela",
+    "amenity": "car_wash",
+    "automated": "no",
+    "name": "MitaX auto",
+    "ref:LV:addr": "101135813",
+    "self_service": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 8270691680,
+  "lat": 56.8823075,
+  "lon": 24.1506628,
+  "tags": {
+    "addr:city": "Baloži",
+    "addr:country": "LV",
+    "addr:district": "Ķekavas novads",
+    "addr:housenumber": "1B",
+    "addr:postcode": "LV-2128",
+    "addr:street": "Uzvaras prospekts",
+    "amenity": "car_wash",
+    "automated": "no",
+    "name": "Wash Point",
+    "ref:LV:addr": "105006260",
+    "self_service": "only"
+  }
+},
+{
+  "type": "node",
+  "id": 8384286035,
+  "lat": 57.5138844,
+  "lon": 22.3523167,
+  "tags": {
+    "addr:city": "Dundaga",
+    "addr:country": "LV",
+    "addr:district": "Talsu novads",
+    "addr:housenumber": "2",
+    "addr:postcode": "LV-3270",
+    "addr:street": "Vīdales iela",
+    "addr:subdistrict": "Dundagas pagasts",
+    "amenity": "car_wash",
+    "automated": "yes",
+    "ref:LV:addr": "101250095",
+    "self_service": "yes",
+    "truck_wash": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 8485999859,
+  "lat": 57.2340952,
+  "lon": 22.5844747,
+  "tags": {
+    "addr:city": "Talsi",
+    "addr:country": "LV",
+    "addr:district": "Talsu novads",
+    "addr:housenumber": "29",
+    "addr:postcode": "LV-3201",
+    "addr:street": "Rīgas iela",
+    "amenity": "car_wash",
+    "automated": "yes",
+    "name": "Puto",
+    "opening_hours": "24/7",
+    "ref:LV:addr": "106668100",
+    "self_service": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 8777796738,
+  "lat": 56.6046923,
+  "lon": 24.2092256,
+  "tags": {
+    "addr:city": "Iecava",
+    "addr:country": "LV",
+    "addr:district": "Bauskas novads",
+    "addr:housename": "Viduļi",
+    "addr:postcode": "LV-3913",
+    "amenity": "car_wash",
+    "automated": "no",
+    "name": "Premium Wash",
+    "phone": "+371 25 75 20 52",
+    "ref:LV:addr": "104677594",
+    "self_service": "only"
+  }
+},
+{
+  "type": "node",
+  "id": 8815092876,
+  "lat": 57.0689613,
+  "lon": 24.3545647,
+  "tags": {
+    "addr:city": "Ādaži",
+    "addr:country": "LV",
+    "addr:district": "Ādažu novads",
+    "addr:housenumber": "33",
+    "addr:postcode": "LV-2164",
+    "addr:street": "Podnieku iela",
+    "amenity": "car_wash",
+    "check_date": "2024-02-23",
+    "name": "AK automazgātava",
+    "operator": "SIA \"KDV\"",
+    "phone": "+ 371 25256129",
+    "ref:LV:addr": "106916234",
+    "website": "http://www.akauto.lv/"
+  }
+},
+{
+  "type": "node",
+  "id": 8923365990,
+  "lat": 57.5325430,
+  "lon": 25.3975386,
+  "tags": {
+    "addr:city": "Valmiera",
+    "addr:country": "LV",
+    "addr:district": "Valmieras novads",
+    "addr:housenumber": "67",
+    "addr:postcode": "LV-4201",
+    "addr:street": "Rīgas iela",
+    "amenity": "car_wash",
+    "automated": "no",
+    "branch": "& Drive automazgātava",
+    "brand": "Wash",
+    "brand:wikidata": "Q124568566",
+    "name": "Wash",
+    "ref:LV:addr": "101176971",
+    "self_service": "only"
+  }
+},
+{
+  "type": "node",
+  "id": 9060989316,
+  "lat": 55.8955846,
+  "lon": 27.1823727,
+  "tags": {
+    "addr:city": "Krāslava",
+    "addr:country": "LV",
+    "addr:district": "Krāslavas novads",
+    "addr:housenumber": "18",
+    "addr:postcode": "LV-5601",
+    "addr:street": "Latgales iela",
+    "amenity": "car_wash",
+    "automated": "no",
+    "opening_hours": "24/7",
+    "ref:LV:addr": "101488171",
+    "self_service": "only"
+  }
+},
+{
+  "type": "node",
+  "id": 9108971166,
+  "lat": 56.9810949,
+  "lon": 24.2054088,
+  "tags": {
+    "addr:city": "Rīga",
+    "addr:country": "LV",
+    "addr:housenumber": "372",
+    "addr:postcode": "LV-1006",
+    "addr:street": "Brīvības gatve",
+    "amenity": "car_wash",
+    "ref:LV:addr": "101129030"
+  }
+},
+{
+  "type": "node",
+  "id": 9152597993,
+  "lat": 55.8963631,
+  "lon": 26.6086563,
+  "tags": {
+    "addr:city": "Daugavpils",
+    "addr:country": "LV",
+    "addr:housenumber": "380",
+    "addr:postcode": "LV-5413",
+    "addr:street": "18. novembra iela",
+    "amenity": "car_wash",
+    "name": "Ehrle",
+    "opening_hours": "24/7",
+    "ref:LV:addr": "101793435"
+  }
+},
+{
+  "type": "node",
+  "id": 9367362417,
+  "lat": 56.9678194,
+  "lon": 24.0286460,
+  "tags": {
+    "addr:city": "Rīga",
+    "addr:country": "LV",
+    "addr:housenumber": "18C",
+    "addr:postcode": "LV-1067",
+    "addr:street": "Kleistu iela",
+    "amenity": "car_wash",
+    "automated": "no",
+    "check_date": "2024-05-01",
+    "name": "Puto",
+    "opening_hours": "24/7",
+    "operator": "SIA \"Puto franšīze\"",
+    "ref:LV:addr": "105847258",
+    "self_service": "only",
+    "website": "https://puto.lv/"
+  }
+},
+{
+  "type": "node",
+  "id": 9370518078,
+  "lat": 56.9399914,
+  "lon": 24.0050241,
+  "tags": {
+    "addr:city": "Rīga",
+    "addr:country": "LV",
+    "addr:housenumber": "35A",
+    "addr:postcode": "LV-1029",
+    "addr:street": "Priedaines iela",
+    "amenity": "car_wash",
+    "automated": "no",
+    "contact:phone": "+371 22070700",
+    "name": "Gross",
+    "opening_hours": "Mo-Su 08:00-20:00",
+    "ref:LV:addr": "105593837",
+    "self_service": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 9370524743,
+  "lat": 56.9395938,
+  "lon": 24.0041146,
+  "tags": {
+    "addr:city": "Rīga",
+    "addr:country": "LV",
+    "addr:housenumber": "35B",
+    "addr:postcode": "LV-1029",
+    "addr:street": "Priedaines iela",
+    "amenity": "car_wash",
+    "check_date": "2026-06-16",
+    "contact:email": "info-lv@ehrle.com",
+    "contact:facebook": "https://www.facebook.com/ehrlefs",
+    "contact:instagram": "https://www.instagram.com/ehrle.fs/",
+    "contact:website": "https://www.ehrle.lv/",
+    "name": "Ehrle",
+    "opening_hours": "24/7",
+    "ref:LV:addr": "105593845",
+    "self_service": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 9409713763,
+  "lat": 55.8876010,
+  "lon": 27.1834483,
+  "tags": {
+    "addr:city": "Krāslava",
+    "addr:country": "LV",
+    "addr:district": "Krāslavas novads",
+    "addr:housenumber": "165B",
+    "addr:postcode": "LV-5601",
+    "addr:street": "Rīgas iela",
+    "amenity": "car_wash",
+    "automated": "no",
+    "name": "Ehrle",
+    "opening_hours:signed": "no",
+    "ref:LV:addr": "106752055",
+    "self_service": "only"
+  }
+},
+{
+  "type": "node",
+  "id": 9499116200,
+  "lat": 56.9577735,
+  "lon": 23.9609646,
+  "tags": {
+    "addr:city": "Spilve",
+    "addr:country": "LV",
+    "addr:district": "Mārupes novads",
+    "addr:housename": "Reiņi",
+    "addr:postcode": "LV-1029",
+    "addr:subdistrict": "Babītes pagasts",
+    "amenity": "car_wash",
+    "automated": "no",
+    "name": "Puto",
+    "opening_hours": "24/7",
+    "operator": "SIA \"Puto franšīze\"",
+    "ref:LV:addr": "103049462",
+    "self_service": "yes",
+    "website": "https://puto.lv/"
+  }
+},
+{
+  "type": "node",
+  "id": 9649679024,
+  "lat": 57.1810174,
+  "lon": 24.7140491,
+  "tags": {
+    "addr:city": "Ragana",
+    "addr:country": "LV",
+    "addr:district": "Siguldas novads",
+    "addr:housenumber": "5C",
+    "addr:postcode": "LV-2144",
+    "addr:street": "Tirgus iela",
+    "addr:subdistrict": "Krimuldas pagasts",
+    "amenity": "car_wash",
+    "check_date": "2025-12-26",
+    "name": "Puto",
+    "ref:LV:addr": "101086147"
+  }
+},
+{
+  "type": "node",
+  "id": 9702810089,
+  "lat": 55.8760848,
+  "lon": 26.5241307,
+  "tags": {
+    "addr:city": "Daugavpils",
+    "addr:country": "LV",
+    "addr:housenumber": "97A",
+    "addr:postcode": "LV-5401",
+    "addr:street": "Stacijas iela",
+    "amenity": "car_wash",
+    "brand": "Circle K",
+    "brand:wikidata": "Q3268010",
+    "name": "Circle K",
+    "ref:LV:addr": "102573267"
+  }
+},
+{
+  "type": "node",
+  "id": 9737321827,
+  "lat": 56.7444579,
+  "lon": 24.7189917,
+  "tags": {
+    "addr:city": "Ķegums",
+    "addr:country": "LV",
+    "addr:district": "Ogres novads",
+    "addr:housenumber": "12",
+    "addr:postcode": "LV-5020",
+    "addr:street": "Ogres iela",
+    "amenity": "car_wash",
+    "name": "Ehrle",
+    "ref:LV:addr": "106649162"
+  }
+},
+{
+  "type": "node",
+  "id": 9756612689,
+  "lat": 56.9051748,
+  "lon": 24.0933714,
+  "tags": {
+    "addr:city": "Rīga",
+    "addr:country": "LV",
+    "addr:housenumber": "41",
+    "addr:postcode": "LV-1058",
+    "addr:street": "Valdeķu iela",
+    "amenity": "car_wash",
+    "automated": "no",
+    "check_date": "2025-11-28",
+    "name": "Puto",
+    "note": "Open since May 2022",
+    "opening_hours": "24/7",
+    "operator": "SIA \"Puto franšīze\"",
+    "ref:LV:addr": "103156024",
+    "self_service": "yes",
+    "website": "https://puto.lv/"
+  }
+},
+{
+  "type": "node",
+  "id": 9816507274,
+  "lat": 57.3124567,
+  "lon": 25.2873375,
+  "tags": {
+    "addr:city": "Cēsis",
+    "addr:country": "LV",
+    "addr:district": "Cēsu novads",
+    "addr:housenumber": "10",
+    "addr:postcode": "LV-4101",
+    "addr:street": "Apšu iela",
+    "amenity": "car_wash",
+    "name": "Wash & Drive",
+    "ref:LV:addr": "106522016"
+  }
+},
+{
+  "type": "node",
+  "id": 9838173561,
+  "lat": 57.4327752,
+  "lon": 27.0316235,
+  "tags": {
+    "addr:city": "Alūksne",
+    "addr:country": "LV",
+    "addr:district": "Alūksnes novads",
+    "addr:housenumber": "5A",
+    "addr:postcode": "LV-4301",
+    "addr:street": "Alsviķu iela",
+    "amenity": "car_wash",
+    "automated": "no",
+    "name": "Car Wash",
+    "opening_hours": "24/7",
+    "ref:LV:addr": "106790987",
+    "self_service": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 9839076612,
+  "lat": 56.7170366,
+  "lon": 24.8197328,
+  "tags": {
+    "addr:city": "Lielvārde",
+    "addr:country": "LV",
+    "addr:district": "Ogres novads",
+    "addr:housenumber": "1",
+    "addr:postcode": "LV-5070",
+    "addr:street": "Jāņa Grestes iela",
+    "amenity": "car_wash",
+    "ref:LV:addr": "106498512"
+  }
+},
+{
+  "type": "node",
+  "id": 9946062420,
+  "lat": 57.3160942,
+  "lon": 25.2868380,
+  "tags": {
+    "addr:city": "Cēsis",
+    "addr:country": "LV",
+    "addr:district": "Cēsu novads",
+    "addr:housenumber": "1",
+    "addr:postcode": "LV-4101",
+    "addr:street": "Jāņa Poruka iela",
+    "amenity": "car_wash",
+    "automated": "yes",
+    "name": "Automagātava",
+    "ref:LV:addr": "106232167",
+    "self_service": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 10035977605,
+  "lat": 56.7999506,
+  "lon": 24.6201737,
+  "tags": {
+    "addr:city": "Ogre",
+    "addr:country": "LV",
+    "addr:district": "Ogres novads",
+    "addr:housenumber": "20",
+    "addr:postcode": "LV-5001",
+    "addr:street": "Celtnieku iela",
+    "amenity": "car_wash",
+    "ref:LV:addr": "102149650",
+    "self_service": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 10060752108,
+  "lat": 57.5271014,
+  "lon": 25.4351521,
+  "tags": {
+    "addr:city": "Valmiera",
+    "addr:country": "LV",
+    "addr:district": "Valmieras novads",
+    "addr:housenumber": "29",
+    "addr:postcode": "LV-4201",
+    "addr:street": "Stacijas iela",
+    "amenity": "car_wash",
+    "brand": "Circle K",
+    "brand:wikidata": "Q3268010",
+    "name": "Circle K",
+    "ref:LV:addr": "102056794"
+  }
+},
+{
+  "type": "node",
+  "id": 10064602055,
+  "lat": 57.0261439,
+  "lon": 24.0498941,
+  "tags": {
+    "addr:city": "Rīga",
+    "addr:country": "LV",
+    "addr:housenumber": "2A",
+    "addr:postcode": "LV-1016",
+    "addr:street": "Finiera iela",
+    "amenity": "car_wash",
+    "automated": "no",
+    "check_date": "2025-12-30",
+    "name": "Puto",
+    "opening_hours": "24/7",
+    "operator": "SIA \"Puto franšīze\"",
+    "ref:LV:addr": "106956710",
+    "self_service": "yes",
+    "website": "https://puto.lv/"
+  }
+},
+{
+  "type": "node",
+  "id": 10065414362,
+  "lat": 56.5941056,
+  "lon": 24.1895261,
+  "tags": {
+    "addr:city": "Iecava",
+    "addr:country": "LV",
+    "addr:district": "Bauskas novads",
+    "addr:housenumber": "1A",
+    "addr:postcode": "LV-3913",
+    "addr:street": "Pārupes iela",
+    "amenity": "car_wash",
+    "automated": "no",
+    "name": "dipstage",
+    "ref:LV:addr": "106822142",
+    "self_service": "only"
+  }
+},
+{
+  "type": "node",
+  "id": 10556397348,
+  "lat": 56.9701062,
+  "lon": 23.1641022,
+  "tags": {
+    "addr:city": "Tukums",
+    "addr:country": "LV",
+    "addr:district": "Tukuma novads",
+    "addr:housenumber": "26",
+    "addr:postcode": "LV-3101",
+    "addr:street": "Meža iela",
+    "amenity": "car_wash",
+    "automated": "no",
+    "check_date": "2023-01-28",
+    "contact:facebook": "https://www.facebook.com/automazgatavaM26/",
+    "name": "Automazgātava M26",
+    "opening_hours": "24/7",
+    "phone": "+371 278 83891",
+    "ref:LV:addr": "101211760",
+    "self_service": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 10593522730,
+  "lat": 57.2614260,
+  "lon": 22.5795029,
+  "tags": {
+    "addr:city": "Talsi",
+    "addr:country": "LV",
+    "addr:district": "Talsu novads",
+    "addr:housenumber": "83",
+    "addr:postcode": "LV-3201",
+    "addr:street": "Krišjāņa Valdemāra iela",
+    "amenity": "car_wash",
+    "automated": "yes",
+    "name": "Puto",
+    "opening_hours": "24/7",
+    "ref:LV:addr": "106661354",
+    "self_service": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 10614958335,
+  "lat": 56.8524673,
+  "lon": 24.3372902,
+  "tags": {
+    "addr:city": "Salaspils",
+    "addr:country": "LV",
+    "addr:district": "Salaspils novads",
+    "addr:housenumber": "1 k-1",
+    "addr:postcode": "LV-2121",
+    "addr:street": "Rīgas iela",
+    "amenity": "car_wash",
+    "name": "Puto",
+    "ref:LV:addr": "103095067",
+    "self_service": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 10749626562,
+  "lat": 57.3963633,
+  "lon": 21.5915696,
+  "tags": {
+    "addr:city": "Ventspils",
+    "addr:country": "LV",
+    "addr:housenumber": "2A",
+    "addr:postcode": "LV-3602",
+    "addr:street": "Kurzemes iela",
+    "amenity": "car_wash",
+    "ref:LV:addr": "106755993",
+    "self_service": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 10751816535,
+  "lat": 57.4048108,
+  "lon": 21.5816178,
+  "tags": {
+    "addr:city": "Ventspils",
+    "addr:country": "LV",
+    "addr:housenumber": "29",
+    "addr:postcode": "LV-3602",
+    "addr:street": "P. Stradiņa iela",
+    "amenity": "car_wash",
+    "ref:LV:addr": "101654933"
+  }
+},
+{
+  "type": "node",
+  "id": 10780319765,
+  "lat": 56.9533583,
+  "lon": 23.9970187,
+  "tags": {
+    "addr:city": "Rīga",
+    "addr:country": "LV",
+    "addr:housenumber": "103B",
+    "addr:postcode": "LV-1069",
+    "addr:street": "Jūrmalas gatve",
+    "amenity": "car_wash",
+    "automated": "no",
+    "name": "PUTO automazgātava",
+    "opening_hours": "24/7",
+    "operator": "PUTO",
+    "ref:LV:addr": "104596027",
+    "self_service": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 10848456038,
+  "lat": 57.1462232,
+  "lon": 24.8665221,
+  "tags": {
+    "addr:city": "Sigulda",
+    "addr:country": "LV",
+    "addr:district": "Siguldas novads",
+    "addr:housenumber": "4",
+    "addr:postcode": "LV-2150",
+    "addr:street": "Jūdažu iela",
+    "amenity": "car_wash",
+    "automated": "no",
+    "check_date": "2023-11-21",
+    "name": "Ehrle",
+    "opening_hours": "24/7",
+    "operator": "Ehrle",
+    "ref:LV:addr": "102693118",
+    "self_service": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 11065049748,
+  "lat": 57.5288172,
+  "lon": 25.3849374,
+  "tags": {
+    "addr:country": "LV",
+    "addr:district": "Valmieras novads",
+    "addr:housename": "Kronīši",
+    "addr:postcode": "LV-4220",
+    "addr:subdistrict": "Kocēnu pagasts",
+    "amenity": "car_wash",
+    "automated": "yes",
+    "name": "Puto",
+    "opening_hours": "24/7",
+    "ref:LV:addr": "105982347",
+    "self_service": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 11114963915,
+  "lat": 56.6259136,
+  "lon": 23.7229295,
+  "tags": {
+    "addr:city": "Jelgava",
+    "addr:country": "LV",
+    "addr:housenumber": "2A",
+    "addr:postcode": "LV-3008",
+    "addr:street": "Viskaļu iela",
+    "amenity": "car_wash",
+    "automated": "no",
+    "name": "Puto",
+    "opening_hours": "24/7",
+    "operator": "Puto",
+    "phone": "25748748",
+    "ref:LV:addr": "106035053",
+    "self_service": "yes",
+    "website": "https://puto.lv/"
+  }
+},
+{
+  "type": "node",
+  "id": 11154347227,
+  "lat": 57.1296089,
+  "lon": 27.2837408,
+  "tags": {
+    "addr:city": "Balvi",
+    "addr:country": "LV",
+    "addr:district": "Balvu novads",
+    "addr:housenumber": "135",
+    "addr:postcode": "LV-4501",
+    "addr:street": "Brīvības iela",
+    "amenity": "car_wash",
+    "name": "eurowash",
+    "ref:LV:addr": "105743733"
+  }
+},
+{
+  "type": "node",
+  "id": 11209624617,
+  "lat": 56.9538229,
+  "lon": 24.2503226,
+  "tags": {
+    "addr:city": "Rīga",
+    "addr:country": "LV",
+    "addr:housenumber": "95C",
+    "addr:postcode": "LV-1021",
+    "addr:street": "Juglas iela",
+    "amenity": "car_wash",
+    "automated": "yes",
+    "name": "Pro Bro",
+    "ref:LV:addr": "106982648"
+  }
+},
+{
+  "type": "node",
+  "id": 11696967689,
+  "lat": 56.5389340,
+  "lon": 21.1733219,
+  "tags": {
+    "addr:city": "Grobiņa",
+    "addr:country": "LV",
+    "addr:district": "Dienvidkurzemes novads",
+    "addr:housenumber": "24",
+    "addr:postcode": "LV-3430",
+    "addr:street": "Z. Mauriņas iela",
+    "amenity": "car_wash",
+    "automated": "yes",
+    "ref:LV:addr": "103602304",
+    "self_service": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 12053388519,
+  "lat": 56.8910151,
+  "lon": 24.0741314,
+  "tags": {
+    "addr:city": "Tīraine",
+    "addr:country": "LV",
+    "addr:district": "Mārupes novads",
+    "addr:housenumber": "3",
+    "addr:postcode": "LV-2167",
+    "addr:street": "Jelgavas ceļš",
+    "addr:subdistrict": "Mārupes pagasts",
+    "amenity": "car_wash",
+    "name": "Puto",
+    "ref:LV:addr": "103758520"
+  }
+},
+{
+  "type": "node",
+  "id": 12076445373,
+  "lat": 56.9065333,
+  "lon": 24.1890464,
+  "tags": {
+    "addr:city": "Rīga",
+    "addr:country": "LV",
+    "addr:housenumber": "349B",
+    "addr:postcode": "LV-1063",
+    "addr:street": "Latgales iela",
+    "amenity": "car_wash",
+    "brand": "Circle K",
+    "brand:wikidata": "Q3268010",
+    "check_date": "2024-07-24",
+    "name": "Circle K",
+    "ref:LV:addr": "101943653"
+  }
+},
+{
+  "type": "node",
+  "id": 12086693368,
+  "lat": 56.9670904,
+  "lon": 24.1594554,
+  "tags": {
+    "addr:city": "Rīga",
+    "addr:country": "LV",
+    "addr:housenumber": "3",
+    "addr:postcode": "LV-1084",
+    "addr:street": "Ieriķu iela",
+    "amenity": "car_wash",
+    "automated": "no",
+    "name": "DIP Stage",
+    "opening_hours": "24/7",
+    "payment:contactless": "yes",
+    "payment:debit_cards": "yes",
+    "phone": "26301126",
+    "ref:LV:addr": "101834790",
+    "self_service": "yes",
+    "website": "https://dipstage.eu/"
+  }
+},
+{
+  "type": "node",
+  "id": 12090955739,
+  "lat": 56.9594880,
+  "lon": 24.0187210,
+  "tags": {
+    "addr:city": "Rīga",
+    "addr:country": "LV",
+    "addr:housenumber": "25A",
+    "addr:postcode": "LV-1067",
+    "addr:street": "Anniņmuižas bulvāris",
+    "amenity": "car_wash",
+    "automated": "yes",
+    "brand": "Circle K",
+    "brand:wikidata": "Q3268010",
+    "check_date": "2026-02-07",
+    "check_date:opening_hours": "2026-02-07",
+    "name": "Circle K",
+    "opening_hours": "24/7",
+    "ref:LV:addr": "105869693",
+    "self_service": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 12314115201,
+  "lat": 56.4826972,
+  "lon": 21.0264459,
+  "tags": {
+    "addr:city": "Liepāja",
+    "addr:country": "LV",
+    "addr:housenumber": "5",
+    "addr:postcode": "LV-3407",
+    "addr:street": "Rūpniecības iela",
+    "amenity": "car_wash",
+    "ref:LV:addr": "102437682"
+  }
+},
+{
+  "type": "node",
+  "id": 12347144104,
+  "lat": 56.5144035,
+  "lon": 25.8672935,
+  "tags": {
+    "addr:city": "Jēkabpils",
+    "addr:country": "LV",
+    "addr:district": "Jēkabpils novads",
+    "addr:housenumber": "8",
+    "addr:postcode": "LV-5202",
+    "addr:street": "Varoņu iela",
+    "amenity": "car_wash",
+    "name": "EHRLE Car Wash",
+    "ref:LV:addr": "102905801",
+    "self_service": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 12455911353,
+  "lat": 56.9252943,
+  "lon": 24.1599506,
+  "tags": {
+    "addr:city": "Rīga",
+    "addr:country": "LV",
+    "addr:housenumber": "97A",
+    "addr:postcode": "LV-1019",
+    "addr:street": "Krasta iela",
+    "amenity": "car_wash",
+    "automated": "yes",
+    "name": "Wash & Drive",
+    "operator": "SIA \"Wash and Drive\"",
+    "ref:LV:addr": "101843767",
+    "self_service": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 12456279375,
+  "lat": 56.8933107,
+  "lon": 24.2172157,
+  "tags": {
+    "addr:city": "Rīga",
+    "addr:country": "LV",
+    "addr:housenumber": "440",
+    "addr:postcode": "LV-1063",
+    "addr:street": "Latgales iela",
+    "amenity": "car_wash",
+    "check_date": "2024-12-25",
+    "operator": "Viada",
+    "ref:LV:addr": "101944116"
+  }
+},
+{
+  "type": "node",
+  "id": 12461302184,
+  "lat": 57.0336926,
+  "lon": 24.1178466,
+  "tags": {
+    "addr:city": "Rīga",
+    "addr:country": "LV",
+    "addr:housenumber": "45",
+    "addr:postcode": "LV-1015",
+    "addr:street": "Emmas iela",
+    "amenity": "car_wash",
+    "automated": "yes",
+    "check_date": "2024-12-29",
+    "operator": "Viada",
+    "ref:LV:addr": "104579822",
+    "self_service": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 12504604810,
+  "lat": 56.9560757,
+  "lon": 23.1192722,
+  "tags": {
+    "addr:city": "Tukums",
+    "addr:country": "LV",
+    "addr:district": "Tukuma novads",
+    "addr:housenumber": "2A",
+    "addr:postcode": "LV-3104",
+    "addr:street": "Zemītes iela",
+    "amenity": "car_wash",
+    "automated": "no",
+    "name": "Eurowash",
+    "operator": "Eurowash",
+    "payment:cash": "yes",
+    "payment:contactless": "yes",
+    "ref:LV:addr": "105431047",
+    "self_service": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 12552050188,
+  "lat": 56.4940844,
+  "lon": 25.8824188,
+  "tags": {
+    "addr:city": "Jēkabpils",
+    "addr:country": "LV",
+    "addr:district": "Jēkabpils novads",
+    "addr:housenumber": "11",
+    "addr:postcode": "LV-5201",
+    "addr:street": "Kļavu iela",
+    "amenity": "car_wash",
+    "ref:LV:addr": "105218353"
+  }
+},
+{
+  "type": "node",
+  "id": 12574021402,
+  "lat": 56.9172199,
+  "lon": 24.1867423,
+  "tags": {
+    "addr:city": "Rīga",
+    "addr:country": "LV",
+    "addr:housenumber": "24",
+    "addr:postcode": "LV-1057",
+    "addr:street": "Salaspils iela",
+    "amenity": "car_wash",
+    "check_date": "2025-02-10",
+    "ref:LV:addr": "101984135"
+  }
+},
+{
+  "type": "node",
+  "id": 12715764464,
+  "lat": 56.9471625,
+  "lon": 23.9087560,
+  "tags": {
+    "addr:city": "Piņķi",
+    "addr:country": "LV",
+    "addr:district": "Mārupes novads",
+    "addr:housenumber": "1",
+    "addr:postcode": "LV-2107",
+    "addr:street": "Priedaines iela",
+    "addr:subdistrict": "Babītes pagasts",
+    "amenity": "car_wash",
+    "automated": "no",
+    "ref:LV:addr": "105340924",
+    "self_service": "only"
+  }
+},
+{
+  "type": "node",
+  "id": 12718035159,
+  "lat": 56.1552210,
+  "lon": 25.7627034,
+  "tags": {
+    "addr:city": "Aknīste",
+    "addr:country": "LV",
+    "addr:district": "Jēkabpils novads",
+    "addr:housenumber": "76B",
+    "addr:postcode": "LV-5208",
+    "addr:street": "Augšzemes iela",
+    "amenity": "car_wash",
+    "automated": "no",
+    "name": "WashSmart",
+    "opening_hours": "24/7",
+    "ref:LV:addr": "106751978",
+    "self_service": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 12784874888,
+  "lat": 56.9282927,
+  "lon": 24.0353853,
+  "tags": {
+    "addr:city": "Rīga",
+    "addr:country": "LV",
+    "addr:housenumber": "8",
+    "addr:postcode": "LV-1046",
+    "addr:street": "Remtes iela",
+    "amenity": "car_wash",
+    "automated": "yes",
+    "check_date": "2026-01-11",
+    "name": "LaserWash",
+    "opening_hours": "24/7",
+    "ref:LV:addr": "107055632",
+    "self_service": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 13227205171,
+  "lat": 57.5055496,
+  "lon": 22.8003261,
+  "tags": {
+    "addr:city": "Roja",
+    "addr:country": "LV",
+    "addr:district": "Talsu novads",
+    "addr:housenumber": "2",
+    "addr:postcode": "LV-3264",
+    "addr:street": "Upes iela",
+    "addr:subdistrict": "Rojas pagasts",
+    "amenity": "car_wash",
+    "automated": "no",
+    "name": "Amber way ltd",
+    "opening_hours": "24/7",
+    "ref:LV:addr": "106840634",
+    "self_service": "only",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 13328837516,
+  "lat": 56.8219179,
+  "lon": 24.2465117,
+  "tags": {
+    "addr:city": "Ķekava",
+    "addr:country": "LV",
+    "addr:district": "Ķekavas novads",
+    "addr:housenumber": "107A",
+    "addr:postcode": "LV-2123",
+    "addr:street": "Rīgas iela",
+    "amenity": "car_wash",
+    "automated": "no",
+    "check_date": "2025-11-23",
+    "name": "dipstage",
+    "ref:LV:addr": "107084421",
+    "self_service": "only"
+  }
+},
+{
+  "type": "node",
+  "id": 13352512824,
+  "lat": 56.6835885,
+  "lon": 22.5653646,
+  "tags": {
+    "addr:city": "Brocēni",
+    "addr:country": "LV",
+    "addr:district": "Saldus novads",
+    "addr:housenumber": "2B",
+    "addr:postcode": "LV-3851",
+    "addr:street": "Lielcieceres iela",
+    "amenity": "car_wash",
+    "automated": "no",
+    "name": "PUTO automazgātava",
+    "opening_hours": "24/7",
+    "ref:LV:addr": "106172974",
+    "self_service": "only"
+  }
+},
+{
+  "type": "node",
+  "id": 14102109590,
+  "lat": 56.9849162,
+  "lon": 24.1920971,
+  "tags": {
+    "addr:city": "Rīga",
+    "addr:country": "LV",
+    "addr:housenumber": "10",
+    "addr:postcode": "LV-1006",
+    "addr:street": "Krustabaznīcas iela",
+    "amenity": "car_wash",
+    "check_date": "2026-08-18",
+    "contact:facebook": "https://www.facebook.com/tactical.garage/",
+    "contact:instagram": "https://www.instagram.com/tactical.garage",
+    "name": "Tactical Garage",
+    "phone": "+371 20 678 278",
+    "ref:LV:addr": "106428727",
+    "website": "https://www.tacticalgarage.lv/"
+  }
+},
+{
+  "type": "node",
+  "id": 14111788606,
+  "lat": 57.0433623,
+  "lon": 22.7857685,
+  "tags": {
+    "addr:city": "Kandava",
+    "addr:country": "LV",
+    "addr:district": "Tukuma novads",
+    "addr:housenumber": "31",
+    "addr:postcode": "LV-3120",
+    "addr:street": "Abavas iela",
+    "amenity": "car_wash",
+    "automated": "no",
+    "ref:LV:addr": "101222468",
+    "self_service": "only"
+  }
+},
+{
+  "type": "node",
+  "id": 14140404856,
+  "lat": 56.9059685,
+  "lon": 24.0839149,
+  "tags": {
+    "addr:city": "Rīga",
+    "addr:country": "LV",
+    "addr:housenumber": "162A",
+    "addr:postcode": "LV-1058",
+    "addr:street": "Vienības gatve",
+    "amenity": "car_wash",
+    "automated": "yes",
+    "name": "Viada",
+    "ref:LV:addr": "106042557",
+    "self_service": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 14140411744,
+  "lat": 56.8812571,
+  "lon": 23.9613513,
+  "tags": {
+    "addr:country": "LV",
+    "addr:district": "Mārupes novads",
+    "addr:housename": "Ikri",
+    "addr:postcode": "LV-2166",
+    "addr:subdistrict": "Mārupes pagasts",
+    "amenity": "car_wash",
+    "automated": "yes",
+    "name": "Virši",
+    "ref:LV:addr": "106700954",
+    "self_service": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 14141330973,
+  "lat": 56.9094583,
+  "lon": 24.0843991,
+  "tags": {
+    "addr:city": "Rīga",
+    "addr:country": "LV",
+    "addr:housenumber": "105",
+    "addr:postcode": "LV-1058",
+    "addr:street": "Vienības gatve",
+    "amenity": "car_wash",
+    "automated": "yes",
+    "brand": "Circle K",
+    "brand:wikidata": "Q3268010",
+    "name": "Circle K",
+    "ref:LV:addr": "102021422"
+  }
+},
+{
+  "type": "node",
+  "id": 14197219123,
+  "lat": 57.1527304,
+  "lon": 24.8908227,
+  "tags": {
+    "addr:city": "Sigulda",
+    "addr:country": "LV",
+    "addr:district": "Siguldas novads",
+    "addr:housenumber": "123",
+    "addr:postcode": "LV-2150",
+    "addr:street": "Pulkveža Brieža iela",
+    "amenity": "car_wash",
+    "check_date": "2026-09-19",
+    "name": "Puto",
+    "ref:LV:addr": "105564043"
+  }
+},
+{
+  "type": "node",
+  "id": 14245706935,
+  "lat": 56.9400199,
+  "lon": 24.0218783,
+  "tags": {
+    "amenity": "car_wash",
+    "automated": "no",
+    "name": "Puto",
+    "opening_hours": "24/7",
+    "self_service": "only"
+  }
+},
+{
+  "type": "node",
+  "id": 14249458622,
+  "lat": 56.9392782,
+  "lon": 24.1814359,
+  "tags": {
+    "addr:city": "Rīga",
+    "addr:country": "LV",
+    "addr:housenumber": "60A",
+    "addr:postcode": "LV-1073",
+    "addr:street": "Dārzciema iela",
+    "amenity": "car_wash",
+    "name": "Bling detailing",
+    "ref:LV:addr": "102965393"
+  }
+},
+{
+  "type": "node",
+  "id": 14254225829,
+  "lat": 57.0692413,
+  "lon": 24.3169242,
+  "tags": {
+    "addr:city": "Stapriņi",
+    "addr:country": "LV",
+    "addr:district": "Ādažu novads",
+    "addr:housenumber": "1",
+    "addr:postcode": "LV-2164",
+    "addr:street": "Vidlauku iela",
+    "addr:subdistrict": "Ādažu pagasts",
+    "amenity": "car_wash",
+    "name": "Circle K",
+    "ref:LV:addr": "105977980"
+  }
+},
+{
+  "type": "way",
+  "id": 40592122,
+  "center": {
+    "lat": 56.8213304,
+    "lon": 24.5812072
+  },
+  "tags": {
+    "addr:city": "Ogre",
+    "addr:country": "LV",
+    "addr:district": "Ogres novads",
+    "addr:housenumber": "11B",
+    "addr:postcode": "LV-5001",
+    "addr:street": "Raiņa prospekts",
+    "amenity": "car_wash",
+    "automated": "no",
+    "building": "yes",
+    "name": "Arnolds Automazgātava",
+    "opening_hours": "Mo-Sa 09:00-21:00; Su 09:00-20:00",
+    "payment:cash": "yes",
+    "payment:coins": "yes",
+    "payment:credit_cards": "yes",
+    "payment:debit_cards": "yes",
+    "payment:notes": "yes",
+    "ref:LV:addr": "106294121",
+    "self_service": "no"
+  }
+},
+{
+  "type": "way",
+  "id": 41494412,
+  "center": {
+    "lat": 57.1774319,
+    "lon": 26.7426461
+  },
+  "tags": {
+    "addr:city": "Gulbene",
+    "addr:country": "LV",
+    "addr:district": "Gulbenes novads",
+    "addr:housenumber": "89A",
+    "addr:postcode": "LV-4401",
+    "addr:street": "Brīvības iela",
+    "amenity": "car_wash",
+    "brand": "Circle K",
+    "brand:wikidata": "Q3268010",
+    "brand:wikipedia": "en:Circle K",
+    "brushless": "no",
+    "building": "yes",
+    "name": "Circle K",
+    "ref:LV:addr": "105358330"
+  }
+},
+{
+  "type": "way",
+  "id": 44042206,
+  "center": {
+    "lat": 57.0242826,
+    "lon": 24.1382192
+  },
+  "tags": {
+    "amenity": "car_wash",
+    "automated": "yes",
+    "brand": "Circle K",
+    "brand:wikidata": "Q3268010",
+    "building": "yes",
+    "check_date": "2024-12-29",
+    "name": "Circle K",
+    "self_service": "no"
+  }
+},
+{
+  "type": "way",
+  "id": 61896092,
+  "center": {
+    "lat": 56.9482636,
+    "lon": 24.0223340
+  },
+  "tags": {
+    "addr:city": "Rīga",
+    "addr:country": "LV",
+    "addr:housenumber": "62A",
+    "addr:postcode": "LV-1029",
+    "addr:street": "Rostokas iela",
+    "amenity": "car_wash",
+    "building": "yes",
+    "ref:LV:addr": "103155963"
+  }
+},
+{
+  "type": "way",
+  "id": 67091814,
+  "center": {
+    "lat": 57.3125016,
+    "lon": 25.2989596
+  },
+  "tags": {
+    "amenity": "car_wash",
+    "building": "yes",
+    "name": "Briks-F",
+    "opening_hours": "Mo-Su 08:00-20:00"
+  }
+},
+{
+  "type": "way",
+  "id": 67729829,
+  "center": {
+    "lat": 57.2960149,
+    "lon": 25.3055316
+  },
+  "tags": {
+    "amenity": "car_wash",
+    "building": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 89228132,
+  "center": {
+    "lat": 56.9309162,
+    "lon": 24.1994494
+  },
+  "tags": {
+    "addr:city": "Rīga",
+    "addr:country": "LV",
+    "addr:housenumber": "16",
+    "addr:postcode": "LV-1073",
+    "addr:street": "Katlakalna iela",
+    "amenity": "car_wash",
+    "automated": "yes",
+    "brand": "Circle K",
+    "brand:wikidata": "Q3268010",
+    "brand:wikipedia": "en:Circle K",
+    "building": "yes",
+    "check_date": "2026-01-15",
+    "name": "Circle K",
+    "old_addr:housenumber": "76A",
+    "old_addr:street": "Lubānas iela",
+    "ref:LV:addr": "101934451",
+    "self_service": "no"
+  }
+},
+{
+  "type": "way",
+  "id": 89390874,
+  "center": {
+    "lat": 56.9105428,
+    "lon": 24.0871856
+  },
+  "tags": {
+    "addr:city": "Rīga",
+    "addr:country": "LV",
+    "addr:housenumber": "144A",
+    "addr:postcode": "LV-1058",
+    "addr:street": "Vienības gatve",
+    "amenity": "car_wash",
+    "automated": "yes",
+    "building": "yes",
+    "check_date": "2024-01-27",
+    "name": "1un2",
+    "old_addr:housenumber": "144",
+    "ref:LV:addr": "106743995",
+    "self_service": "no"
+  }
+},
+{
+  "type": "way",
+  "id": 89954250,
+  "center": {
+    "lat": 56.9423975,
+    "lon": 24.2413500
+  },
+  "tags": {
+    "amenity": "car_wash",
+    "automated": "yes",
+    "building": "yes",
+    "building:levels": "1",
+    "self_service": "no"
+  }
+},
+{
+  "type": "way",
+  "id": 90274269,
+  "center": {
+    "lat": 56.9287266,
+    "lon": 24.1569844
+  },
+  "tags": {
+    "amenity": "car_wash",
+    "automated": "yes",
+    "brand": "Circle K",
+    "brand:wikidata": "Q3268010",
+    "brand:wikipedia": "en:Circle K",
+    "building": "utility",
+    "name": "Circle K",
+    "self_service": "no"
+  }
+},
+{
+  "type": "way",
+  "id": 93420800,
+  "center": {
+    "lat": 56.9645646,
+    "lon": 24.1694774
+  },
+  "tags": {
+    "addr:city": "Rīga",
+    "addr:country": "LV",
+    "addr:housenumber": "14",
+    "addr:postcode": "LV-1084",
+    "addr:street": "Gustava Zemgala gatve",
+    "amenity": "car_wash",
+    "automated": "no",
+    "building": "yes",
+    "check_date": "2026-02-13",
+    "name": "Enri",
+    "old_addr:housenumber": "8",
+    "old_addr:street": "Stārķu iela",
+    "opening_hours": "Mo-Fr 08:00-21:00; Sa-Su 09:00-20:00",
+    "ref:LV:addr": "101997408"
+  }
+},
+{
+  "type": "way",
+  "id": 105115699,
+  "center": {
+    "lat": 56.9765673,
+    "lon": 23.8598720
+  },
+  "tags": {
+    "addr:city": "Jūrmala",
+    "addr:country": "LV",
+    "addr:housenumber": "31",
+    "addr:postcode": "LV-2010",
+    "addr:street": "Viestura iela",
+    "amenity": "car_wash",
+    "building": "yes",
+    "ref:LV:addr": "103164023",
+    "source": "Jūrmalas Domes Pilsētplānošanas nodaļa"
+  }
+},
+{
+  "type": "way",
+  "id": 105117352,
+  "center": {
+    "lat": 56.9591651,
+    "lon": 23.6108384
+  },
+  "tags": {
+    "addr:city": "Jūrmala",
+    "addr:country": "LV",
+    "addr:housenumber": "3",
+    "addr:postcode": "LV-2016",
+    "addr:street": "Putnu iela",
+    "amenity": "car_wash",
+    "building": "yes",
+    "building:levels": "1",
+    "opening_hours": "09:00-21:00",
+    "ref:LV:addr": "101734525",
+    "roof:shape": "flat",
+    "source": "Jūrmalas Domes Pilsētplānošanas nodaļa"
+  }
+},
+{
+  "type": "way",
+  "id": 115627862,
+  "center": {
+    "lat": 56.9677191,
+    "lon": 24.1469111
+  },
+  "tags": {
+    "addr:city": "Rīga",
+    "addr:country": "LV",
+    "addr:housenumber": "2F",
+    "addr:postcode": "LV-1012",
+    "addr:street": "Senču iela",
+    "amenity": "car_wash",
+    "automated": "no",
+    "building": "yes",
+    "building:levels": "2",
+    "building:material": "brick",
+    "name": "AutoRings",
+    "old_addr:housenumber": "169",
+    "old_addr:street": "Brīvības iela",
+    "operator": "AutoRings",
+    "ref:LV:addr": "106585327",
+    "roof:shape": "flat",
+    "self_service": "no"
+  }
+},
+{
+  "type": "way",
+  "id": 116725770,
+  "center": {
+    "lat": 56.9307630,
+    "lon": 24.1845677
+  },
+  "tags": {
+    "addr:city": "Rīga",
+    "addr:country": "LV",
+    "addr:housenumber": "64A",
+    "addr:postcode": "LV-1073",
+    "addr:street": "Lubānas iela",
+    "amenity": "car_wash",
+    "automated": "yes",
+    "building": "yes",
+    "building:levels": "1",
+    "check_date": "2026-05-09",
+    "name": "EasyWash",
+    "old_addr:housenumber": "64",
+    "operator": "Neste",
+    "ref:LV:addr": "106826174",
+    "self_service": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 120689239,
+  "center": {
+    "lat": 56.9661115,
+    "lon": 24.1459745
+  },
+  "tags": {
+    "addr:city": "Rīga",
+    "addr:country": "LV",
+    "addr:housenumber": "176B",
+    "addr:postcode": "LV-1012",
+    "addr:street": "Brīvības iela",
+    "amenity": "car_wash",
+    "automated": "yes",
+    "brand": "Circle K",
+    "brand:wikidata": "Q3268010",
+    "brand:wikipedia": "en:Circle K",
+    "building": "yes",
+    "check_date": "2026-11-21",
+    "name": "Circle K",
+    "operator": "Circle K",
+    "ref:LV:addr": "106778996",
+    "self_service": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 121481137,
+  "center": {
+    "lat": 56.9477706,
+    "lon": 24.2008576
+  },
+  "tags": {
+    "addr:city": "Rīga",
+    "addr:country": "LV",
+    "addr:housenumber": "77 k-1",
+    "addr:postcode": "LV-1082",
+    "addr:street": "Augusta Deglava iela",
+    "amenity": "car_wash",
+    "automated": "no",
+    "building": "yes",
+    "old_addr:housenumber": "77",
+    "ref:LV:addr": "106747133",
+    "self_service": "no"
+  }
+},
+{
+  "type": "way",
+  "id": 127181919,
+  "center": {
+    "lat": 56.9741494,
+    "lon": 24.1678376
+  },
+  "tags": {
+    "amenity": "car_wash",
+    "automated": "yes",
+    "brand": "Circle K",
+    "brand:wikidata": "Q3268010",
+    "brand:wikipedia": "en:Circle K",
+    "building": "yes",
+    "building:levels": "1",
+    "check_date": "2026-12-15",
+    "name": "Circle K",
+    "opening_hours": "24/7",
+    "operator": "Circle K",
+    "roof:levels": "0",
+    "roof:shape": "flat",
+    "self_service": "no"
+  }
+},
+{
+  "type": "way",
+  "id": 133721806,
+  "center": {
+    "lat": 56.9280148,
+    "lon": 24.0172094
+  },
+  "tags": {
+    "amenity": "car_wash",
+    "automated": "yes",
+    "brand": "Circle K",
+    "brand:wikidata": "Q3268010",
+    "building": "yes",
+    "name": "Circle K",
+    "operator": "Circle K",
+    "self_service": "no"
+  }
+},
+{
+  "type": "way",
+  "id": 134362006,
+  "center": {
+    "lat": 56.9522114,
+    "lon": 24.0608213
+  },
+  "tags": {
+    "addr:city": "Rīga",
+    "addr:country": "LV",
+    "addr:housenumber": "7",
+    "addr:postcode": "LV-1007",
+    "addr:street": "Konsula iela",
+    "amenity": "car_wash",
+    "automated": "no",
+    "building": "yes",
+    "check_date": "2025-09-19",
+    "ref:LV:addr": "101914727",
+    "self_service": "only"
+  }
+},
+{
+  "type": "way",
+  "id": 135805296,
+  "center": {
+    "lat": 56.9710293,
+    "lon": 24.1343008
+  },
+  "tags": {
+    "addr:city": "Rīga",
+    "addr:country": "LV",
+    "addr:housenumber": "104",
+    "addr:postcode": "LV-1013",
+    "addr:street": "Krišjāņa Valdemāra iela",
+    "amenity": "car_wash",
+    "automated": "yes",
+    "brand": "Circle K",
+    "brand:wikidata": "Q3268010",
+    "brand:wikipedia": "en:Circle K",
+    "brushless": "no",
+    "building": "commercial",
+    "building:levels": "1",
+    "check_date": "2026-10-14",
+    "name": "Circle K",
+    "ref:LV:addr": "101133408",
+    "roof:shape": "flat",
+    "self_service": "no",
+    "source": "Rīgas ĢeoMetrs, 29.02.2012"
+  }
+},
+{
+  "type": "way",
+  "id": 152768522,
+  "center": {
+    "lat": 56.9385676,
+    "lon": 24.2163271
+  },
+  "tags": {
+    "amenity": "car_wash",
+    "building": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 153531500,
+  "center": {
+    "lat": 56.9330191,
+    "lon": 24.1652505
+  },
+  "tags": {
+    "addr:city": "Rīga",
+    "addr:country": "LV",
+    "addr:housenumber": "24",
+    "addr:postcode": "LV-1019",
+    "addr:street": "Lubānas iela",
+    "amenity": "car_wash",
+    "automated": "no",
+    "building": "utility",
+    "name": "Automazgātava",
+    "ref:LV:addr": "101933835",
+    "self_service": "only"
+  }
+},
+{
+  "type": "way",
+  "id": 154080874,
+  "center": {
+    "lat": 56.9440364,
+    "lon": 24.0069784
+  },
+  "tags": {
+    "addr:city": "Rīga",
+    "addr:country": "LV",
+    "addr:housenumber": "9A",
+    "addr:postcode": "LV-1029",
+    "addr:street": "Imantas 17. līnija",
+    "amenity": "car_wash",
+    "automated": "no",
+    "building": "yes",
+    "name": "Genarts",
+    "opening_hours": "Mo-Su 09:00-22:00",
+    "phone": "+37126002992",
+    "ref:LV:addr": "101835880",
+    "self_service": "no",
+    "website": "https://genarts.lv/"
+  }
+},
+{
+  "type": "way",
+  "id": 159190534,
+  "center": {
+    "lat": 56.9534484,
+    "lon": 24.1423862
+  },
+  "tags": {
+    "addr:city": "Rīga",
+    "addr:country": "LV",
+    "addr:housenumber": "2B",
+    "addr:postcode": "LV-1009",
+    "addr:street": "Krāsotāju iela",
+    "amenity": "car_wash",
+    "automated": "no",
+    "building": "utility",
+    "check_date": "2025-07-16",
+    "name": "Centra mazgātava",
+    "old_addr:housenumber": "2",
+    "opening_hours": "Mo-Su 09:00-20:00",
+    "ref:LV:addr": "106777174",
+    "self_service": "no"
+  }
+},
+{
+  "type": "way",
+  "id": 159807989,
+  "center": {
+    "lat": 56.9384930,
+    "lon": 24.0902368
+  },
+  "tags": {
+    "addr:city": "Rīga",
+    "addr:country": "LV",
+    "addr:housenumber": "14",
+    "addr:postcode": "LV-1048",
+    "addr:street": "Uzvaras bulvāris",
+    "amenity": "car_wash",
+    "automated": "no",
+    "building": "retail",
+    "building:levels": "1",
+    "name": "Automazgātava",
+    "old_addr:housenumber": "16",
+    "ref:LV:addr": "101129586",
+    "roof:shape": "hipped",
+    "self_service": "no"
+  }
+},
+{
+  "type": "way",
+  "id": 161157195,
+  "center": {
+    "lat": 56.9276197,
+    "lon": 24.0397078
+  },
+  "tags": {
+    "addr:city": "Rīga",
+    "addr:country": "LV",
+    "addr:housenumber": "86E",
+    "addr:postcode": "LV-1046",
+    "addr:street": "Kārļa Ulmaņa gatve",
+    "amenity": "car_wash",
+    "automated": "no",
+    "building": "yes",
+    "check_date": "2025-04-05",
+    "name": "Pit Stop",
+    "ref:LV:addr": "105328765",
+    "self_service": "no",
+    "source": "Rīgas ĢeoMetrs, 29.02.2012"
+  }
+},
+{
+  "type": "way",
+  "id": 162044065,
+  "center": {
+    "lat": 56.6473858,
+    "lon": 23.6989362
+  },
+  "tags": {
+    "addr:city": "Jelgava",
+    "addr:country": "LV",
+    "addr:housenumber": "16",
+    "addr:postcode": "LV-3001",
+    "addr:street": "Aspazijas iela",
+    "amenity": "car_wash",
+    "building": "yes",
+    "opening_hours": "08:00-19:00",
+    "ref:LV:addr": "101169146"
+  }
+},
+{
+  "type": "way",
+  "id": 169896275,
+  "center": {
+    "lat": 56.5375889,
+    "lon": 27.6953372
+  },
+  "tags": {
+    "addr:city": "Ludza",
+    "addr:country": "LV",
+    "addr:district": "Ludzas novads",
+    "addr:housenumber": "5",
+    "addr:postcode": "LV-5701",
+    "addr:street": "Latgales iela",
+    "amenity": "car_wash",
+    "automated": "no",
+    "building": "yes",
+    "name": "My Wash",
+    "opening_hours": "24/7",
+    "operator": "My Wash",
+    "ref:LV:addr": "101414073",
+    "self_service": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 170029028,
+  "center": {
+    "lat": 56.5179914,
+    "lon": 27.3362761
+  },
+  "tags": {
+    "addr:city": "Rēzekne",
+    "addr:country": "LV",
+    "addr:housenumber": "20",
+    "addr:postcode": "LV-4601",
+    "addr:street": "Dzelzceļnieku iela",
+    "amenity": "car_wash",
+    "building": "yes",
+    "ref:LV:addr": "105898810"
+  }
+},
+{
+  "type": "way",
+  "id": 180305168,
+  "center": {
+    "lat": 56.6569548,
+    "lon": 23.7433456
+  },
+  "tags": {
+    "addr:city": "Jelgava",
+    "addr:country": "LV",
+    "addr:housenumber": "1",
+    "addr:postcode": "LV-3002",
+    "addr:street": "Brīvības bulvāris",
+    "amenity": "car_wash",
+    "automated": "yes",
+    "brand": "Circle K",
+    "brand:wikidata": "Q3268010",
+    "brand:wikipedia": "en:Circle K",
+    "building": "yes",
+    "name": "Circle K",
+    "opening_hours": "24/7",
+    "payment:contactless": "yes",
+    "payment:credit_cards": "yes",
+    "payment:debit_cards": "yes",
+    "ref:LV:addr": "101757431",
+    "self_service": "no"
+  }
+},
+{
+  "type": "way",
+  "id": 180889510,
+  "center": {
+    "lat": 55.8781644,
+    "lon": 26.5337679
+  },
+  "tags": {
+    "addr:city": "Daugavpils",
+    "addr:country": "LV",
+    "addr:housenumber": "45A",
+    "addr:postcode": "LV-5404",
+    "addr:street": "Varšavas iela",
+    "amenity": "car_wash",
+    "building": "yes",
+    "name": "Automazgāšana",
+    "opening_hours": "Mo-Sa 08:30-17:00",
+    "ref:LV:addr": "103827382"
+  }
+},
+{
+  "type": "way",
+  "id": 181836551,
+  "center": {
+    "lat": 56.9739204,
+    "lon": 24.1026935
+  },
+  "tags": {
+    "addr:city": "Rīga",
+    "addr:country": "LV",
+    "addr:housenumber": "35A",
+    "addr:postcode": "LV-1045",
+    "addr:street": "Katrīnas dambis",
+    "amenity": "car_wash",
+    "building": "yes",
+    "name": "Car Wash 24/7",
+    "ref:LV:addr": "101842693"
+  }
+},
+{
+  "type": "way",
+  "id": 183943584,
+  "center": {
+    "lat": 56.9218452,
+    "lon": 24.1078243
+  },
+  "tags": {
+    "addr:city": "Rīga",
+    "addr:country": "LV",
+    "addr:housenumber": "75",
+    "addr:postcode": "LV-1004",
+    "addr:street": "Mūkusalas iela",
+    "amenity": "car_wash",
+    "automated": "yes",
+    "brand": "Circle K",
+    "brand:wikidata": "Q3268010",
+    "brand:wikipedia": "en:Circle K",
+    "building": "yes",
+    "name": "Circle K",
+    "ref:LV:addr": "101955450",
+    "self_service": "no"
+  }
+},
+{
+  "type": "way",
+  "id": 185801630,
+  "center": {
+    "lat": 56.6264614,
+    "lon": 23.2881602
+  },
+  "tags": {
+    "amenity": "car_wash",
+    "automated": "yes",
+    "building": "yes",
+    "building:levels": "1",
+    "name": "Circle K"
+  }
+},
+{
+  "type": "way",
+  "id": 193460085,
+  "center": {
+    "lat": 56.9153218,
+    "lon": 24.1209793
+  },
+  "tags": {
+    "addr:city": "Rīga",
+    "addr:country": "LV",
+    "addr:housenumber": "100",
+    "addr:postcode": "LV-1004",
+    "addr:street": "Mūkusalas iela",
+    "amenity": "car_wash",
+    "automated": "yes",
+    "building": "yes",
+    "building:levels": "1",
+    "name": "PRO BRO Express",
+    "old_addr:housenumber": "80",
+    "opening_hours": "Mo-Fr 07:30-21:00; Sa 08:00-21:00; Su 09:00-21:00",
+    "ref:LV:addr": "106587226",
+    "self_service": "yes",
+    "website": "https://probroexpress.com/lv/mazgatava-mukusalas-iela-100"
+  }
+},
+{
+  "type": "way",
+  "id": 200480203,
+  "center": {
+    "lat": 56.4927457,
+    "lon": 25.8712686
+  },
+  "tags": {
+    "addr:city": "Jēkabpils",
+    "addr:country": "LV",
+    "addr:district": "Jēkabpils novads",
+    "addr:housenumber": "4",
+    "addr:postcode": "LV-5201",
+    "addr:street": "Zemgales iela",
+    "amenity": "car_wash",
+    "building": "yes",
+    "name": "Ehrle",
+    "ref:LV:addr": "102240762",
+    "source": "Jēkabpils territorial plan, 2009"
+  }
+},
+{
+  "type": "way",
+  "id": 208192220,
+  "center": {
+    "lat": 56.8160318,
+    "lon": 24.5873576
+  },
+  "tags": {
+    "amenity": "car_wash",
+    "automated": "yes",
+    "brand": "Circle K",
+    "brand:wikidata": "Q3268010",
+    "building": "yes",
+    "level": "1",
+    "name": "Circle K",
+    "opening_hours": "24/7"
+  }
+},
+{
+  "type": "way",
+  "id": 208959795,
+  "center": {
+    "lat": 56.9142226,
+    "lon": 24.0879558
+  },
+  "tags": {
+    "addr:city": "Rīga",
+    "addr:country": "LV",
+    "addr:housenumber": "122",
+    "addr:postcode": "LV-1004",
+    "addr:street": "Vienības gatve",
+    "amenity": "car_wash",
+    "automated": "no",
+    "building": "yes",
+    "name": "Automazgātava",
+    "ref:LV:addr": "106717986",
+    "self_service": "no"
+  }
+},
+{
+  "type": "way",
+  "id": 218624267,
+  "center": {
+    "lat": 56.6829301,
+    "lon": 22.4712284
+  },
+  "tags": {
+    "amenity": "car_wash",
+    "automated": "yes",
+    "brand": "Circle K",
+    "brand:wikidata": "Q3268010",
+    "brand:wikipedia": "en:Circle K",
+    "building": "yes",
+    "name": "Circle K",
+    "self_service": "no"
+  }
+},
+{
+  "type": "way",
+  "id": 222274403,
+  "center": {
+    "lat": 56.9320426,
+    "lon": 24.2080438
+  },
+  "tags": {
+    "addr:city": "Rīga",
+    "addr:country": "LV",
+    "addr:housenumber": "129C",
+    "addr:postcode": "LV-1021",
+    "addr:street": "Lubānas iela",
+    "amenity": "car_wash",
+    "building": "yes",
+    "name": "AUTOMAZGĀTAVA",
+    "ref:LV:addr": "104060615"
+  }
+},
+{
+  "type": "way",
+  "id": 231852850,
+  "center": {
+    "lat": 57.1135264,
+    "lon": 24.6303482
+  },
+  "tags": {
+    "amenity": "car_wash",
+    "building": "yes",
+    "internet_access": "wlan",
+    "opening_hours": "24/7",
+    "phone": "+371 28658888",
+    "self_service": "yes",
+    "source": "Bing Sat",
+    "website": "http://www.ehrle.com"
+  }
+},
+{
+  "type": "way",
+  "id": 232756845,
+  "center": {
+    "lat": 56.9545787,
+    "lon": 23.9180479
+  },
+  "tags": {
+    "amenity": "car_wash",
+    "building": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 236946408,
+  "center": {
+    "lat": 56.9677017,
+    "lon": 21.9603940
+  },
+  "tags": {
+    "amenity": "car_wash",
+    "building": "yes",
+    "height": "6",
+    "name": "Automazgātava",
+    "opening_hours": "24/7",
+    "payment:coins": "yes",
+    "roof:colour": "gray",
+    "roof:height": "1.5",
+    "roof:shape": "gabled",
+    "self_service": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 247564886,
+  "center": {
+    "lat": 56.9413050,
+    "lon": 24.0214844
+  },
+  "tags": {
+    "addr:city": "Rīga",
+    "addr:country": "LV",
+    "addr:housenumber": "49",
+    "addr:postcode": "LV-1029",
+    "addr:street": "Apuzes iela",
+    "amenity": "car_wash",
+    "automated": "yes",
+    "building": "yes",
+    "name": "Viada",
+    "old_addr:housenumber": "3",
+    "old_addr:street": "Skrīnes iela",
+    "operator": "Viada",
+    "ref:LV:addr": "106276948",
+    "self_service": "no"
+  }
+},
+{
+  "type": "way",
+  "id": 305593009,
+  "center": {
+    "lat": 56.5156067,
+    "lon": 21.0185144
+  },
+  "tags": {
+    "amenity": "car_wash",
+    "automated": "yes",
+    "brand": "Circle K",
+    "brand:wikidata": "Q3268010",
+    "brand:wikipedia": "en:Circle K",
+    "building": "yes",
+    "name": "Circle K",
+    "opening_hours": "24/7",
+    "operator": "Circle K",
+    "source": "Liepājas pilsētas teritorijas plānojums"
+  }
+},
+{
+  "type": "way",
+  "id": 327117243,
+  "center": {
+    "lat": 56.9609115,
+    "lon": 24.0539753
+  },
+  "tags": {
+    "addr:city": "Rīga",
+    "addr:country": "LV",
+    "addr:housenumber": "96",
+    "addr:postcode": "LV-1007",
+    "addr:street": "Slokas iela",
+    "amenity": "car_wash",
+    "name": "Puto",
+    "ref:LV:addr": "101135678",
+    "self_service": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 416704857,
+  "center": {
+    "lat": 57.7771724,
+    "lon": 26.0232486
+  },
+  "tags": {
+    "addr:city": "Valka",
+    "addr:country": "LV",
+    "addr:district": "Valkas novads",
+    "addr:housenumber": "12",
+    "addr:postcode": "LV-4701",
+    "addr:street": "Rīgas iela",
+    "alt_name": "PUTO automazgātava",
+    "amenity": "car_wash",
+    "automated": "no",
+    "building": "roof",
+    "check_date": "2025-06-19",
+    "name": "Puto Valka",
+    "opening_hours": "24/7",
+    "ref:LV:addr": "102063943",
+    "self_service": "yes",
+    "website": "https://puto.lv/"
+  }
+},
+{
+  "type": "way",
+  "id": 438471963,
+  "center": {
+    "lat": 56.8312341,
+    "lon": 24.2327516
+  },
+  "tags": {
+    "amenity": "car_wash",
+    "building": "yes",
+    "name": "Fresh Car",
+    "phone": "+371 221 19932"
+  }
+},
+{
+  "type": "way",
+  "id": 477959974,
+  "center": {
+    "lat": 56.4876915,
+    "lon": 21.0175657
+  },
+  "tags": {
+    "addr:city": "Liepāja",
+    "addr:country": "LV",
+    "addr:housenumber": "169",
+    "addr:postcode": "LV-3407",
+    "addr:street": "Ganību iela",
+    "amenity": "car_wash",
+    "name": "Wash & Drive",
+    "opening_hours": "24/7",
+    "ref:LV:addr": "102407842",
+    "self_service": "yes",
+    "website": "https://www.washanddrive.lv"
+  }
+},
+{
+  "type": "way",
+  "id": 485942994,
+  "center": {
+    "lat": 57.0701387,
+    "lon": 24.3208224
+  },
+  "tags": {
+    "addr:city": "Ādaži",
+    "addr:country": "LV",
+    "addr:district": "Ādažu novads",
+    "addr:housenumber": "3A",
+    "addr:postcode": "LV-2164",
+    "addr:street": "Rīgas gatve",
+    "amenity": "car_wash",
+    "building": "roof",
+    "check_date": "2026-12-05",
+    "check_date:opening_hours": "2025-10-21",
+    "name": "Puto",
+    "opening_hours": "24/7",
+    "ref:LV:addr": "105203358",
+    "self_service": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 525036457,
+  "center": {
+    "lat": 56.9316725,
+    "lon": 24.1984932
+  },
+  "tags": {
+    "addr:city": "Rīga",
+    "addr:country": "LV",
+    "addr:housenumber": "76C",
+    "addr:postcode": "LV-1073",
+    "addr:street": "Lubānas iela",
+    "amenity": "car_wash",
+    "automated": "no",
+    "building": "yes",
+    "check_date": "2025-12-15",
+    "name": "CARWASH Service",
+    "opening_hours": "24/7",
+    "ref:LV:addr": "106200460",
+    "self_service": "only",
+    "wheelchair": "limited"
+  }
+},
+{
+  "type": "way",
+  "id": 530848060,
+  "center": {
+    "lat": 57.5366116,
+    "lon": 25.4042481
+  },
+  "tags": {
+    "addr:city": "Valmiera",
+    "addr:country": "LV",
+    "addr:district": "Valmieras novads",
+    "addr:housenumber": "1",
+    "addr:postcode": "LV-4201",
+    "addr:street": "Matīšu šoseja",
+    "amenity": "car_wash",
+    "building": "yes",
+    "name": "CarWash automazgātava",
+    "ref:LV:addr": "106632477"
+  }
+},
+{
+  "type": "way",
+  "id": 547126936,
+  "center": {
+    "lat": 56.9506365,
+    "lon": 24.1849713
+  },
+  "tags": {
+    "amenity": "car_wash",
+    "automated": "yes",
+    "brand": "Circle K",
+    "brand:wikidata": "Q3268010",
+    "brand:wikipedia": "en:Circle K",
+    "building": "yes",
+    "name": "Circle K",
+    "opening_hours": "24/7",
+    "operator": "Circle K",
+    "phone": "+371 25488911",
+    "self_service": "no",
+    "website": "https://www.circlek.lv/lv_LV/pg1334073174978/st1/Stacijut%C4%ABkls.html?stationid=63011&countryid=lv"
+  }
+},
+{
+  "type": "way",
+  "id": 571126231,
+  "center": {
+    "lat": 56.8173977,
+    "lon": 24.5747175
+  },
+  "tags": {
+    "amenity": "car_wash",
+    "building": "yes",
+    "check_date": "2025-05-11",
+    "name": "Adri",
+    "opening_hours": "24/7",
+    "self_service": "yes",
+    "website": "https://www.adri.lv/"
+  }
+},
+{
+  "type": "way",
+  "id": 572705946,
+  "center": {
+    "lat": 56.6297214,
+    "lon": 23.3010264
+  },
+  "tags": {
+    "addr:city": "Dobele",
+    "addr:country": "LV",
+    "addr:district": "Dobeles novads",
+    "addr:housenumber": "66",
+    "addr:postcode": "LV-3701",
+    "addr:street": "Brīvības iela",
+    "amenity": "car_wash",
+    "building": "yes",
+    "name": "CarWash",
+    "operator": "Ehrle",
+    "ref:LV:addr": "102263572",
+    "self_service": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 597401006,
+  "center": {
+    "lat": 56.9877697,
+    "lon": 24.2453445
+  },
+  "tags": {
+    "addr:city": "Rīga",
+    "addr:country": "LV",
+    "addr:housenumber": "4",
+    "addr:postcode": "LV-1024",
+    "addr:street": "Juglas iela",
+    "amenity": "car_wash",
+    "automated": "no",
+    "building": "roof",
+    "name": "Ehrle",
+    "opening_hours": "Mo-Su 06:00-23:00",
+    "ref:LV:addr": "101905084",
+    "self_service": "only"
+  }
+},
+{
+  "type": "way",
+  "id": 628612293,
+  "center": {
+    "lat": 55.8745739,
+    "lon": 26.5521068
+  },
+  "tags": {
+    "addr:city": "Daugavpils",
+    "addr:country": "LV",
+    "addr:housenumber": "5A",
+    "addr:postcode": "LV-5404",
+    "addr:street": "Jelgavas iela",
+    "amenity": "car_wash",
+    "automated": "no",
+    "building": "roof",
+    "building:levels": "1",
+    "name": "Ehrle",
+    "ref:LV:addr": "102544976",
+    "self_service": "only"
+  }
+},
+{
+  "type": "way",
+  "id": 704275190,
+  "center": {
+    "lat": 57.5301485,
+    "lon": 25.3926083
+  },
+  "tags": {
+    "amenity": "car_wash",
+    "automated": "yes",
+    "brand": "Circle K",
+    "brand:wikidata": "Q3268010",
+    "building": "yes",
+    "layer": "1",
+    "name": "Circle K",
+    "opening_hours": "24/7",
+    "self_service": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 772769327,
+  "center": {
+    "lat": 56.9455274,
+    "lon": 24.2460129
+  },
+  "tags": {
+    "addr:city": "Ulbroka",
+    "addr:country": "LV",
+    "addr:district": "Ropažu novads",
+    "addr:housenumber": "2",
+    "addr:postcode": "LV-2130",
+    "addr:street": "Robežu iela",
+    "addr:subdistrict": "Stopiņu pagasts",
+    "amenity": "car_wash",
+    "check_date": "2025-10-21",
+    "check_date:opening_hours": "2025-10-21",
+    "landuse": "commercial",
+    "name": "Puto",
+    "opening_hours": "24/7",
+    "ref:LV:addr": "103018114",
+    "self_service": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 779649120,
+  "center": {
+    "lat": 56.9022229,
+    "lon": 24.0496471
+  },
+  "tags": {
+    "amenity": "car_wash",
+    "automated": "no",
+    "building": "yes",
+    "name": "Ehrle",
+    "opening_hours": "24/7",
+    "self_service": "only"
+  }
+},
+{
+  "type": "way",
+  "id": 788007961,
+  "center": {
+    "lat": 56.8641008,
+    "lon": 26.2310860
+  },
+  "tags": {
+    "addr:city": "Madona",
+    "addr:country": "LV",
+    "addr:district": "Madonas novads",
+    "addr:housenumber": "61H",
+    "addr:postcode": "LV-4801",
+    "addr:street": "Saules iela",
+    "amenity": "car_wash",
+    "building": "yes",
+    "ref:LV:addr": "106788628"
+  }
+},
+{
+  "type": "way",
+  "id": 792489701,
+  "center": {
+    "lat": 56.9623818,
+    "lon": 21.9824228
+  },
+  "tags": {
+    "addr:city": "Kuldīga",
+    "addr:country": "LV",
+    "addr:district": "Kuldīgas novads",
+    "addr:housenumber": "61",
+    "addr:postcode": "LV-3301",
+    "addr:street": "Jelgavas iela",
+    "amenity": "car_wash",
+    "automated": "no",
+    "building": "roof",
+    "check_date": "2026-06-20",
+    "name": "Divi Vienā",
+    "opening_hours": "24/7",
+    "ref:LV:addr": "105344064",
+    "self_service": "only"
+  }
+},
+{
+  "type": "way",
+  "id": 800142992,
+  "center": {
+    "lat": 57.0720961,
+    "lon": 24.3204233
+  },
+  "tags": {
+    "addr:city": "Ādaži",
+    "addr:country": "LV",
+    "addr:district": "Ādažu novads",
+    "addr:housenumber": "7",
+    "addr:postcode": "LV-2164",
+    "addr:street": "Rīgas gatve",
+    "amenity": "car_wash",
+    "building": "yes",
+    "building:levels": "1",
+    "check_date": "2026-11-08",
+    "name": "LaserWash",
+    "ref:LV:addr": "105446444"
+  }
+},
+{
+  "type": "way",
+  "id": 809614946,
+  "center": {
+    "lat": 55.8747543,
+    "lon": 26.5453810
+  },
+  "tags": {
+    "addr:city": "Daugavpils",
+    "addr:country": "LV",
+    "addr:housenumber": "105B",
+    "addr:postcode": "LV-5404",
+    "addr:street": "18. novembra iela",
+    "amenity": "car_wash",
+    "building": "roof",
+    "name": "Wash & Drive",
+    "opening_hours": "24/7",
+    "ref:LV:addr": "104659270",
+    "self_service": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 830759108,
+  "center": {
+    "lat": 56.6369698,
+    "lon": 23.7128710
+  },
+  "tags": {
+    "addr:city": "Jelgava",
+    "addr:country": "LV",
+    "addr:housenumber": "20E",
+    "addr:postcode": "LV-3008",
+    "addr:street": "Rūpniecības iela",
+    "amenity": "car_wash",
+    "automated": "no",
+    "building": "roof",
+    "ref:LV:addr": "104967468",
+    "self_service": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 845417688,
+  "center": {
+    "lat": 56.9319301,
+    "lon": 24.1472259
+  },
+  "tags": {
+    "addr:city": "Rīga",
+    "addr:country": "LV",
+    "addr:housenumber": "81",
+    "addr:postcode": "LV-1003",
+    "addr:street": "Krasta iela",
+    "amenity": "car_wash",
+    "building": "yes",
+    "old_addr:housenumber": "79",
+    "ref:LV:addr": "106784741",
+    "self_service": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 871112252,
+  "center": {
+    "lat": 56.9586989,
+    "lon": 23.9970434
+  },
+  "tags": {
+    "addr:city": "Rīga",
+    "addr:country": "LV",
+    "addr:housenumber": "145",
+    "addr:postcode": "LV-1069",
+    "addr:street": "Kurzemes prospekts",
+    "amenity": "car_wash",
+    "automated": "yes",
+    "building": "yes",
+    "name": "Puto",
+    "opening_hours": "24/7",
+    "ref:LV:addr": "101921548",
+    "self_service": "no"
+  }
+},
+{
+  "type": "way",
+  "id": 894728917,
+  "center": {
+    "lat": 56.9615283,
+    "lon": 23.6166418
+  },
+  "tags": {
+    "addr:city": "Jūrmala",
+    "addr:country": "LV",
+    "addr:housenumber": "36",
+    "addr:postcode": "LV-2016",
+    "addr:street": "Talsu šoseja",
+    "amenity": "car_wash",
+    "automated": "no",
+    "building": "roof",
+    "building:levels": "1",
+    "check_date": "2024-07-10",
+    "name": "Ehrle",
+    "opening_hours": "24/7",
+    "ref:LV:addr": "102486348",
+    "self_service": "yes",
+    "website": "http://ehrle.com"
+  }
+},
+{
+  "type": "way",
+  "id": 905109464,
+  "center": {
+    "lat": 56.6082715,
+    "lon": 25.2561113
+  },
+  "tags": {
+    "addr:city": "Aizkraukle",
+    "addr:country": "LV",
+    "addr:district": "Aizkraukles novads",
+    "addr:housenumber": "29B",
+    "addr:postcode": "LV-5101",
+    "addr:street": "Gaismas iela",
+    "amenity": "car_wash",
+    "building": "yes",
+    "ref:LV:addr": "106422291"
+  }
+},
+{
+  "type": "way",
+  "id": 908933139,
+  "center": {
+    "lat": 56.6003826,
+    "lon": 24.2099940
+  },
+  "tags": {
+    "addr:city": "Iecava",
+    "addr:country": "LV",
+    "addr:district": "Bauskas novads",
+    "addr:housenumber": "48",
+    "addr:postcode": "LV-3913",
+    "addr:street": "Zemgales iela",
+    "amenity": "car_wash",
+    "automated": "no",
+    "brand": "MagiClean",
+    "building": "roof",
+    "height": "5",
+    "level": "2",
+    "min_height": "4",
+    "name": "MagiClean",
+    "opening_hours": "24/7",
+    "ref:LV:addr": "102318952",
+    "roof:colour": "red",
+    "roof:shape": "flat",
+    "self_service": "only"
+  }
+},
+{
+  "type": "way",
+  "id": 924332107,
+  "center": {
+    "lat": 56.9595844,
+    "lon": 24.0360538
+  },
+  "tags": {
+    "addr:city": "Rīga",
+    "addr:country": "LV",
+    "addr:housenumber": "1",
+    "addr:postcode": "LV-1067",
+    "addr:street": "Skandu iela",
+    "amenity": "car_wash",
+    "automated": "no",
+    "building": "yes",
+    "building:levels": "1",
+    "check_date": "2025-07-06",
+    "name": "Carwash Service",
+    "opening_hours": "24/7",
+    "ref:LV:addr": "106572415",
+    "roof:shape": "flat",
+    "self_service": "only"
+  }
+},
+{
+  "type": "way",
+  "id": 927508512,
+  "center": {
+    "lat": 56.9668773,
+    "lon": 21.9571309
+  },
+  "tags": {
+    "addr:city": "Kuldīga",
+    "addr:country": "LV",
+    "addr:district": "Kuldīgas novads",
+    "addr:housenumber": "1",
+    "addr:postcode": "LV-3301",
+    "addr:street": "Sūru iela",
+    "amenity": "car_wash",
+    "automated": "no",
+    "building": "roof",
+    "check_date": "2026-08-05",
+    "name": "Puto",
+    "old_addr:housenumber": "5",
+    "opening_hours": "24/7",
+    "payment:cash": "yes",
+    "ref:LV:addr": "106831030",
+    "self_service": "only"
+  }
+},
+{
+  "type": "way",
+  "id": 929827377,
+  "center": {
+    "lat": 56.5044386,
+    "lon": 25.8908906
+  },
+  "tags": {
+    "addr:city": "Jēkabpils",
+    "addr:country": "LV",
+    "addr:district": "Jēkabpils novads",
+    "addr:housenumber": "59",
+    "addr:postcode": "LV-5202",
+    "addr:street": "Zīlānu iela",
+    "amenity": "car_wash",
+    "automated": "no",
+    "brand": "Ehrle",
+    "building": "commercial",
+    "contact:facebook": "https://www.facebook.com/ehrlefs",
+    "contact:instagram": "https://www.instagram.com/ehrle.fs/",
+    "contact:linkedin": "https://www.linkedin.com/company/80927217/",
+    "email": "info-lv@ehrle.com",
+    "name": "Ehrle",
+    "operator": "EHRLE FS SIA",
+    "phone": "+371 678 69100",
+    "ref:LV:addr": "101528154",
+    "self_service": "yes",
+    "website": "https://www.ehrle.lv/"
+  }
+},
+{
+  "type": "way",
+  "id": 946134684,
+  "center": {
+    "lat": 57.0900728,
+    "lon": 24.3142250
+  },
+  "tags": {
+    "amenity": "car_wash",
+    "automated": "yes",
+    "building": "yes",
+    "building:levels": "1",
+    "check_date": "2025-10-11",
+    "name": "Viada",
+    "self_service": "no"
+  }
+},
+{
+  "type": "way",
+  "id": 953729616,
+  "center": {
+    "lat": 56.9587214,
+    "lon": 24.2362114
+  },
+  "tags": {
+    "addr:city": "Rīga",
+    "addr:country": "LV",
+    "addr:housenumber": "118",
+    "addr:postcode": "LV-1079",
+    "addr:street": "Biķernieku iela",
+    "amenity": "car_wash",
+    "automated": "no",
+    "building": "roof",
+    "name": "FORAUTO.lv",
+    "opening_hours": "24/7",
+    "operator": "For Auto",
+    "payment:cash": "yes",
+    "ref:LV:addr": "106636878",
+    "self_service": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 961937227,
+  "center": {
+    "lat": 56.7192462,
+    "lon": 21.6146410
+  },
+  "tags": {
+    "addr:city": "Aizpute",
+    "addr:country": "LV",
+    "addr:district": "Dienvidkurzemes novads",
+    "addr:housenumber": "2B",
+    "addr:postcode": "LV-3456",
+    "addr:street": "Ceriņu iela",
+    "amenity": "car_wash",
+    "building": "roof",
+    "old_addr:housenumber": "2A",
+    "ref:LV:addr": "106832362"
+  }
+},
+{
+  "type": "way",
+  "id": 965254160,
+  "center": {
+    "lat": 56.9440430,
+    "lon": 24.2591632
+  },
+  "tags": {
+    "amenity": "car_wash",
+    "automated": "no",
+    "brand": "Ehrle",
+    "brand:wikidata": "Q131412400",
+    "building": "roof",
+    "name": "Ehrle",
+    "opening_hours": "24/7",
+    "self_service": "only"
+  }
+},
+{
+  "type": "way",
+  "id": 966734355,
+  "center": {
+    "lat": 56.9524946,
+    "lon": 23.9357423
+  },
+  "tags": {
+    "addr:city": "Babīte",
+    "addr:country": "LV",
+    "addr:district": "Mārupes novads",
+    "addr:housename": "Ceļavējš",
+    "addr:postcode": "LV-2101",
+    "addr:subdistrict": "Babītes pagasts",
+    "amenity": "car_wash",
+    "building": "yes",
+    "ref:LV:addr": "105886195",
+    "self_service": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 966976840,
+  "center": {
+    "lat": 57.4144105,
+    "lon": 27.0412069
+  },
+  "tags": {
+    "addr:city": "Alūksne",
+    "addr:country": "LV",
+    "addr:district": "Alūksnes novads",
+    "addr:housenumber": "3B",
+    "addr:postcode": "LV-4301",
+    "addr:street": "Gulbenes iela",
+    "amenity": "car_wash",
+    "building": "roof",
+    "layer": "1",
+    "ref:LV:addr": "106993226"
+  }
+},
+{
+  "type": "way",
+  "id": 969857571,
+  "center": {
+    "lat": 56.3659502,
+    "lon": 26.1689814
+  },
+  "tags": {
+    "addr:city": "Līvāni",
+    "addr:country": "LV",
+    "addr:district": "Līvānu novads",
+    "addr:housenumber": "209",
+    "addr:postcode": "LV-5316",
+    "addr:street": "Rīgas iela",
+    "amenity": "car_wash",
+    "brand": "Ehrle",
+    "brand:wikidata": "Q131412400",
+    "building": "roof",
+    "name": "Ehrle",
+    "ref:LV:addr": "103166172"
+  }
+},
+{
+  "type": "way",
+  "id": 971394320,
+  "center": {
+    "lat": 57.3187631,
+    "lon": 25.2661869
+  },
+  "tags": {
+    "addr:city": "Cēsis",
+    "addr:country": "LV",
+    "addr:district": "Cēsu novads",
+    "addr:housenumber": "17",
+    "addr:postcode": "LV-4101",
+    "addr:street": "Lenču iela",
+    "amenity": "car_wash",
+    "area": "yes",
+    "name": "MyWash",
+    "opening_hours": "24/7",
+    "ref:LV:addr": "101583627",
+    "self_service": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 979405228,
+  "center": {
+    "lat": 56.8523026,
+    "lon": 24.3316881
+  },
+  "tags": {
+    "addr:city": "Salaspils",
+    "addr:country": "LV",
+    "addr:district": "Salaspils novads",
+    "addr:housenumber": "1E",
+    "addr:postcode": "LV-2121",
+    "addr:street": "Zviedru iela",
+    "amenity": "car_wash",
+    "automated": "no",
+    "name": "Cleanspot",
+    "opening_hours": "24/7",
+    "payment:coins": "yes",
+    "ref:LV:addr": "105768186",
+    "self_service": "only"
+  }
+},
+{
+  "type": "way",
+  "id": 980637030,
+  "center": {
+    "lat": 56.9322397,
+    "lon": 24.2038828
+  },
+  "tags": {
+    "addr:city": "Rīga",
+    "addr:country": "LV",
+    "addr:housenumber": "2B",
+    "addr:postcode": "LV-1021",
+    "addr:street": "Jukuma Vācieša iela",
+    "amenity": "car_wash",
+    "building": "yes",
+    "check_date": "2025-09-13",
+    "ref:LV:addr": "106638873"
+  }
+},
+{
+  "type": "way",
+  "id": 987415951,
+  "center": {
+    "lat": 56.9508996,
+    "lon": 24.1741149
+  },
+  "tags": {
+    "addr:city": "Rīga",
+    "addr:country": "LV",
+    "addr:housenumber": "51C",
+    "addr:postcode": "LV-1035",
+    "addr:street": "Augusta Deglava iela",
+    "amenity": "car_wash",
+    "automated": "yes",
+    "building": "yes",
+    "building:levels": "1",
+    "check_date": "2026-07-01",
+    "name": "LaserWash",
+    "payment:cash": "yes",
+    "ref:LV:addr": "106819474",
+    "self_service": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 1017588857,
+  "center": {
+    "lat": 57.7483971,
+    "lon": 24.3582702
+  },
+  "tags": {
+    "amenity": "car_wash",
+    "building": "yes",
+    "name": "Dipstage"
+  }
+},
+{
+  "type": "way",
+  "id": 1023024316,
+  "center": {
+    "lat": 57.0342294,
+    "lon": 24.1169293
+  },
+  "tags": {
+    "addr:city": "Rīga",
+    "addr:country": "LV",
+    "addr:housenumber": "1",
+    "addr:postcode": "LV-1015",
+    "addr:street": "Vecāķu prospekts",
+    "amenity": "car_wash",
+    "automated": "no",
+    "building": "yes",
+    "name": "Ehrle",
+    "ref:LV:addr": "102017937",
+    "self_service": "only"
+  }
+},
+{
+  "type": "way",
+  "id": 1033915451,
+  "center": {
+    "lat": 56.9587907,
+    "lon": 21.9863856
+  },
+  "tags": {
+    "amenity": "car_wash",
+    "building": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 1058887656,
+  "center": {
+    "lat": 56.9128566,
+    "lon": 24.1225866
+  },
+  "tags": {
+    "addr:city": "Rīga",
+    "addr:country": "LV",
+    "addr:housenumber": "9",
+    "addr:postcode": "LV-1004",
+    "addr:street": "Dignājas iela",
+    "amenity": "car_wash",
+    "automated": "no",
+    "building": "roof",
+    "name": "DIVI VIENĀ automazgātava",
+    "opening_hours": "24/7",
+    "operator": "SIA \"Puto franšīze\"",
+    "ref:LV:addr": "106419461",
+    "self_service": "yes",
+    "website": "https://puto.lv/",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 1065925533,
+  "center": {
+    "lat": 56.6709589,
+    "lon": 23.7611786
+  },
+  "tags": {
+    "addr:city": "Jelgava",
+    "addr:country": "LV",
+    "addr:housenumber": "2E",
+    "addr:postcode": "LV-3004",
+    "addr:street": "Loka maģistrāle",
+    "amenity": "car_wash",
+    "brand": "Ehrle",
+    "brand:wikidata": "Q131412400",
+    "building": "roof",
+    "name": "Ehrle",
+    "ref:LV:addr": "106605482"
+  }
+},
+{
+  "type": "way",
+  "id": 1069626838,
+  "center": {
+    "lat": 55.8879550,
+    "lon": 26.5555911
+  },
+  "tags": {
+    "amenity": "car_wash",
+    "building": "roof",
+    "name": "Ehrle"
+  }
+},
+{
+  "type": "way",
+  "id": 1069916220,
+  "center": {
+    "lat": 57.1256596,
+    "lon": 24.2752295
+  },
+  "tags": {
+    "addr:city": "Carnikava",
+    "addr:country": "LV",
+    "addr:district": "Ādažu novads",
+    "addr:housenumber": "1",
+    "addr:postcode": "LV-2163",
+    "addr:street": "Stacijas iela",
+    "amenity": "car_wash",
+    "automated": "no",
+    "building": "yes",
+    "capacity": "4",
+    "check_date": "2026-03-01",
+    "internet_access": "no",
+    "name": "Wash Point",
+    "opening_hours": "24/7",
+    "payment:cash": "yes",
+    "payment:credit_cards": "yes",
+    "payment:debit_cards": "yes",
+    "ref:LV:addr": "101157566",
+    "self_service": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 1071601208,
+  "center": {
+    "lat": 56.6578072,
+    "lon": 23.7413476
+  },
+  "tags": {
+    "addr:city": "Jelgava",
+    "addr:country": "LV",
+    "addr:housenumber": "1",
+    "addr:postcode": "LV-3002",
+    "addr:street": "Kalnciema ceļš",
+    "amenity": "car_wash",
+    "automated": "no",
+    "brand": "Ehrle",
+    "brand:wikidata": "Q131412400",
+    "building": "roof",
+    "name": "Ehrle",
+    "opening_hours": "24/7",
+    "payment:cash": "yes",
+    "payment:credit_cards": "yes",
+    "payment:debit_cards": "yes",
+    "ref:LV:addr": "101765953",
+    "self_service": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 1074122444,
+  "center": {
+    "lat": 56.2989494,
+    "lon": 26.7100973
+  },
+  "tags": {
+    "amenity": "car_wash",
+    "building": "commercial",
+    "building:levels": "1",
+    "opening_hours": "24/7",
+    "roof:shape": "flat",
+    "self_service": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 1081128427,
+  "center": {
+    "lat": 56.5261332,
+    "lon": 27.3451320
+  },
+  "tags": {
+    "amenity": "car_wash",
+    "building": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 1090480676,
+  "center": {
+    "lat": 56.5155192,
+    "lon": 21.0191045
+  },
+  "tags": {
+    "amenity": "car_wash",
+    "automated": "no",
+    "building": "roof",
+    "self_service": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 1092661786,
+  "center": {
+    "lat": 55.8652872,
+    "lon": 26.5011681
+  },
+  "tags": {
+    "amenity": "car_wash",
+    "building": "roof",
+    "name": "Ehrle"
+  }
+},
+{
+  "type": "way",
+  "id": 1097248339,
+  "center": {
+    "lat": 56.9587021,
+    "lon": 24.2395306
+  },
+  "tags": {
+    "addr:city": "Rīga",
+    "addr:country": "LV",
+    "addr:housenumber": "1A",
+    "addr:postcode": "LV-1079",
+    "addr:street": "Vecā Biķernieku iela",
+    "amenity": "car_wash",
+    "automated": "yes",
+    "building": "yes",
+    "check_date": "2026-07-05",
+    "fixme": "approx.; road layout approx.",
+    "name": "LaserWash",
+    "ref:LV:addr": "106900300",
+    "self_service": "no"
+  }
+},
+{
+  "type": "way",
+  "id": 1114891890,
+  "center": {
+    "lat": 56.6842160,
+    "lon": 22.4708438
+  },
+  "tags": {
+    "addr:city": "Saldus",
+    "addr:country": "LV",
+    "addr:district": "Saldus novads",
+    "addr:housenumber": "79",
+    "addr:postcode": "LV-3801",
+    "addr:street": "Kuldīgas iela",
+    "amenity": "car_wash",
+    "automated": "no",
+    "building": "yes",
+    "name": "Wash & Drive",
+    "opening_hours": "24/7",
+    "operator": "Wash & Drive",
+    "ref:LV:addr": "106666636"
+  }
+},
+{
+  "type": "way",
+  "id": 1115800957,
+  "center": {
+    "lat": 57.1674930,
+    "lon": 26.7707739
+  },
+  "tags": {
+    "addr:city": "Gulbene",
+    "addr:country": "LV",
+    "addr:district": "Gulbenes novads",
+    "addr:housenumber": "3",
+    "addr:postcode": "LV-4401",
+    "addr:street": "Nākotnes iela",
+    "amenity": "car_wash",
+    "automated": "no",
+    "building": "yes",
+    "name": "MagiClean Gulbene",
+    "opening_hours": "24/7",
+    "operator": "MagiClean",
+    "ref:LV:addr": "104430861",
+    "self_service": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 1136669994,
+  "center": {
+    "lat": 56.8873241,
+    "lon": 21.1902111
+  },
+  "tags": {
+    "amenity": "car_wash",
+    "building": "yes",
+    "name": "Ehrle pašapkalpošanās automazgātava",
+    "opening_hours": "24/7",
+    "operator": "Enkurins Veikals SELF",
+    "self_service": "yes",
+    "wheelchair": "limited"
+  }
+},
+{
+  "type": "way",
+  "id": 1163105886,
+  "center": {
+    "lat": 57.1432823,
+    "lon": 24.8428488
+  },
+  "tags": {
+    "amenity": "car_wash",
+    "brand": "Circle K",
+    "brand:wikidata": "Q3268010",
+    "brand:wikipedia": "en:Circle K",
+    "building": "yes",
+    "check_date": "2026-03-07",
+    "name": "Circle K"
+  }
+},
+{
+  "type": "way",
+  "id": 1168899260,
+  "center": {
+    "lat": 56.9430113,
+    "lon": 24.1317812
+  },
+  "tags": {
+    "addr:city": "Rīga",
+    "addr:country": "LV",
+    "addr:housenumber": "131",
+    "addr:postcode": "LV-1003",
+    "addr:street": "Lāčplēša iela",
+    "amenity": "car_wash",
+    "automated": "yes",
+    "brand": "LaserWash",
+    "building": "yes",
+    "name": "LaserWash",
+    "opening_hours": "24/7",
+    "operator": "Auto Rings",
+    "ref:LV:addr": "101118532",
+    "self_service": "no"
+  }
+},
+{
+  "type": "way",
+  "id": 1174718274,
+  "center": {
+    "lat": 56.6360323,
+    "lon": 23.7271116
+  },
+  "tags": {
+    "addr:city": "Jelgava",
+    "addr:country": "LV",
+    "addr:housenumber": "2F",
+    "addr:postcode": "LV-3001",
+    "addr:street": "Lietuvas šoseja",
+    "amenity": "car_wash",
+    "building": "yes",
+    "old_addr:housenumber": "2A",
+    "ref:LV:addr": "106888588"
+  }
+},
+{
+  "type": "way",
+  "id": 1175915113,
+  "center": {
+    "lat": 56.6527425,
+    "lon": 23.6791306
+  },
+  "tags": {
+    "addr:city": "Jelgava",
+    "addr:country": "LV",
+    "addr:housenumber": "2",
+    "addr:postcode": "LV-3003",
+    "addr:street": "Miezītes ceļš",
+    "amenity": "car_wash",
+    "automated": "no",
+    "building": "roof",
+    "name": "Puto",
+    "old_addr:housenumber": "49C",
+    "old_addr:street": "Dobeles šoseja",
+    "operator": "Puto",
+    "ref:LV:addr": "101156074",
+    "self_service": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 1175997324,
+  "center": {
+    "lat": 56.9548909,
+    "lon": 24.1878868
+  },
+  "tags": {
+    "addr:city": "Rīga",
+    "addr:country": "LV",
+    "addr:housenumber": "7D",
+    "addr:postcode": "LV-1082",
+    "addr:street": "Gunāra Astras iela",
+    "amenity": "car_wash",
+    "automated": "no",
+    "building": "yes",
+    "name": "Car Wash",
+    "old_addr:housenumber": "7B",
+    "opening_hours": "24/7",
+    "ref:LV:addr": "106630633",
+    "self_service": "only"
+  }
+},
+{
+  "type": "way",
+  "id": 1177238455,
+  "center": {
+    "lat": 56.6017229,
+    "lon": 26.7523854
+  },
+  "tags": {
+    "addr:city": "Varakļāni",
+    "addr:country": "LV",
+    "addr:district": "Madonas novads",
+    "addr:housenumber": "34",
+    "addr:postcode": "LV-4838",
+    "addr:street": "Zemgales iela",
+    "amenity": "car_wash",
+    "automated": "no",
+    "building": "yes",
+    "name": "Eurowash Varakļāni",
+    "opening_hours": "24/7",
+    "operator": "Eurowash",
+    "ref:LV:addr": "102169078",
+    "self_service": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 1177242114,
+  "center": {
+    "lat": 56.7860119,
+    "lon": 27.6748283
+  },
+  "tags": {
+    "addr:city": "Kārsava",
+    "addr:country": "LV",
+    "addr:district": "Ludzas novads",
+    "addr:housenumber": "4",
+    "addr:postcode": "LV-5717",
+    "addr:street": "Sporta iela",
+    "amenity": "car_wash",
+    "automated": "no",
+    "building": "yes",
+    "name": "Puto",
+    "opening_hours": "24/7",
+    "operator": "Puto",
+    "ref:LV:addr": "102185398",
+    "self_service": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 1185652812,
+  "center": {
+    "lat": 56.5349298,
+    "lon": 21.0143127
+  },
+  "tags": {
+    "amenity": "car_wash",
+    "building": "yes",
+    "name": "Wash & Drive",
+    "opening_hours": "24/7",
+    "self_service": "yes",
+    "website": "https://www.washanddrive.lv"
+  }
+},
+{
+  "type": "way",
+  "id": 1188471659,
+  "center": {
+    "lat": 56.5446475,
+    "lon": 21.0543977
+  },
+  "tags": {
+    "amenity": "car_wash",
+    "building": "shed",
+    "name": "Virši",
+    "operator": "Virši",
+    "self_service": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 1190569424,
+  "center": {
+    "lat": 56.6855610,
+    "lon": 22.5644426
+  },
+  "tags": {
+    "amenity": "car_wash",
+    "automated": "yes",
+    "building": "yes",
+    "self_service": "no"
+  }
+},
+{
+  "type": "way",
+  "id": 1190643982,
+  "center": {
+    "lat": 56.5220694,
+    "lon": 21.0270646
+  },
+  "tags": {
+    "amenity": "car_wash",
+    "automated": "no",
+    "brand": "Ehrle",
+    "brand:wikidata": "Q131412400",
+    "building": "yes",
+    "name": "Ehrle",
+    "opening_hours": "24/7",
+    "self_service": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 1191290345,
+  "center": {
+    "lat": 56.5367864,
+    "lon": 21.0015101
+  },
+  "tags": {
+    "addr:city": "Liepāja",
+    "addr:country": "LV",
+    "addr:housenumber": "113",
+    "addr:postcode": "LV-3405",
+    "addr:street": "Oskara Kalpaka iela",
+    "amenity": "car_wash",
+    "automated": "no",
+    "building": "roof",
+    "fixme": "approximate size, needs new aerial",
+    "name": "Bubbles Bay Baltic",
+    "opening_hours": "24/7",
+    "ref:LV:addr": "104586362",
+    "self_service": "only"
+  }
+},
+{
+  "type": "way",
+  "id": 1193631262,
+  "center": {
+    "lat": 56.9937593,
+    "lon": 24.1220312
+  },
+  "tags": {
+    "amenity": "car_wash",
+    "brand": "Circle K",
+    "brand:wikidata": "Q3268010",
+    "building": "yes",
+    "name": "Circle K",
+    "payment:coins": "yes",
+    "payment:debit_cards": "yes",
+    "self_service": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 1194509648,
+  "center": {
+    "lat": 57.1380302,
+    "lon": 24.8249662
+  },
+  "tags": {
+    "amenity": "car_wash",
+    "building": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 1200765635,
+  "center": {
+    "lat": 56.7199823,
+    "lon": 24.7903736
+  },
+  "tags": {
+    "addr:city": "Lielvārde",
+    "addr:country": "LV",
+    "addr:district": "Ogres novads",
+    "addr:housenumber": "52",
+    "addr:postcode": "LV-5070",
+    "addr:street": "Lāčplēša iela",
+    "amenity": "car_wash",
+    "building": "yes",
+    "ref:LV:addr": "105042795"
+  }
+},
+{
+  "type": "way",
+  "id": 1207832287,
+  "center": {
+    "lat": 56.2874310,
+    "lon": 26.7168902
+  },
+  "tags": {
+    "amenity": "car_wash",
+    "name": "Ehrle",
+    "opening_hours": "24/7"
+  }
+},
+{
+  "type": "way",
+  "id": 1235898978,
+  "center": {
+    "lat": 56.9235377,
+    "lon": 24.1877574
+  },
+  "tags": {
+    "amenity": "car_wash",
+    "building": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 1241141874,
+  "center": {
+    "lat": 56.9489380,
+    "lon": 24.0778305
+  },
+  "tags": {
+    "addr:city": "Rīga",
+    "addr:country": "LV",
+    "addr:housenumber": "33",
+    "addr:postcode": "LV-1048",
+    "addr:street": "Raņķa dambis",
+    "amenity": "car_wash",
+    "building": "commercial",
+    "building:levels": "1",
+    "name": "Puto",
+    "old_addr:housenumber": "9",
+    "old_addr:street": "Bezdelīgu iela",
+    "operator": "Puto",
+    "ref:LV:addr": "103795526",
+    "self_service": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 1246089595,
+  "center": {
+    "lat": 56.9839114,
+    "lon": 24.1830002
+  },
+  "tags": {
+    "amenity": "car_wash",
+    "automated": "yes",
+    "building": "yes",
+    "check_date": "2025-07-15",
+    "name": "LaserWash",
+    "opening_hours": "24/7",
+    "self_service": "no"
+  }
+},
+{
+  "type": "way",
+  "id": 1265185468,
+  "center": {
+    "lat": 56.9270396,
+    "lon": 24.0476984
+  },
+  "tags": {
+    "addr:city": "Rīga",
+    "addr:country": "LV",
+    "addr:housenumber": "71",
+    "addr:postcode": "LV-1002",
+    "addr:street": "Kārļa Ulmaņa gatve",
+    "amenity": "car_wash",
+    "automated": "yes",
+    "building": "yes",
+    "name": "PRO BRO express",
+    "opening_hours": "Mo-Sa 07:30-21:00; Sa 08:00-21:00; Su 09:00-21:00",
+    "operator": "PRO BRO",
+    "payment:app": "yes",
+    "payment:cash": "yes",
+    "payment:contactless": "yes",
+    "payment:credit_cards": "yes",
+    "payment:debit_cards": "yes",
+    "ref:LV:addr": "105778775",
+    "website": "https://probroexpress.com/lv"
+  }
+},
+{
+  "type": "way",
+  "id": 1266098033,
+  "center": {
+    "lat": 56.9568888,
+    "lon": 24.0094123
+  },
+  "tags": {
+    "addr:city": "Rīga",
+    "addr:country": "LV",
+    "addr:housenumber": "81",
+    "addr:postcode": "LV-1067",
+    "addr:street": "Anniņmuižas bulvāris",
+    "amenity": "car_wash",
+    "automated": "yes",
+    "brand": "Divi Vienā",
+    "landuse": "retail",
+    "name": "Divi Vienā",
+    "opening_hours": "24/7",
+    "ref:LV:addr": "106844930",
+    "self_service": "no"
+  }
+},
+{
+  "type": "way",
+  "id": 1278234989,
+  "center": {
+    "lat": 56.8937294,
+    "lon": 24.2170954
+  },
+  "tags": {
+    "addr:city": "Rīga",
+    "addr:country": "LV",
+    "addr:housenumber": "420A",
+    "addr:postcode": "LV-1063",
+    "addr:street": "Latgales iela",
+    "amenity": "car_wash",
+    "building": "roof",
+    "name": "Ehrle",
+    "old_addr:street": "Maskavas iela",
+    "ref:LV:addr": "102644758",
+    "self_service": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 1278267391,
+  "center": {
+    "lat": 57.3770322,
+    "lon": 21.5665890
+  },
+  "tags": {
+    "amenity": "car_wash",
+    "building": "roof",
+    "name": "Puto",
+    "opening_hours": "24/7"
+  }
+},
+{
+  "type": "way",
+  "id": 1283011389,
+  "center": {
+    "lat": 56.9502947,
+    "lon": 24.1868850
+  },
+  "tags": {
+    "amenity": "car_wash",
+    "automated": "no",
+    "brand": "Circle K",
+    "brand:wikidata": "Q3268010",
+    "building": "yes",
+    "name": "Circle K",
+    "self_service": "only"
+  }
+},
+{
+  "type": "way",
+  "id": 1283374151,
+  "center": {
+    "lat": 56.9632870,
+    "lon": 24.0325219
+  },
+  "tags": {
+    "amenity": "car_wash",
+    "building": "roof",
+    "building:levels": "1",
+    "check_date": "2024-05-10",
+    "opening_hours": "24/7",
+    "self_service": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 1302449290,
+  "center": {
+    "lat": 56.6278949,
+    "lon": 23.2895657
+  },
+  "tags": {
+    "amenity": "car_wash",
+    "automated": "no",
+    "building": "yes",
+    "name": "Puto",
+    "opening_hours": "24/7",
+    "operator": "Puto",
+    "self_service": "yes",
+    "website": "https://puto.lv/"
+  }
+},
+{
+  "type": "way",
+  "id": 1305317970,
+  "center": {
+    "lat": 56.8250589,
+    "lon": 24.5994721
+  },
+  "tags": {
+    "addr:city": "Aizupes",
+    "addr:country": "LV",
+    "addr:district": "Ogres novads",
+    "addr:housenumber": "1",
+    "addr:postcode": "LV-5001",
+    "addr:street": "Mežezera iela",
+    "addr:subdistrict": "Tīnūžu pagasts",
+    "amenity": "car_wash",
+    "automated": "yes",
+    "building": "yes",
+    "ref:LV:addr": "103783046"
+  }
+},
+{
+  "type": "way",
+  "id": 1308674272,
+  "center": {
+    "lat": 56.8170553,
+    "lon": 24.6000077
+  },
+  "tags": {
+    "amenity": "car_wash",
+    "automated": "no",
+    "building": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 1313255255,
+  "center": {
+    "lat": 57.3846585,
+    "lon": 21.5857530
+  },
+  "tags": {
+    "amenity": "car_wash",
+    "building": "yes",
+    "name": "Wash & Drive",
+    "not:brand:wikidata": "Q124568566",
+    "self_service": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 1317396760,
+  "center": {
+    "lat": 56.7434200,
+    "lon": 24.3743943
+  },
+  "tags": {
+    "amenity": "car_wash",
+    "building": "construction"
+  }
+},
+{
+  "type": "way",
+  "id": 1323655894,
+  "center": {
+    "lat": 56.9138494,
+    "lon": 24.1234720
+  },
+  "tags": {
+    "amenity": "car_wash",
+    "automated": "no",
+    "brand": "Kärcher",
+    "brand:wikidata": "Q696798",
+    "building": "roof",
+    "check_date": "2025-10-31",
+    "name": "Wash&Drive",
+    "opening_hours": "24/7",
+    "payment:cash": "yes",
+    "payment:credit_cards": "yes",
+    "self_service": "yes",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 1339290335,
+  "center": {
+    "lat": 56.9069838,
+    "lon": 24.0846171
+  },
+  "tags": {
+    "addr:city": "Rīga",
+    "addr:country": "LV",
+    "addr:housenumber": "156",
+    "addr:postcode": "LV-1058",
+    "addr:street": "Vienības gatve",
+    "amenity": "car_wash",
+    "automated": "yes",
+    "building": "yes",
+    "name": "Pro bro",
+    "ref:LV:addr": "102618082",
+    "self_service": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 1339290350,
+  "center": {
+    "lat": 56.9068301,
+    "lon": 24.0842844
+  },
+  "tags": {
+    "addr:city": "Rīga",
+    "addr:country": "LV",
+    "addr:housenumber": "156",
+    "addr:postcode": "LV-1058",
+    "addr:street": "Vienības gatve",
+    "amenity": "car_wash",
+    "automated": "yes",
+    "building": "yes",
+    "name": "Pro bro",
+    "ref:LV:addr": "102618082",
+    "self_service": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 1341071776,
+  "center": {
+    "lat": 56.5139354,
+    "lon": 21.0168545
+  },
+  "tags": {
+    "amenity": "car_wash",
+    "building": "yes",
+    "self_service": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 1342399564,
+  "center": {
+    "lat": 56.9271134,
+    "lon": 24.1018095
+  },
+  "tags": {
+    "amenity": "car_wash",
+    "building": "yes",
+    "name": "Bkfcarwash24",
+    "opening_hours": "24/7",
+    "self_service": "yes",
+    "website": "https://bkfcarwash.eu/"
+  }
+},
+{
+  "type": "way",
+  "id": 1344064467,
+  "center": {
+    "lat": 56.9384867,
+    "lon": 24.2049361
+  },
+  "tags": {
+    "addr:city": "Rīga",
+    "addr:country": "LV",
+    "addr:housenumber": "18",
+    "addr:postcode": "LV-1021",
+    "addr:street": "Andreja Saharova iela",
+    "amenity": "car_wash",
+    "automated": "no",
+    "building": "yes",
+    "name": "Puto",
+    "ref:LV:addr": "106972901",
+    "self_service": "only"
+  }
+},
+{
+  "type": "way",
+  "id": 1352351328,
+  "center": {
+    "lat": 56.9043434,
+    "lon": 24.1935237
+  },
+  "tags": {
+    "addr:city": "Rīga",
+    "addr:country": "LV",
+    "addr:housenumber": "2",
+    "addr:postcode": "LV-1063",
+    "addr:street": "Dubnas iela",
+    "amenity": "car_wash",
+    "building": "yes",
+    "ref:LV:addr": "106018141"
+  }
+},
+{
+  "type": "way",
+  "id": 1364853801,
+  "center": {
+    "lat": 56.3969364,
+    "lon": 24.1785359
+  },
+  "tags": {
+    "addr:city": "Bauska",
+    "addr:country": "LV",
+    "addr:district": "Bauskas novads",
+    "addr:housenumber": "6",
+    "addr:postcode": "LV-3901",
+    "addr:street": "Īslīces iela",
+    "amenity": "car_wash",
+    "automated": "no",
+    "building": "roof",
+    "name": "dipstage automazgātava",
+    "opening_hours": "24/7",
+    "payment:apple_pay": "yes",
+    "payment:contactless": "yes",
+    "payment:google_pay": "yes",
+    "payment:visa": "yes",
+    "ref:LV:addr": "106944890",
+    "self_service": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 1366236536,
+  "center": {
+    "lat": 57.0378980,
+    "lon": 24.1061708
+  },
+  "tags": {
+    "addr:city": "Rīga",
+    "addr:country": "LV",
+    "addr:housenumber": "16",
+    "addr:postcode": "LV-1015",
+    "addr:street": "Vecāķu prospekts",
+    "amenity": "car_wash",
+    "automated": "yes",
+    "name": "Robotwash",
+    "opening_hours": "24/7",
+    "phone": "27 755 050",
+    "ref:LV:addr": "106846331",
+    "self_service": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 1369185998,
+  "center": {
+    "lat": 56.9793966,
+    "lon": 24.1152189
+  },
+  "tags": {
+    "amenity": "car_wash",
+    "automated": "no",
+    "building": "yes",
+    "check_date": "2024-12-29",
+    "name": "Puto",
+    "self_service": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 1381187743,
+  "center": {
+    "lat": 56.9310134,
+    "lon": 24.0131566
+  },
+  "tags": {
+    "amenity": "car_wash",
+    "building": "yes",
+    "name": "Viada",
+    "self_service": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 1394993466,
+  "center": {
+    "lat": 55.8660645,
+    "lon": 26.5743846
+  },
+  "tags": {
+    "addr:city": "Daugavpils",
+    "addr:country": "LV",
+    "addr:housenumber": "2G k-1",
+    "addr:postcode": "LV-5414",
+    "addr:street": "Jelgavas iela",
+    "amenity": "car_wash",
+    "automated": "no",
+    "building": "roof",
+    "building:levels": "1",
+    "name": "ENVI Carspa",
+    "operator": "ENVI Carspa SIA",
+    "payment:coins": "yes",
+    "ref:LV:addr": "106891481",
+    "self_service": "only",
+    "vacuum_cleaner": "yes",
+    "vacuum_cleaner:fee": "yes",
+    "vacuum_cleaner:self_service": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 1395463414,
+  "center": {
+    "lat": 57.5133149,
+    "lon": 24.7271622
+  },
+  "tags": {
+    "addr:city": "Limbaži",
+    "addr:country": "LV",
+    "addr:district": "Limbažu novads",
+    "addr:housenumber": "3",
+    "addr:postcode": "LV-4001",
+    "addr:street": "Mazā Noliktavu iela",
+    "amenity": "car_wash",
+    "name": "PUTO automazgātava",
+    "ref:LV:addr": "106842244"
+  }
+},
+{
+  "type": "way",
+  "id": 1417199118,
+  "center": {
+    "lat": 56.9572740,
+    "lon": 24.1837389
+  },
+  "tags": {
+    "amenity": "car_wash",
+    "building": "yes",
+    "building:levels": "1",
+    "name": "Puto",
+    "opening_hours": "24/7",
+    "roof:shape": "flat",
+    "self_service": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 1421982419,
+  "center": {
+    "lat": 56.9592629,
+    "lon": 24.2300236
+  },
+  "tags": {
+    "addr:city": "Rīga",
+    "addr:country": "LV",
+    "addr:housenumber": "115",
+    "addr:postcode": "LV-1021",
+    "addr:street": "Biķernieku iela",
+    "amenity": "car_wash",
+    "check_date": "2026-10-07",
+    "payment:coins": "yes",
+    "payment:credit_cards": "yes",
+    "ref:LV:addr": "101864444",
+    "self_service": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 1422444907,
+  "center": {
+    "lat": 56.9514758,
+    "lon": 24.0596436
+  },
+  "tags": {
+    "addr:city": "Rīga",
+    "addr:country": "LV",
+    "addr:housenumber": "1",
+    "addr:postcode": "LV-1083",
+    "addr:street": "Jāņa Šteinhauera iela",
+    "amenity": "car_wash",
+    "automated": "yes",
+    "brand": "Divi Vienā",
+    "building": "yes",
+    "check_date": "2026-06-22",
+    "name": "Laserwash",
+    "old_addr:housenumber": "9",
+    "old_addr:street": "Kandavas iela",
+    "ref:LV:addr": "106613416",
+    "self_service": "no"
+  }
+},
+{
+  "type": "way",
+  "id": 1422444913,
+  "center": {
+    "lat": 56.9583060,
+    "lon": 23.9607471
+  },
+  "tags": {
+    "amenity": "car_wash",
+    "automated": "yes",
+    "brand": "Divi Vienā",
+    "building": "yes",
+    "name": "Divi Vienā",
+    "self_service": "no"
+  }
+},
+{
+  "type": "way",
+  "id": 1428280618,
+  "center": {
+    "lat": 56.5158292,
+    "lon": 21.0242382
+  },
+  "tags": {
+    "amenity": "car_wash",
+    "building": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 1441648098,
+  "center": {
+    "lat": 57.5055527,
+    "lon": 22.8003340
+  },
+  "tags": {
+    "addr:city": "Roja",
+    "addr:country": "LV",
+    "addr:district": "Talsu novads",
+    "addr:housenumber": "2",
+    "addr:postcode": "LV-3264",
+    "addr:street": "Upes iela",
+    "addr:subdistrict": "Rojas pagasts",
+    "amenity": "car_wash",
+    "automated": "no",
+    "building": "yes",
+    "image": "https://web.archive.org/web/20251012144610/https://streetcomplete.app/p/310086.jpg",
+    "name": "Amber way ltd",
+    "opening_hours": "24/7",
+    "ref:LV:addr": "106840634",
+    "self_service": "only"
+  }
+},
+{
+  "type": "way",
+  "id": 1452594163,
+  "center": {
+    "lat": 56.8691221,
+    "lon": 24.1087011
+  },
+  "tags": {
+    "addr:city": "Baloži",
+    "addr:country": "LV",
+    "addr:district": "Ķekavas novads",
+    "addr:housenumber": "15",
+    "addr:postcode": "LV-2128",
+    "addr:street": "Kalnu iela",
+    "amenity": "car_wash",
+    "ref:LV:addr": "106911668"
+  }
+},
+{
+  "type": "way",
+  "id": 1454909384,
+  "center": {
+    "lat": 55.8953208,
+    "lon": 26.5271538
+  },
+  "tags": {
+    "addr:city": "Daugavpils",
+    "addr:country": "LV",
+    "addr:housenumber": "1",
+    "addr:postcode": "LV-5422",
+    "addr:street": "Zeltkalna iela",
+    "amenity": "car_wash",
+    "building": "yes",
+    "old_addr:housenumber": "3A",
+    "opening_hours": "24/7",
+    "ref:LV:addr": "105102855"
+  }
+},
+{
+  "type": "way",
+  "id": 1456236673,
+  "center": {
+    "lat": 55.8945514,
+    "lon": 26.5445647
+  },
+  "tags": {
+    "addr:city": "Daugavpils",
+    "addr:country": "LV",
+    "addr:housenumber": "17C",
+    "addr:postcode": "LV-5410",
+    "addr:street": "Višķu iela",
+    "amenity": "car_wash",
+    "automated": "no",
+    "building": "yes",
+    "name": "Puto",
+    "opening_hours": "24/7",
+    "operator": "Puto",
+    "payment:cash": "yes",
+    "payment:contactless": "yes",
+    "ref:LV:addr": "104478147",
+    "self_service": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 1486897350,
+  "center": {
+    "lat": 56.6066006,
+    "lon": 25.2551070
+  },
+  "tags": {
+    "addr:city": "Aizkraukle",
+    "addr:country": "LV",
+    "addr:district": "Aizkraukles novads",
+    "addr:housenumber": "18",
+    "addr:postcode": "LV-5101",
+    "addr:street": "Gaismas iela",
+    "amenity": "car_wash",
+    "building": "yes",
+    "ref:LV:addr": "106967756"
+  }
+},
+{
+  "type": "way",
+  "id": 1487120160,
+  "center": {
+    "lat": 56.7170459,
+    "lon": 24.8197304
+  },
+  "tags": {
+    "addr:city": "Lielvārde",
+    "addr:country": "LV",
+    "addr:district": "Ogres novads",
+    "addr:housenumber": "1",
+    "addr:postcode": "LV-5070",
+    "addr:street": "Jāņa Grestes iela",
+    "amenity": "car_wash",
+    "building": "yes",
+    "ref:LV:addr": "106498512"
+  }
+},
+{
+  "type": "way",
+  "id": 1491812500,
+  "center": {
+    "lat": 57.0215338,
+    "lon": 24.1351456
+  },
+  "tags": {
+    "addr:city": "Rīga",
+    "addr:country": "LV",
+    "addr:housenumber": "4",
+    "addr:postcode": "LV-1034",
+    "addr:street": "Mīlgrāvja iela",
+    "amenity": "car_wash",
+    "building": "yes",
+    "ref:LV:addr": "106887360"
+  }
+},
+{
+  "type": "way",
+  "id": 1491888195,
+  "center": {
+    "lat": 56.9102830,
+    "lon": 24.0327397
+  },
+  "tags": {
+    "addr:city": "Mārupe",
+    "addr:country": "LV",
+    "addr:district": "Mārupes novads",
+    "addr:housenumber": "74",
+    "addr:postcode": "LV-2167",
+    "addr:street": "Lielā iela",
+    "amenity": "car_wash",
+    "automated": "no",
+    "building": "yes",
+    "name": "Puto",
+    "opening_hours": "24/7",
+    "operator": "Puto",
+    "payment:app": "yes",
+    "payment:cash": "yes",
+    "payment:credit_cards": "yes",
+    "payment:mobilly_app": "yes",
+    "ref:LV:addr": "106024057",
+    "self_service": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 1508137396,
+  "center": {
+    "lat": 57.3051087,
+    "lon": 25.2885046
+  },
+  "tags": {
+    "addr:city": "Cēsis",
+    "addr:country": "LV",
+    "addr:district": "Cēsu novads",
+    "addr:housenumber": "37",
+    "addr:postcode": "LV-4101",
+    "addr:street": "Piebalgas iela",
+    "amenity": "car_wash",
+    "ref:LV:addr": "106852013"
+  }
+},
+{
+  "type": "way",
+  "id": 1527953671,
+  "center": {
+    "lat": 56.8249617,
+    "lon": 24.2449730
+  },
+  "tags": {
+    "amenity": "car_wash",
+    "building": "yes",
+    "self_service": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 1527953672,
+  "center": {
+    "lat": 56.8219391,
+    "lon": 24.2465225
+  },
+  "tags": {
+    "amenity": "car_wash",
+    "building": "yes",
+    "layer": "1",
+    "self_service": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 1530120812,
+  "center": {
+    "lat": 56.9533625,
+    "lon": 23.9970820
+  },
+  "tags": {
+    "addr:city": "Rīga",
+    "addr:country": "LV",
+    "addr:housenumber": "103B",
+    "addr:postcode": "LV-1069",
+    "addr:street": "Jūrmalas gatve",
+    "amenity": "car_wash",
+    "automated": "no",
+    "building": "yes",
+    "name": "PUTO automazgātava",
+    "ref:LV:addr": "104596027",
+    "self_service": "only"
+  }
+},
+{
+  "type": "way",
+  "id": 1533905677,
+  "center": {
+    "lat": 57.2511598,
+    "lon": 24.4105477
+  },
+  "tags": {
+    "addr:city": "Saulkrasti",
+    "addr:country": "LV",
+    "addr:district": "Saulkrastu novads",
+    "addr:housenumber": "1",
+    "addr:postcode": "LV-2160",
+    "addr:street": "Siguldas iela",
+    "amenity": "car_wash",
+    "building": "yes",
+    "name": "Auto Spa",
+    "ref:LV:addr": "107075228"
+  }
+},
+{
+  "type": "way",
+  "id": 1536292959,
+  "center": {
+    "lat": 57.4279114,
+    "lon": 25.8996102
+  },
+  "tags": {
+    "amenity": "car_wash",
+    "building": "yes",
+    "name": "Puto"
+  }
+},
+{
+  "type": "way",
+  "id": 1554821008,
+  "center": {
+    "lat": 56.9797324,
+    "lon": 24.1843835
+  },
+  "tags": {
+    "addr:city": "Rīga",
+    "addr:country": "LV",
+    "addr:housenumber": "4",
+    "addr:postcode": "LV-1006",
+    "addr:street": "Džutas iela",
+    "amenity": "car_wash",
+    "automated": "yes",
+    "building": "yes",
+    "contact:instagram": "https://www.instagram.com/robotwash.lv/",
+    "fixme": "Current position approximate. Drawn from memory relative to nearby objects.",
+    "mapillary": "1016507124190157",
+    "name": "Robot wash",
+    "ref:LV:addr": "101881026"
+  }
+},
+{
+  "type": "way",
+  "id": 1564943254,
+  "center": {
+    "lat": 56.5367904,
+    "lon": 21.0007830
+  },
+  "tags": {
+    "amenity": "car_wash",
+    "automated": "no",
+    "building": "shed",
+    "fixme": "approximate size, needs new aerial",
+    "name": "Bubbles Bay Baltic",
+    "opening_hours": "24/7",
+    "self_service": "only",
+    "truck_wash": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 1593987420,
+  "center": {
+    "lat": 56.6556244,
+    "lon": 23.6972200
+  },
+  "tags": {
+    "amenity": "car_wash",
+    "automated": "yes",
+    "brand": "Circle K",
+    "brand:wikidata": "Q3268010",
+    "building": "yes",
+    "name": "Circle K",
+    "operator": "Circle K"
+  }
+},
+{
+  "type": "relation",
+  "id": 18436146,
+  "center": {
+    "lat": 56.9069673,
+    "lon": 24.0845634
+  },
+  "tags": {
+    "addr:city": "Rīga",
+    "addr:country": "LV",
+    "addr:housenumber": "156",
+    "addr:postcode": "LV-1058",
+    "addr:street": "Vienības gatve",
+    "amenity": "car_wash",
+    "building": "yes",
+    "ref:LV:addr": "102618082",
+    "type": "multipolygon"
+  }
+}
+
+  ]
+}

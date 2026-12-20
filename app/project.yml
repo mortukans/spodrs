@@ -1,0 +1,104 @@
+# XcodeGen spec. `xcodegen generate` (run in app/) produces Spodrs.xcodeproj on the macOS runner.
+# The project is generated, never committed, so it cannot drift from the sources.
+name: Spodrs
+options:
+  bundleIdPrefix: lv.spodrs
+  createIntermediateGroups: true
+  developmentLanguage: lv
+  deploymentTarget:
+    iOS: "17.0"
+  minimumXcodeGenVersion: "2.38.0"
+
+settings:
+  base:
+    MARKETING_VERSION: "1.0.0"
+    CURRENT_PROJECT_VERSION: "1"
+    SWIFT_VERSION: "5.0"
+    ENABLE_USER_SCRIPT_SANDBOXING: YES
+    SWIFT_EMIT_LOC_STRINGS: YES
+
+targets:
+  Spodrs:
+    type: application
+    platform: iOS
+    deploymentTarget: "17.0"
+    sources:
+      - path: Spodrs
+    info:
+      path: Spodrs/Info.plist
+      properties:
+        CFBundleDisplayName: "Spodrs"
+        CFBundleShortVersionString: $(MARKETING_VERSION)
+        CFBundleVersion: $(CURRENT_PROJECT_VERSION)
+        CFBundleDevelopmentRegion: lv
+        CFBundleLocalizations: [lv, en]
+        UILaunchScreen:
+          UIColorName: LaunchBackground
+        UISupportedInterfaceOrientations:
+          - UIInterfaceOrientationPortrait
+        UIApplicationSceneManifest:
+          UIApplicationSupportsMultipleScenes: false
+        ITSAppUsesNonExemptEncryption: false
+        NSLocationWhenInUseUsageDescription: "Atrašanās vietu izmantojam vietējai prognozei un tuvāko mazgātavu meklēšanai."
+        LSApplicationQueriesSchemes: [maps, comgooglemaps, waze]
+        UIBackgroundModes: [fetch]
+        BGTaskSchedulerPermittedIdentifiers: [lv.spodrs.app.refresh]
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: lv.spodrs.app
+        PRODUCT_NAME: Spodrs
+        TARGETED_DEVICE_FAMILY: "1"
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        CODE_SIGN_STYLE: Manual
+        CODE_SIGN_IDENTITY: "Apple Distribution"
+        LOCALIZATION_PREFERS_STRING_CATALOGS: YES
+
+  SpodrsTests:
+    type: bundle.unit-test
+    platform: iOS
+    deploymentTarget: "17.0"
+    sources:
+      - path: SpodrsTests
+    dependencies:
+      - target: Spodrs
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: lv.spodrs.app.tests
+        GENERATE_INFOPLIST_FILE: YES
+        TEST_HOST: $(BUILT_PRODUCTS_DIR)/Spodrs.app/Spodrs
+        BUNDLE_LOADER: $(TEST_HOST)
+        CODE_SIGN_STYLE: Automatic
+        CODE_SIGN_IDENTITY: ""
+
+  SpodrsUITests:
+    type: bundle.ui-testing
+    platform: iOS
+    deploymentTarget: "17.0"
+    sources:
+      - path: SpodrsUITests
+    dependencies:
+      - target: Spodrs
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: lv.spodrs.app.uitests
+        GENERATE_INFOPLIST_FILE: YES
+        TEST_TARGET_NAME: Spodrs
+        CODE_SIGN_STYLE: Automatic
+        CODE_SIGN_IDENTITY: ""
+
+schemes:
+  Spodrs:
+    build:
+      targets:
+        Spodrs: all
+        SpodrsTests: [test]
+        SpodrsUITests: [test]
+    test:
+      config: Debug
+      targets:
+        - SpodrsTests
+        - SpodrsUITests
+    archive:
+      config: Release
+    run:
+      config: Debug

@@ -1,0 +1,4948 @@
+{
+  "sourceLanguage": "lv",
+  "version": "1.0",
+  "strings": {
+    "brand.app": {
+      "localizations": {
+        "lv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lietotne"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "App"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "brand.count": {
+      "localizations": {
+        "lv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tuvumā · %lld"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nearby · %lld"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "brand.nearest": {
+      "localizations": {
+        "lv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tuvumā"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nearby"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "brand.website": {
+      "localizations": {
+        "lv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mājaslapa"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Website"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "chip.underbody": {
+      "localizations": {
+        "lv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ar apakšas mazgāšanu"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "with underbody wash"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "city.body": {
+      "localizations": {
+        "lv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Izvēlies pilsētu prognozei un kartei."
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Choose a city for the forecast and map."
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "city.heading": {
+      "localizations": {
+        "lv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pilsēta"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "City"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "city.missing": {
+      "localizations": {
+        "lv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Šāda pilsēta nav atrasta."
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No matching city."
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "city.openSettings": {
+      "localizations": {
+        "lv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Atvērt iestatījumus"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Open Settings"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "city.search": {
+      "localizations": {
+        "lv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Meklēt pilsētu"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Search cities"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "city.title": {
+      "localizations": {
+        "lv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kur mazgāsi?"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Where will you wash?"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "common.all": {
+      "localizations": {
+        "lv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Visas"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "All"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "common.app": {
+      "localizations": {
+        "lv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Spodrs"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Spodrs"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "common.back": {
+      "localizations": {
+        "lv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Atpakaļ"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Back"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "common.cancel": {
+      "localizations": {
+        "lv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Atcelt"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cancel"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "common.close": {
+      "localizations": {
+        "lv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aizvērt"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Close"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "common.dayScore": {
+      "localizations": {
+        "lv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ · %lld"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ · %lld"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "common.demo": {
+      "localizations": {
+        "lv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ · Demonstrācijas režīms"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ · Demo mode"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "common.distance": {
+      "localizations": {
+        "lv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ km"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ km"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "common.hours": {
+      "localizations": {
+        "lv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ – %@"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ – %@"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "common.now": {
+      "localizations": {
+        "lv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "tagad"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "now"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "common.pair": {
+      "localizations": {
+        "lv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ · %@"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ · %@"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "common.range": {
+      "localizations": {
+        "lv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "1–100"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "1–100"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "common.save": {
+      "localizations": {
+        "lv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Saglabāt"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Save"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "common.search": {
+      "localizations": {
+        "lv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Meklēt"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Search"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "common.step": {
+      "localizations": {
+        "lv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Solis %lld no 5"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Step %lld of 5"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "common.stepShort": {
+      "localizations": {
+        "lv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld / 5"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld / 5"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "common.temperature": {
+      "localizations": {
+        "lv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@°"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@°"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "common.todayScore": {
+      "localizations": {
+        "lv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Šodien · %lld"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Today · %lld"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "day.after": {
+      "localizations": {
+        "lv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Parīt"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Day after"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "day.today": {
+      "localizations": {
+        "lv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Šodien"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Today"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "day.tomorrow": {
+      "localizations": {
+        "lv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Rīt"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tomorrow"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "detail.best": {
+      "localizations": {
+        "lv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Labākais laiks"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Best time"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "detail.chart": {
+      "localizations": {
+        "lv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Temperatūra un lietus iespējamība pa stundām"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hourly temperature and chance of rain"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "detail.fallback": {
+      "localizations": {
+        "lv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ja tomēr mazgā"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "If you do wash"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "detail.hourly": {
+      "localizations": {
+        "lv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pa stundām"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hourly"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "detail.rain": {
+      "localizations": {
+        "lv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lietus iespējamība"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chance of rain"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "detail.result": {
+      "localizations": {
+        "lv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Indekss"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Score"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "detail.start": {
+      "localizations": {
+        "lv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sākuma vērtība"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Starting value"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "detail.temperature": {
+      "localizations": {
+        "lv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Temperatūra"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Temperature"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "detail.why": {
+      "localizations": {
+        "lv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kāpēc %lld?"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Why %lld?"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "distance.any": {
+      "localizations": {
+        "lv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bez ierobežojuma"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No limit"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "distance.body": {
+      "localizations": {
+        "lv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Izvēlies, cik plašā apkārtnē meklēt mazgātavu."
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Choose how far to search for a car wash."
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "distance.limit": {
+      "localizations": {
+        "lv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Līdz %lld km"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Within %lld km"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "distance.note": {
+      "localizations": {
+        "lv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Laikapstākļiem piemērotās mazgātavas atlasīsim automātiski."
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "We’ll automatically select car washes that suit the weather."
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "distance.only": {
+      "localizations": {
+        "lv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Rādīt tikai"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Only show"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "distance.open": {
+      "localizations": {
+        "lv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Atvērtas mazgātavas"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Open car washes"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "distance.title": {
+      "localizations": {
+        "lv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cik tālu brauksi?"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "How far will you drive?"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "factor.dayRain": {
+      "localizations": {
+        "lv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lietus mazgāšanas dienā"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Rain on the wash day"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "factor.frost": {
+      "localizations": {
+        "lv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sals"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Frost"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "factor.heat": {
+      "localizations": {
+        "lv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Karstums un saule"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Heat and sun"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "factor.other": {
+      "localizations": {
+        "lv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Laikapstākļi un ceļa apstākļi"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Weather and road conditions"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "factor.pollen": {
+      "localizations": {
+        "lv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ziedputekšņi"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pollen"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "factor.rain": {
+      "localizations": {
+        "lv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lietus"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Rain"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "factor.rain24": {
+      "localizations": {
+        "lv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lietus 24 h laikā"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Rain within 24 hours"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "factor.rain48": {
+      "localizations": {
+        "lv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lietus nākamajā dienā"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Rain the next day"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "factor.rainTwoDays": {
+      "localizations": {
+        "lv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lietus 48 h laikā"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Rain within 48 hours"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "factor.salt": {
+      "localizations": {
+        "lv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sāls"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Salt"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "factor.snow": {
+      "localizations": {
+        "lv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Slapjdraņķis"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sleet"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "factor.wind": {
+      "localizations": {
+        "lv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Stiprs vējš"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Strong wind"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "fav.added": {
+      "localizations": {
+        "lv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pievienots izlasei"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Added to favourites"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "fav.empty.body": {
+      "localizations": {
+        "lv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nospied sirsniņu mazgātavas profilā, lai to saglabātu."
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tap the heart on a car wash profile to save it."
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "fav.empty.cta": {
+      "localizations": {
+        "lv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Atvērt karti"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Open map"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "fav.empty.title": {
+      "localizations": {
+        "lv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vēl nav saglabātu mazgātavu"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No saved car washes yet"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "fav.outdoor": {
+      "localizations": {
+        "lv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Neder šodien · ārā"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Unsuitable today · outdoors"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "fav.recommended": {
+      "localizations": {
+        "lv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Der šodien"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Good today"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "fav.removed": {
+      "localizations": {
+        "lv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Noņemts no izlases"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Removed from favourites"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "fav.title": {
+      "localizations": {
+        "lv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Izlase"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Favourites"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "filter.247": {
+      "localizations": {
+        "lv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Diennakts"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "24/7"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "filter.after": {
+      "localizations": {
+        "lv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Der parīt"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Suitable the day after tomorrow"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "filter.all": {
+      "localizations": {
+        "lv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Visi veidi"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "All types"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "filter.brand": {
+      "localizations": {
+        "lv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tīkls"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Network"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "filter.clear": {
+      "localizations": {
+        "lv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Notīrīt"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Clear"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "filter.count": {
+      "localizations": {
+        "lv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Filtri · %lld"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Filters · %lld"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "filter.kind": {
+      "localizations": {
+        "lv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Veids"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Type"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "filter.openNow": {
+      "localizations": {
+        "lv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Atvērts tagad"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Open now"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "filter.placement": {
+      "localizations": {
+        "lv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vieta"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Location"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "filter.recommended": {
+      "localizations": {
+        "lv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Der šodien"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Good today"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "filter.results": {
+      "localizations": {
+        "lv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Parādīt rezultātus · %lld"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Show results · %lld"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "filter.title": {
+      "localizations": {
+        "lv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Filtri"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Filters"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "filter.tomorrow": {
+      "localizations": {
+        "lv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Der rīt"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Suitable tomorrow"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "filter.underbody": {
+      "localizations": {
+        "lv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Apakšas mazgāšana"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Underbody wash"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "forecast.body": {
+      "localizations": {
+        "lv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Neizdevās ielādēt laikapstākļus. Pārbaudi interneta savienojumu un mēģini vēlreiz."
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Weather failed to load. Check your connection and try again."
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "forecast.error": {
+      "localizations": {
+        "lv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Prognoze nav pieejama"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Forecast unavailable"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "forecast.retry": {
+      "localizations": {
+        "lv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mēģināt vēlreiz"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Try again"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "forecast.saved": {
+      "localizations": {
+        "lv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Skatīt izlasi"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "View favourites"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "forecast.title": {
+      "localizations": {
+        "lv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Prognoze"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Forecast"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "guide.body": {
+      "localizations": {
+        "lv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Indekss rāda, cik piemērota diena ir auto mazgāšanai. Vērtējam lietu, sniegu, salu, sāli un ziedputekšņus."
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The index rates each day for a car wash based on rain, snow, frost, road salt and pollen."
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "guide.done": {
+      "localizations": {
+        "lv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sapratu"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Got it"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "guide.excellent": {
+      "localizations": {
+        "lv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lieliska diena"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Excellent day"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "guide.good": {
+      "localizations": {
+        "lv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Laba diena"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Good day"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "guide.note": {
+      "localizations": {
+        "lv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lietū iesakām mazgātavas iekštelpās. Ja ir vēsāks par +2 °C, neiesakām āra pašapkalpošanās boksus."
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Choose an indoor wash in the rain. Below +2 °C, avoid outdoor self-service bays."
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "guide.read": {
+      "localizations": {
+        "lv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kā lasīt prognozi?"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "How do I read the forecast?"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "guide.title": {
+      "localizations": {
+        "lv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Par indeksu"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "About the index"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "loading": {
+      "localizations": {
+        "lv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Rēķinām indeksu…"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Working out the score…"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "location.denied": {
+      "localizations": {
+        "lv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Atrašanās vieta nav pieejama"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Location unavailable"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "location.fallback": {
+      "localizations": {
+        "lv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lai redzētu prognozi, izvēlies pilsētu. Piekļuvi atrašanās vietai varēsi ieslēgt vēlāk."
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Choose a city for the forecast. You can enable location access later."
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "map.count": {
+      "localizations": {
+        "lv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mazgātavas tuvumā · %lld"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nearby car washes · %lld"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "map.empty.body": {
+      "localizations": {
+        "lv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Noņem kādu filtru vai attālini karti."
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Remove a filter or zoom out."
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "map.empty.cta": {
+      "localizations": {
+        "lv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Notīrīt filtrus"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Clear filters"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "map.empty.title": {
+      "localizations": {
+        "lv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nekas neatbilst filtriem"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nothing matches your filters"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "map.mode.list": {
+      "localizations": {
+        "lv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Saraksts"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "List"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "map.mode.map": {
+      "localizations": {
+        "lv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Karte"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Map"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "map.nearest": {
+      "localizations": {
+        "lv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tuvākā mazgātava"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nearest car wash"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "map.pin": {
+      "localizations": {
+        "lv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ · %@ · %@"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ · %@ · %@"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "methods.body": {
+      "localizations": {
+        "lv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vari izvēlēties vairākus veidus."
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Select as many types as you like."
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "methods.title": {
+      "localizations": {
+        "lv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kā mazgā savu auto?"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "How do you wash your car?"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "nav.apple": {
+      "localizations": {
+        "lv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Apple Kartes"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Apple Maps"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "nav.google": {
+      "localizations": {
+        "lv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Google Maps"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Google Maps"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "nav.waze": {
+      "localizations": {
+        "lv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Waze"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Waze"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "ob.continue": {
+      "localizations": {
+        "lv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Turpināt"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Continue"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "ob.skip": {
+      "localizations": {
+        "lv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Izlaist"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Skip"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "ob1.body": {
+      "localizations": {
+        "lv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Izvēlies piemērotāko dienu un atrodi mazgātavu tuvumā."
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pick the best day and find a car wash nearby."
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "ob1.start": {
+      "localizations": {
+        "lv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sākt"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Get started"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "ob1.title": {
+      "localizations": {
+        "lv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kad vislabāk mazgāt auto?"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "When should you wash your car?"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "ob2.alt": {
+      "localizations": {
+        "lv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Izvēlēties pilsētu"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Choose a city"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "ob2.body": {
+      "localizations": {
+        "lv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Rādīsim vietējo prognozi un tuvākās mazgātavas."
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "See your local forecast and nearby car washes."
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "ob2.cta": {
+      "localizations": {
+        "lv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Izmantot manu atrašanās vietu"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Use my location"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "ob2.privacy": {
+      "localizations": {
+        "lv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Atrašanās vietu izmantosim tikai tad, kad lietosi lietotni."
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "We’ll only use your location while you’re using the app."
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "ob2.title": {
+      "localizations": {
+        "lv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kur mazgāsi auto?"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Where will you wash your car?"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "ob3.alt": {
+      "localizations": {
+        "lv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ne tagad"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Not now"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "ob3.body": {
+      "localizations": {
+        "lv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Paziņosim, ja rītdienas mazgāšanas indekss sasniegs tavu izvēlēto vērtību."
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Get an alert when tomorrow’s wash index reaches your chosen threshold."
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "ob3.cta": {
+      "localizations": {
+        "lv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ieslēgt paziņojumus"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Turn on notifications"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "ob3.disable": {
+      "localizations": {
+        "lv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Izslēgt paziņojumus"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Turn off notifications"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "ob3.minimum": {
+      "localizations": {
+        "lv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Minimālais indekss"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Minimum index"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "ob3.time": {
+      "localizations": {
+        "lv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Paziņojuma laiks"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Alert time"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "ob3.title": {
+      "localizations": {
+        "lv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kad tev paziņot?"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "When should we notify you?"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "offline.body": {
+      "localizations": {
+        "lv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Karte būs pieejama, kad atjaunosies interneta savienojums."
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The map will be available when you’re back online."
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "offline.cta": {
+      "localizations": {
+        "lv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Karte nav pieejama"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Map unavailable"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "offline.title": {
+      "localizations": {
+        "lv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bezsaistē · saglabāts %@"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Offline · saved at %@"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "place.after": {
+      "localizations": {
+        "lv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kas der parīt?"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "What works the day after tomorrow?"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "place.allDay": {
+      "localizations": {
+        "lv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Diennakti"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "24 hours"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "place.both": {
+      "localizations": {
+        "lv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Karte un skaidra nauda"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Card and cash"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "place.call": {
+      "localizations": {
+        "lv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zvanīt"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Call"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "place.card": {
+      "localizations": {
+        "lv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Maksājumu karte"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Card"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "place.cash": {
+      "localizations": {
+        "lv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Skaidra nauda"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cash"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "place.closed": {
+      "localizations": {
+        "lv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Slēgts"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Closed"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "place.contacts": {
+      "localizations": {
+        "lv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kontakti"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Contacts"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "place.demo": {
+      "localizations": {
+        "lv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Foto un dati ir ilustratīvi."
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Photo and data are illustrative."
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "place.hours": {
+      "localizations": {
+        "lv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Darba laiks"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Opening hours"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "place.indoor": {
+      "localizations": {
+        "lv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Iekštelpās"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Indoor"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "place.mobile": {
+      "localizations": {
+        "lv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mobilā lietotne"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mobile app"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "place.navigate": {
+      "localizations": {
+        "lv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Maršruts"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Directions"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "place.network": {
+      "localizations": {
+        "lv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ · Tīkls"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ · Network"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "place.notToday": {
+      "localizations": {
+        "lv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Neder"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Not today"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "place.open.247": {
+      "localizations": {
+        "lv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Atvērts diennakti"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Open 24 hours"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "place.open.until": {
+      "localizations": {
+        "lv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Atvērts līdz %@"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Open until %@"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "place.outdoor": {
+      "localizations": {
+        "lv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ārā"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Outdoor"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "place.outdoorCovered": {
+      "localizations": {
+        "lv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ārā, zem nojumes"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Outdoor, covered"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "place.payments": {
+      "localizations": {
+        "lv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Maksājumi"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Payments"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "place.phone": {
+      "localizations": {
+        "lv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zvans"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Call"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "place.profile": {
+      "localizations": {
+        "lv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Profils"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Profile"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "place.recommended": {
+      "localizations": {
+        "lv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Der"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "OK"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "place.report": {
+      "localizations": {
+        "lv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ziņot par kļūdu"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Report a problem"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "place.saturday": {
+      "localizations": {
+        "lv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sestdiena"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Saturday"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "place.services": {
+      "localizations": {
+        "lv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pakalpojumi"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Services"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "place.share": {
+      "localizations": {
+        "lv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kopīgot"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Share"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "place.source": {
+      "localizations": {
+        "lv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Avots · Tīkla dati, pārbaudīti %@."
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Source · Network data, verified %@."
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "place.sunday": {
+      "localizations": {
+        "lv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Svētdiena"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sunday"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "place.today": {
+      "localizations": {
+        "lv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kas der šodien?"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "What works today?"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "place.tomorrow": {
+      "localizations": {
+        "lv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kas der rīt?"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "What works tomorrow?"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "place.weekdays": {
+      "localizations": {
+        "lv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pirmdiena–piektdiena"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Monday–Friday"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "preferences.body": {
+      "localizations": {
+        "lv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Šīs izvēles izmantosim, atverot karti no šodienas prognozes."
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "We’ll apply these preferences when you open the map from today’s forecast."
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "preferences.saved": {
+      "localizations": {
+        "lv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Izvēles saglabātas"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Preferences saved"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "preferences.title": {
+      "localizations": {
+        "lv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mazgātavu atlase"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Car wash selection"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "privacy.preview": {
+      "localizations": {
+        "lv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Šajā prototipā izvēles un izlase glabājas tikai pārlūkā. Atrašanās vieta un prognozes ir piemēri. Paziņojumi netiek sūtīti."
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "This prototype stores preferences and favourites in your browser. The location and forecasts are examples. No notifications are sent."
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "privacy.title": {
+      "localizations": {
+        "lv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tavi dati"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Your data"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "push.body": {
+      "localizations": {
+        "lv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ · vislabāk %@–%@"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ · best from %@ to %@"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "push.title": {
+      "localizations": {
+        "lv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Rīt laba diena mazgāšanai (%lld)"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tomorrow is a good day for a wash (%lld)"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "reason.afternoon": {
+      "localizations": {
+        "lv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pēcpusdienā līs"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Rain this afternoon"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "reason.dayRain": {
+      "localizations": {
+        "lv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Šodien līs"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Rain today"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "reason.dry48": {
+      "localizations": {
+        "lv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Divas dienas bez lietus"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No rain for two days"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "reason.frost": {
+      "localizations": {
+        "lv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sals"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Frost"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "reason.heat": {
+      "localizations": {
+        "lv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Karsta saule, paliks traipi"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hot sun, it will leave spots"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "reason.join": {
+      "localizations": {
+        "lv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ · %@"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ · %@"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "reason.pollen": {
+      "localizations": {
+        "lv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Daudz ziedputekšņu"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "High pollen"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "reason.rain24": {
+      "localizations": {
+        "lv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Rīt līs"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Rain tomorrow"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "reason.rain48": {
+      "localizations": {
+        "lv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Parīt līs"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Rain the day after"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "reason.rainSalt": {
+      "localizations": {
+        "lv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Šobrīd līst · uz ceļiem sāls"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Raining now · salt on the roads"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "reason.rainingNow": {
+      "localizations": {
+        "lv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Šobrīd līst"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Raining now"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "reason.salt": {
+      "localizations": {
+        "lv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Uz ceļiem sāls"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Salt on the roads"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "reason.saltTemp": {
+      "localizations": {
+        "lv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Uz ceļiem sāls · %@ °C"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Salt on the roads · %@ °C"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "reason.showers": {
+      "localizations": {
+        "lv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Brīžiem līs"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Scattered showers"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "reason.sleet": {
+      "localizations": {
+        "lv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Slapjdraņķis"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sleet"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "reason.snow": {
+      "localizations": {
+        "lv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Rīt slapjdraņķis"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sleet tomorrow"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "reason.snowExpected": {
+      "localizations": {
+        "lv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gaidāms sniegs"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Snow expected"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "reason.snowSalt": {
+      "localizations": {
+        "lv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Rīt slapjdraņķis · uz ceļiem sāls"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sleet tomorrow · salt on the roads"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "reason.thaw": {
+      "localizations": {
+        "lv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kūst sniegs"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Melting snow"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "reason.wind": {
+      "localizations": {
+        "lv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Stiprs vējš ar putekļiem"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Strong wind and dust"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "report.address": {
+      "localizations": {
+        "lv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Adrese"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Address"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "report.closed": {
+      "localizations": {
+        "lv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Slēgta"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Closed"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "report.comment": {
+      "localizations": {
+        "lv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Komentārs"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Comment"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "report.new": {
+      "localizations": {
+        "lv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Jauna mazgātava"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "New car wash"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "report.photo": {
+      "localizations": {
+        "lv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pievienot foto"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Add photo"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "report.photoAdded": {
+      "localizations": {
+        "lv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Foto pievienots"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Photo attached"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "report.send": {
+      "localizations": {
+        "lv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nosūtīt"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Send"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "report.thanks": {
+      "localizations": {
+        "lv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Paldies!"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Thank you!"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "report.thanks.body": {
+      "localizations": {
+        "lv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ziņojums saņemts. Kad dati būs pārbaudīti, profilā mainīsies datums."
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Report received. The date on the profile will change once the data has been checked."
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "report.title": {
+      "localizations": {
+        "lv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ziņot par kļūdu"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Report a problem"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "report.types": {
+      "localizations": {
+        "lv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Veidi"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Types"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "report.what": {
+      "localizations": {
+        "lv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kas nav kārtībā?"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "What's wrong?"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "report.which": {
+      "localizations": {
+        "lv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kas tieši?"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "What exactly?"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "report.wrong": {
+      "localizations": {
+        "lv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kļūda datos"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wrong info"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "reset.action": {
+      "localizations": {
+        "lv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Atiestatīt"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Reset"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "reset.body": {
+      "localizations": {
+        "lv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dzēsīsim mazgātavu filtrus un izslēgsim paziņojumus. Izlase un pilsēta paliks saglabāta."
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "We’ll clear your filters and turn off alerts. Your favourites and city will be kept."
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "reset.question": {
+      "localizations": {
+        "lv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Atiestatīt izvēles?"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Reset preferences?"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "reset.title": {
+      "localizations": {
+        "lv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Atiestatīt izvēles"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Reset preferences"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "review.body": {
+      "localizations": {
+        "lv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pārbaudi savas izvēles pirms pirmās prognozes."
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Check your preferences before your first forecast."
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "review.broaden": {
+      "localizations": {
+        "lv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Rādīt visus piemērotos variantus"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Show all suitable options"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "review.change": {
+      "localizations": {
+        "lv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Maini attālumu vai mazgāšanas veidus."
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Change your distance or wash types."
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "review.cta": {
+      "localizations": {
+        "lv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Skatīt šodienas prognozi"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "See today’s forecast"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "review.matches": {
+      "localizations": {
+        "lv": {
+          "variations": {
+            "plural": {
+              "zero": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "Šodien der %lld mazgātavu"
+                }
+              },
+              "one": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "Šodien der %lld mazgātava"
+                }
+              },
+              "other": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "Šodien der %lld mazgātavas"
+                }
+              }
+            }
+          }
+        },
+        "en": {
+          "variations": {
+            "plural": {
+              "one": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld suitable wash today"
+                }
+              },
+              "other": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld suitable washes today"
+                }
+              }
+            }
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "review.methods": {
+      "localizations": {
+        "lv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mazgāšanas veidi"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wash types"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "review.range": {
+      "localizations": {
+        "lv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Attālums un pakalpojumi"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Distance and services"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "review.title": {
+      "localizations": {
+        "lv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tavas izvēles"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Your preferences"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "review.unlimited": {
+      "localizations": {
+        "lv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bez attāluma ierobežojuma"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No distance limit"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "search.all": {
+      "localizations": {
+        "lv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Rādīt visas mazgātavas"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Show all car washes"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "search.empty": {
+      "localizations": {
+        "lv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nekas nav atrasts"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No results"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "search.placeholder": {
+      "localizations": {
+        "lv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nosaukums, iela vai veids"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Name, street or type"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "search.retry": {
+      "localizations": {
+        "lv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pārbaudi nosaukumu vai maini filtrus."
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Check the name or change your filters."
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "search.title": {
+      "localizations": {
+        "lv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Meklēt mazgātavu"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Find a car wash"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "settings.alertSummary": {
+      "localizations": {
+        "lv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ · indekss no %lld"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ · index of %lld or more"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "settings.appearance": {
+      "localizations": {
+        "lv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Izskats"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Appearance"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "settings.dark": {
+      "localizations": {
+        "lv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tumšs"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dark"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "settings.done": {
+      "localizations": {
+        "lv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gatavs"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Done"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "settings.general": {
+      "localizations": {
+        "lv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vispārīgi"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "General"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "settings.guide": {
+      "localizations": {
+        "lv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kā darbojas indekss?"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "How does the index work?"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "settings.homeCity": {
+      "localizations": {
+        "lv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mājas pilsēta"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Home city"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "settings.intro": {
+      "localizations": {
+        "lv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Skatīt ievadu"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "View introduction"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "settings.language": {
+      "localizations": {
+        "lv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Valoda"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Language"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "settings.latvian": {
+      "localizations": {
+        "lv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Latviešu"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Latvian"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "settings.light": {
+      "localizations": {
+        "lv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gaišs"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Light"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "settings.location": {
+      "localizations": {
+        "lv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Atrašanās vieta"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Location"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "settings.location.footer": {
+      "localizations": {
+        "lv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ja atrašanās vieta nav pieejama, izmantojam mājas pilsētu."
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "If location is unavailable, we use your home city."
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "settings.metric": {
+      "localizations": {
+        "lv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "°C, km"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "°C, km"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "settings.myLocation": {
+      "localizations": {
+        "lv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mana vieta"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "My location"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "settings.off": {
+      "localizations": {
+        "lv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Izslēgti"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Off"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "settings.personal": {
+      "localizations": {
+        "lv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Personalizācija"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Personalisation"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "settings.preferences": {
+      "localizations": {
+        "lv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Manas izvēles"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "My preferences"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "settings.privacy": {
+      "localizations": {
+        "lv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Privātums"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Privacy"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "settings.push": {
+      "localizations": {
+        "lv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Paziņojumi"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Notifications"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "settings.system": {
+      "localizations": {
+        "lv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sistēma"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "System"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "settings.threshold": {
+      "localizations": {
+        "lv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Slieksnis"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Threshold"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "settings.title": {
+      "localizations": {
+        "lv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Iestatījumi"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Settings"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "settings.units": {
+      "localizations": {
+        "lv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mērvienības"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Units"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "tab.favourites": {
+      "localizations": {
+        "lv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Izlase"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Favourites"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "tab.map": {
+      "localizations": {
+        "lv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Karte"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Map"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "tab.today": {
+      "localizations": {
+        "lv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Šodien"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Today"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "tier.excellent": {
+      "localizations": {
+        "lv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lieliska diena mazgāšanai"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Excellent day for a wash"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "tier.excellent.short": {
+      "localizations": {
+        "lv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lieliski"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Great"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "tier.good": {
+      "localizations": {
+        "lv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Laba diena mazgāšanai"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Good day for a wash"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "tier.good.short": {
+      "localizations": {
+        "lv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Labi"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Good"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "tier.mid": {
+      "localizations": {
+        "lv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tīrs būs īsu laiku"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "It won’t stay clean for long"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "tier.mid.short": {
+      "localizations": {
+        "lv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Viduvēji"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "So-so"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "tier.poor": {
+      "localizations": {
+        "lv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Labāk pagaidīt"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Better to wait"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "tier.poor.short": {
+      "localizations": {
+        "lv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nav vērts"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Not worth it"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "today.accessibility": {
+      "localizations": {
+        "lv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mazgāšanas indekss %lld no 100. %@. %@. %@, %@."
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wash index %lld out of 100. %@. %@. %@, %@."
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "today.cold": {
+      "localizations": {
+        "lv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Āra boksiem par aukstu · Iesakām apakšas mazgāšanu"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Too cold for outdoor bays · We recommend an underbody wash"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "today.cold.only": {
+      "localizations": {
+        "lv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Āra boksiem par aukstu"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Too cold for outdoor bays"
+          }
+        }
+      }
+    },
+    "today.cta.findWash": {
+      "localizations": {
+        "lv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Atrast mazgātavu"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Find a car wash"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "today.cta.indoor": {
+      "localizations": {
+        "lv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mazgātavas iekštelpās"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Indoor car washes"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "today.cta.underbody": {
+      "localizations": {
+        "lv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Atrast apakšas mazgāšanu"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Find underbody wash"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "today.edit": {
+      "localizations": {
+        "lv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mainīt izvēles"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Edit preferences"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "today.empty": {
+      "localizations": {
+        "lv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nekas neatbilst tavām izvēlēm."
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No matches for your preferences."
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "today.fallback.body": {
+      "localizations": {
+        "lv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ja tomēr mazgā, noskalo arī apakšu."
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "If you do wash your car, rinse the underbody too."
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "today.forecast": {
+      "localizations": {
+        "lv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Trīs dienu prognoze"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Three-day forecast"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "today.index": {
+      "localizations": {
+        "lv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mazgāšanas indekss"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wash index"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "today.nearby": {
+      "localizations": {
+        "lv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tuvumā"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nearby"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "today.nearby.underbody": {
+      "localizations": {
+        "lv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ar apakšas mazgāšanu"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "With underbody wash"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "today.recommended.all": {
+      "localizations": {
+        "lv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Der visas mazgātavas"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "All wash types are suitable"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "today.recommended.indoor": {
+      "localizations": {
+        "lv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Līst. Izvēlies mazgātavu iekštelpās."
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "It’s raining. Choose an indoor wash."
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "today.recommended.indoorOnly": {
+      "localizations": {
+        "lv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Izvēlies mazgātavu iekštelpās."
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Choose an indoor wash."
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "today.recommended.salt": {
+      "localizations": {
+        "lv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Izvēlies mazgātavu ar apakšas mazgāšanu."
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Choose a wash with an underbody rinse."
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "today.salt.hint": {
+      "localizations": {
+        "lv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Iesakām arī apakšas mazgāšanu"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "We also recommend an underbody wash"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "today.updated": {
+      "localizations": {
+        "lv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Atjaunots %@"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Updated at %@"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "type.detailing": {
+      "localizations": {
+        "lv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Detailing"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Detailing"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "type.hand": {
+      "localizations": {
+        "lv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Roku mazgāšana"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hand wash"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "type.mobile": {
+      "localizations": {
+        "lv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mobilā mazgāšana"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mobile wash"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "type.portal": {
+      "localizations": {
+        "lv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Portāla automāts"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Rollover (brushes)"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "type.self_service": {
+      "localizations": {
+        "lv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pašapkalpošanās"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Self-service"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "type.touchless": {
+      "localizations": {
+        "lv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bezkontakta"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Touchless"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "type.tunnel": {
+      "localizations": {
+        "lv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tunelis"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tunnel"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "weather.cloud": {
+      "localizations": {
+        "lv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mākoņains"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cloudy"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "weather.cloudSun": {
+      "localizations": {
+        "lv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Daļēji mākoņains"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Partly cloudy"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "weather.rain": {
+      "localizations": {
+        "lv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lietus"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Rain"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "weather.snow": {
+      "localizations": {
+        "lv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sniegs"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Snow"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "weather.sun": {
+      "localizations": {
+        "lv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Saulains"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sunny"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "widget.best": {
+      "localizations": {
+        "lv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vislabāk %@–%@"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Best from %@ to %@"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "widget.title": {
+      "localizations": {
+        "lv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Logrīki"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Widgets"
+          }
+        }
+      },
+      "extractionState": "manual"
+    }
+  }
+}
