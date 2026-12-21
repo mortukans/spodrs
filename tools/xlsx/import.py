@@ -34,6 +34,11 @@ def js(v, default):
     try: return json.loads(v)
     except Exception: return default
 
+# Facts from a network's own site that the sheet lacks (checked 2026-12-21).
+BRAND_EXTRA = {
+    "PRO BRO": {"services": ["underbody"]},   # probroexpress.com: VIP programme has underbody anti-corrosion
+}
+
 def blank(v): return v is None or str(v).strip() in ("", "—", "-")
 
 def main(path):
@@ -94,6 +99,9 @@ def main(path):
             "cellId": s.get("cell_id") or f"{int(lat // 0.1)}_{int(lon // 0.15)}",
             "code": s["Code"],
         }
+        extra = BRAND_EXTRA.get(rec.get("brandName") or "")
+        if extra:
+            rec["services"] = sorted(set(rec["services"]) | set(extra["services"]))
         if hours_unknown: rec["hoursUnknown"] = True
         if guessed: rec["guessed"] = True
         out.append(rec)

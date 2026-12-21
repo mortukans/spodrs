@@ -97,6 +97,10 @@ struct RootView: View {
             if UITestSupport.isUITest, model.point == nil { model.choose(City.all[0]) }
             await model.refresh()
         }
+        .onOpenURL { url in
+            // Widget tap (spodrs://today) opens Today.
+            if url.host == "today", setup.current.completed { model.returnToToday() }
+        }
         .onChange(of: phase) { _, p in
             if p == .active { Task { await model.refresh() } }
         }

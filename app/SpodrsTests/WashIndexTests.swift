@@ -103,4 +103,22 @@ final class WashIndexTests: XCTestCase {
             XCTAssertNotEqual(bundle.localizedString(forKey: k, value: "§missing§", table: nil), "§missing§", k)
         }
     }
+
+    func testWidgetShareRollsOverAtMidnight() {
+        let today = ForecastService.dayString(Date())
+        let s = WidgetShare(lat: 56.95, lon: 24.1, label: "Rīga",
+                            days: [.init(date: ForecastService.dayString(Date(), offset: -1), index: 50),
+                                   .init(date: today, index: 78)],
+                            bestStart: "12:00", bestEnd: "16:00", symbol: "sun.max", savedAt: Date())
+        XCTAssertEqual(s.current().first?.index, 78)
+        XCTAssertFalse(s.isFresh())   // first day is yesterday, so the widget fetches again
+        let data = try? JSONEncoder().encode(s)
+        XCTAssertEqual(data.flatMap { try? JSONDecoder().decode(WidgetShare.self, from: $0) }, s)
+    }
+
+    func testWidgetCatalogKeys() {
+        for k in ["widget.desc", "widget.empty", "widget.best", "day.today", "day.tomorrow", "day.after"] {
+            XCTAssertNotEqual(L(k), k, k)
+        }
+    }
 }

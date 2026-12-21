@@ -89,7 +89,10 @@ final class AppModel: ObservableObject {
         guard let p = point else { return }
         if !force, let b = bundle, Date().timeIntervalSince(b.savedAt) < 30 * 60,
            ForecastService.cell(lat: p.lat, lon: p.lon).id == b.response.cellId,
-           b.response.days.first?.date == ForecastService.dayString(Date()) { return }
+           b.response.days.first?.date == ForecastService.dayString(Date()) {
+            WidgetShare.save(WidgetShare(bundle: b, lat: p.lat, lon: p.lon, label: cityLabel))
+            return
+        }
         if bundle == nil { forecast = .loading }
         do {
             let b = try await service.fetch(lat: p.lat, lon: p.lon)
@@ -99,6 +102,7 @@ final class AppModel: ObservableObject {
             if let cached = ForecastCache.load(), !online || error as? ForecastError == .network { forecast = .offline(cached) }
             else { forecast = .failed }
         }
+        if let b = bundle { WidgetShare.save(WidgetShare(bundle: b, lat: p.lat, lon: p.lon, label: cityLabel)) }
         await AlertScheduler.reschedule(prefs: prefs, bundle: bundle, city: cityLabel)
         AlertScheduler.scheduleRefresh(prefs: prefs)
     }

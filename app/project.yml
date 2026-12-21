@@ -24,6 +24,14 @@ targets:
     deploymentTarget: "17.0"
     sources:
       - path: Spodrs
+      - path: Shared
+    dependencies:
+      - target: SpodrsWidget
+    entitlements:
+      path: Spodrs/Spodrs.entitlements
+      properties:
+        keychain-access-groups:
+          - $(AppIdentifierPrefix)lv.spodrs.shared
     info:
       path: Spodrs/Info.plist
       properties:
@@ -43,6 +51,10 @@ targets:
         LSApplicationQueriesSchemes: [maps, comgooglemaps, waze]
         UIBackgroundModes: [fetch]
         BGTaskSchedulerPermittedIdentifiers: [lv.spodrs.app.refresh]
+        SpodrsAppIdPrefix: $(AppIdentifierPrefix)
+        CFBundleURLTypes:
+          - CFBundleURLName: lv.spodrs.app
+            CFBundleURLSchemes: [spodrs]
     settings:
       base:
         PRODUCT_BUNDLE_IDENTIFIER: lv.spodrs.app
@@ -52,6 +64,45 @@ targets:
         CODE_SIGN_STYLE: Manual
         CODE_SIGN_IDENTITY: "Apple Distribution"
         LOCALIZATION_PREFERS_STRING_CATALOGS: YES
+
+  # Screen 24: home-screen widgets (small + medium). Shares the forecast engine with the app.
+  SpodrsWidget:
+    type: app-extension
+    platform: iOS
+    deploymentTarget: "17.0"
+    sources:
+      - path: SpodrsWidget
+      - path: Shared
+      - path: Spodrs/Core/Models.swift
+      - path: Spodrs/Core/WashIndex.swift
+      - path: Spodrs/Core/Forecast.swift
+      - path: Spodrs/Design/Theme.swift
+      - path: Spodrs/Resources/Localizable.xcstrings
+    entitlements:
+      path: SpodrsWidget/SpodrsWidget.entitlements
+      properties:
+        keychain-access-groups:
+          - $(AppIdentifierPrefix)lv.spodrs.shared
+    info:
+      path: SpodrsWidget/Info.plist
+      properties:
+        CFBundleDisplayName: "Spodrs"
+        CFBundleShortVersionString: $(MARKETING_VERSION)
+        CFBundleVersion: $(CURRENT_PROJECT_VERSION)
+        CFBundleDevelopmentRegion: lv
+        CFBundleLocalizations: [lv, en]
+        SpodrsAppIdPrefix: $(AppIdentifierPrefix)
+        NSExtension:
+          NSExtensionPointIdentifier: com.apple.widgetkit-extension
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: lv.spodrs.app.widget
+        PRODUCT_NAME: SpodrsWidget
+        TARGETED_DEVICE_FAMILY: "1"
+        CODE_SIGN_STYLE: Manual
+        CODE_SIGN_IDENTITY: "Apple Distribution"
+        LOCALIZATION_PREFERS_STRING_CATALOGS: YES
+        SKIP_INSTALL: YES
 
   SpodrsTests:
     type: bundle.unit-test

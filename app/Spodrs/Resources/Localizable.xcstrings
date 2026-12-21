@@ -4994,6 +4994,40 @@
           }
         }
       }
+    },
+    "widget.desc": {
+      "extractionState": "manual",
+      "localizations": {
+        "lv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Šodienas mazgāšanas indekss un nākamās divas dienas."
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Today's wash index and the next two days."
+          }
+        }
+      }
+    },
+    "widget.empty": {
+      "extractionState": "manual",
+      "localizations": {
+        "lv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Atver Spodrs, lai redzētu indeksu"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Open Spodrs to see the index"
+          }
+        }
+      }
     }
   }
 }
