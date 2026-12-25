@@ -13,6 +13,7 @@ struct MapScreen: View {
     @State private var path = NavigationPath()
     @State private var camera: MapCameraPosition = .automatic
     @State private var centred: UserPoint?
+    @State private var shownKm = 0.0
 
     var body: some View {
         NavigationStack(path: $path) {
@@ -60,9 +61,10 @@ struct MapScreen: View {
             }
             .onAppear { recenterIfMoved() }
             .onChange(of: model.point) { _, _ in recenterIfMoved() }
-            .onChange(of: model.mapDay) { _, _ in selected = nil }
+            .onChange(of: model.mapDay) { _, _ in selected = nil; showNearestIfOutside() }
             .onChange(of: model.filters) { _, _ in
                 if let s = selected, !model.results().contains(where: { $0.id == s.id }) { selected = nil }
+                showNearestIfOutside()
             }
         }
     }
@@ -163,15 +165,22 @@ struct MapScreen: View {
     /// Coming back from a profile or another tab keeps the map where the person left it.
     private func recenterIfMoved() {
         guard let p = model.point else { return }
-        if let c = centred, CLLocation(latitude: c.lat, longitude: c.lon).distance(from: CLLocation(latitude: p.lat, longitude: p.lon)) < 1000 { return }
+        if let c = centred, CLLocation(latitude: c.lat, longitude: c.lon).distance(from: CLLocation(latitude: p.lat, longitude: p.lon)) < 1000 { showNearestIfOutside(); return }
         recenter()
     }
+
+    private var nearestKm: Double { (model.results().compactMap(\.distanceM).min() ?? 0) / 1000 }
+
+    /// Few places offer underbody washing: in most towns the nearest one is far outside the usual view,
+    /// and the map would look empty although the list has places.
+    private func showNearestIfOutside() { if nearestKm > shownKm { recenter() } }
 
     private func recenter() {
         guard let p = model.point else { return }
         centred = p
-        let km = Double(model.prefs.radiusKm ?? 10)
-        let span = min(km / 111 * 2.2, 3)
+        let km = max(Double(model.prefs.radiusKm ?? 10), nearestKm * 1.1)
+        shownKm = km
+        let span = min(km / 111 * 2.2, 6)
         camera = .region(MKCoordinateRegion(center: p.coordinate, span: MKCoordinateSpan(latitudeDelta: span, longitudeDelta: span * 1.7)))
     }
 }

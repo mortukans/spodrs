@@ -339,7 +339,7 @@ struct AlertPreviewCard: View {
                     Image("mark").renderingMode(.template).resizable().scaledToFit().frame(width: 14, height: 16)
                     Text("common.app").font(.subheadline.weight(.semibold))
                     Spacer()
-                    Text(String(format: "%02d:%02d", time, minute)).font(.footnote).foregroundStyle(Theme.muted)
+                    Text(String(format: "%02d:%02d", time, minute)).font(.footnote).foregroundStyle(Theme.mutedLight)
                 }
                 Text(text.title).font(.subheadline.weight(.semibold))
                 Text(text.body).font(.footnote)

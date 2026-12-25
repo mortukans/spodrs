@@ -124,7 +124,8 @@ final class AppModel: ObservableObject {
         let saved = usable(at: p)
         if let saved {
             if case .offline = forecast { show(.offline(saved)) } else { show(.loaded(saved)) }
-            if !force, (0..<30 * 60).contains(clock().timeIntervalSince(saved.savedAt)) {
+            // Just after midnight a saved forecast covers two days only: fetch the third.
+            if !force, saved.response.days.count == 3, (0..<30 * 60).contains(clock().timeIntervalSince(saved.savedAt)) {
                 show(.loaded(saved))
                 await publish(saved, for: p)
                 return

@@ -62,6 +62,10 @@ enum TodayCopy {
     /// The words for one reason, true for the day shown. The engine's keys are written for "today, rain":
     /// "Rīt līs" would be the wrong day on tomorrow's page, and wrong weather when it snows.
     static func wording(_ key: String, day: DayIndex, bundle: ForecastBundle, offset: Int, now: Date) -> String {
+        // An excellent day can still have a shower in it: then "no rain for two days" would be untrue.
+        if key == "reason.dry48", day.penalties.contains(where: { $0.id == "dayRain" }) {
+            return wording("reason.dayRain", day: day, bundle: bundle, offset: offset, now: now)
+        }
         guard ["reason.rainingNow", "reason.rain24", "reason.rain48", "reason.snow", "reason.dayRain"].contains(key) else { return key }
         if key == "reason.rainingNow" { return bundle.snowing(at: now) ? "reason.snowingNow" : key }
         guard let best = day.hourly.first(where: { $0.index == day.index })?.time,
@@ -186,6 +190,7 @@ struct TodayContent: View {
                                     .tracking(compact ? -3 : -6)
                                     .monospacedDigit()
                                     .contentTransition(.numericText())
+                                    .padding(.vertical, compact ? -8 : 0)
                                 Text(verdict).font(compact ? .title3.bold() : .title2.bold()).multilineTextAlignment(.center)
                                 Text(reason).font(.subheadline).multilineTextAlignment(.center).padding(.top, 4)
                             }
@@ -195,13 +200,13 @@ struct TodayContent: View {
                         .accessibilityElement(children: .ignore)
                         .accessibilityLabel(Text(verbatim: L("today.accessibility", Int64(today.index), verdict, reason, L(weather.labelKey), degrees)))
                         .accessibilityAddTraits(.isButton)
-                        Color.clear.frame(height: geo.size.width * 0.44)
+                        Color.clear.frame(height: geo.size.width * (compact ? 0.41 : 0.44))
                     }
                     .padding(.horizontal, Theme.inset)
-                    .padding(.top, 6)
+                    .padding(.top, compact ? 2 : 6)
                     .frame(maxWidth: .infinity)
                     .foregroundStyle(scheme == .dark ? Color.white : Theme.inkLight)
-                    .background(alignment: .bottom) { HeroScene(scene: scene, dark: scheme == .dark) }
+                    .background(alignment: .bottom) { HeroScene(scene: scene, dark: scheme == .dark, width: geo.size.width) }
 
                     // Forecast panel overlapping the scene by 17 pt (negative padding, R-19)
                     VStack(alignment: .leading, spacing: 0) {
@@ -224,7 +229,7 @@ struct TodayContent: View {
                             model.openMap(day: 0)
                         }
                         .disabled(noMap).opacity(noMap ? 0.4 : 1)
-                        .padding(.top, 16).padding(.bottom, 10)
+                        .padding(.top, compact ? 8 : 16).padding(.bottom, 10)
                         if noMap {
                             Text("offline.body").font(.footnote).foregroundStyle(Theme.muted).frame(maxWidth: .infinity)
                         } else {
@@ -235,7 +240,7 @@ struct TodayContent: View {
                             NearbyList(open: openPlace)
                         }
                     }
-                    .padding(.horizontal, Theme.inset).padding(.top, 21).padding(.bottom, 24)
+                    .padding(.horizontal, Theme.inset).padding(.top, compact ? 10 : 21).padding(.bottom, 24)
                     .background(Theme.paper, in: UnevenRoundedRectangle(topLeadingRadius: Theme.panelRadius, topTrailingRadius: Theme.panelRadius, style: .continuous))
                     .padding(.top, -17)
                 }
@@ -253,13 +258,18 @@ struct TodayContent: View {
 struct HeroScene: View {
     let scene: HeroKind
     let dark: Bool
+    let width: CGFloat
     var body: some View {
         ZStack(alignment: .bottom) {
             LinearGradient(colors: scene == .clear ? [Theme.rgb(0xa6c9e3), Theme.rgb(0xcfe1ee)] : [Theme.rgb(0xc9d1da), Theme.rgb(0xdfe4ea)],
                            startPoint: .top, endPoint: .bottom)
-            Image(scene.rawValue).resizable().scaledToFit()
+            // Always as wide as the screen; where the hero is lower than the square photo, its faded top is cut.
+            Color.clear.overlay(alignment: .bottom) {
+                Image(scene.rawValue).resizable().scaledToFill().frame(width: width, height: width)
                 .mask(LinearGradient(stops: [.init(color: .clear, location: 0), .init(color: .black, location: 0.42)],
                                      startPoint: .top, endPoint: .bottom))
+            }
+            .clipped()
             if dark {
                 LinearGradient(colors: [.black.opacity(0.8), .black.opacity(0.38)], startPoint: .top, endPoint: .bottom)
             }
@@ -304,7 +314,7 @@ struct ForecastRow: View {
                 Text(String(day.index)).font(.headline).monospacedDigit().frame(minWidth: 30, alignment: .trailing)
                 Image(systemName: "chevron.right").font(.caption.weight(.semibold)).foregroundStyle(Theme.muted)
             }
-            .frame(minHeight: compact ? 46 : Theme.forecastRow)
+            .frame(minHeight: compact ? 44 : Theme.forecastRow)
             .contentShape(Rectangle())
         }
         .buttonStyle(.plain)

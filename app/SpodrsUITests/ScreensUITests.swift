@@ -86,7 +86,7 @@ final class ScreensUITests: XCTestCase {
             let app = start(name); score(app, n, words); shot(app, "\(id)-\(name)")
             // The main action is above the tab bar without scrolling.
             let cta = app.buttons.matching(NSPredicate(format: "label IN %@", ["Atrast mazgātavu", "Mazgātavas iekštelpās", "Atrast apakšas mazgāšanu"])).firstMatch
-            print("CTA \(name) bottom \(cta.frame.maxY) tab bar top \(app.tabBars.firstMatch.frame.minY)")
+            XCTAssertLessThanOrEqual(cta.frame.maxY, app.tabBars.firstMatch.frame.minY + 2, name)
         }
         let app = start("snowing")
         XCTAssertTrue(app.buttons.matching(NSPredicate(format: "label CONTAINS 'Šobrīd snieg'")).firstMatch.waitForExistence(timeout: 20))
@@ -114,20 +114,25 @@ final class ScreensUITests: XCTestCase {
         app.buttons["Saraksts"].tap(); sleep(1)
         app.scrollViews.buttons.matching(NSPredicate(format: "label CONTAINS 'km'")).firstMatch.tap(); sleep(2); shot(app, "12-Place")
         let screen = app.windows.firstMatch.frame
-        for id in ["Maršruts", "Kopīgot", "Atpakaļ", "Izlase"] {
-            let f = app.buttons[id].firstMatch.frame
+        // The heart has the same name as the favourites tab: take the one at the top.
+        let heart = app.buttons.matching(NSPredicate(format: "label == 'Izlase'")).allElementsBoundByIndex.first { $0.frame.minY < 200 }
+        guard let heart else { return XCTFail("no heart") }
+        for (id, f) in [("heart", heart.frame)] + ["Maršruts", "Kopīgot", "Atpakaļ"].map({ ($0, app.buttons[$0].firstMatch.frame) }) {
             XCTAssertTrue(f.minX >= 0 && f.maxX <= screen.width, "\(id) \(f) in \(screen)")
         }
+        let saved = heart.frame
+        app.coordinate(withNormalizedOffset: .zero).withOffset(CGVector(dx: saved.midX, dy: saved.midY)).tap(); sleep(2)
         app.swipeUp(); sleep(1); shot(app, "12b-Full")
-        app.swipeDown()
-        app.buttons["Izlase"].firstMatch.tap(); sleep(1)
-        app.buttons["Atpakaļ"].firstMatch.tap(); sleep(1)
         app.tabBars.buttons["Izlase"].tap(); sleep(1); shot(app, "15-Saved")
+        XCTAssertTrue(app.buttons.matching(NSPredicate(format: "label CONTAINS 'Der šodien'")).firstMatch.exists, "saved place with its status")
     }
 
     func testNoMatchesCanBeCleared() {
         let app = start("winter", ["-spCity", "Daugavpils"]); score(app, 24, "sāls")
-        app.tabBars.buttons["Karte"].tap(); sleep(1)
+        app.tabBars.buttons["Karte"].tap(); sleep(3); shot(app, "06-Map far underbody")
+        // The nearest underbody wash is in another town: the map must reach it.
+        let pins = app.descendants(matching: .any).matching(NSPredicate(format: "label ENDSWITH ' · Der'")).allElementsBoundByIndex
+        XCTAssertTrue(pins.contains { app.windows.firstMatch.frame.contains($0.frame) }, "\(pins.count) pins")
         app.buttons["Diennakts"].firstMatch.tap(); sleep(2); shot(app, "23-No matches")
         if app.buttons["Notīrīt filtrus"].exists { app.buttons["Notīrīt filtrus"].tap(); sleep(1) }
         XCTAssertFalse(app.buttons["Notīrīt filtrus"].exists)
