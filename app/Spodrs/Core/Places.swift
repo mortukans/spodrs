@@ -15,8 +15,7 @@ extension WashLocation {
     func openState(at date: Date = Date()) -> OpenState {
         if hours.alwaysOpen { return .alwaysOpen }
         if hoursUnknown == true || hours.days.values.allSatisfy(\.isEmpty) { return .unknown }
-        var cal = Calendar(identifier: .gregorian); cal.timeZone = ForecastService.riga
-        let c = cal.dateComponents([.weekday, .hour, .minute], from: date)
+        let c = Self.rigaCalendar.dateComponents([.weekday, .hour, .minute], from: date)
         let iso = ((c.weekday ?? 1) + 5) % 7 + 1          // Sunday=1 → 7, Monday=2 → 1
         let minutes = (c.hour ?? 0) * 60 + (c.minute ?? 0)
         for i in hours.intervals(isoWeekday: iso) {
@@ -32,6 +31,10 @@ extension WashLocation {
         }
         return .closed
     }
+
+    private static let rigaCalendar: Calendar = {
+        var c = Calendar(identifier: .gregorian); c.timeZone = ForecastService.riga; return c
+    }()
 
     static func minutes(_ hhmm: String) -> Int {
         let p = hhmm.split(separator: ":").compactMap { Int($0) }
@@ -69,15 +72,21 @@ final class PlaceStore: ObservableObject {
         all = (try? d.decode([WashLocation].self, from: data)) ?? []
     }
 
-    /// Locations with distanceM from `point`, nearest first.
+    private var nearCache: (lat: Double, lon: Double, list: [WashLocation])?
+
+    /// Locations with distanceM from `point`, nearest first. Every screen asks for this on each redraw,
+    /// so the sorted list is kept until the point changes.
     func near(_ point: CLLocationCoordinate2D?) -> [WashLocation] {
         guard let point else { return all }
+        if let c = nearCache, c.lat == point.latitude, c.lon == point.longitude { return c.list }
         let here = CLLocation(latitude: point.latitude, longitude: point.longitude)
-        return all.map { l in
+        let list = all.map { l in
             var x = l
             x.distanceM = here.distance(from: CLLocation(latitude: l.latitude, longitude: l.longitude))
             return x
         }.sorted { ($0.distanceM ?? 0) < ($1.distanceM ?? 0) }
+        nearCache = (point.latitude, point.longitude, list)
+        return list
     }
 
     func location(_ id: UUID) -> WashLocation? { all.first { $0.id == id } }

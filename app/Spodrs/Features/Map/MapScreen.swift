@@ -12,16 +12,16 @@ struct MapScreen: View {
     @State private var showSearch = false
     @State private var path = NavigationPath()
     @State private var camera: MapCameraPosition = .automatic
+    @State private var centred: UserPoint?
 
     var body: some View {
         NavigationStack(path: $path) {
             let results = model.results()
-            let all = model.mapAllForGrey()
             ZStack(alignment: .top) {
                 if model.online || mode == .list {
                     switch mode {
                     case .map:
-                        mapView(results: results, greyed: all)
+                        mapView(results: results)
                     case .list:
                         listView(results: results)
                     }
@@ -58,8 +58,12 @@ struct MapScreen: View {
             .sheet(isPresented: $showSearch) {
                 SearchScreen(open: { l in showSearch = false; path.append(l) })
             }
-            .onAppear { recenter() }
+            .onAppear { recenterIfMoved() }
+            .onChange(of: model.point) { _, _ in recenterIfMoved() }
             .onChange(of: model.mapDay) { _, _ in selected = nil }
+            .onChange(of: model.filters) { _, _ in
+                if let s = selected, !model.results().contains(where: { $0.id == s.id }) { selected = nil }
+            }
         }
     }
 
@@ -102,10 +106,11 @@ struct MapScreen: View {
         }
     }
 
-    private func mapView(results: [WashLocation], greyed: [WashLocation]) -> some View {
-        let ids = Set(results.map(\.id))
+    private func mapView(results: [WashLocation]) -> some View {
+        // With "Der šodien" off the unsuitable sites stay on the map, grey and dashed (08b).
+        let unsuitable = model.filters.suitableOnly ? [] : Set(results.filter { !model.suitable($0, offset: model.mapDay, types: model.filters.types) }.map(\.id))
         return Map(position: $camera, selection: Binding(get: { selected?.id }, set: { id in
-            selected = id.flatMap { i in results.first { $0.id == i } ?? greyed.first { $0.id == i } }
+            selected = id.flatMap { i in results.first { $0.id == i } }
         })) {
             UserAnnotation()
             if let p = model.point, !p.isGPS {
@@ -113,18 +118,11 @@ struct MapScreen: View {
                     Circle().fill(Theme.rgb(0x1a73e8)).frame(width: 14, height: 14).overlay(Circle().stroke(.white, lineWidth: 2.5))
                 }
             }
-            ForEach(greyed.filter { !ids.contains($0.id) }) { l in
-                Annotation(l.name, coordinate: l.coordinate, anchor: .center) {
-                    WashPin(type: l.offers.first?.type ?? .portal, selected: selected?.id == l.id, suitable: false)
-                        .accessibilityLabel(Text(verbatim: L("map.pin", l.name, Format.typesLine(l), L("place.notToday"))))
-                }
-                .tag(l.id)
-                .annotationTitles(.hidden)
-            }
             ForEach(results) { l in
+                let ok = !unsuitable.contains(l.id)
                 Annotation(l.name, coordinate: l.coordinate, anchor: .center) {
-                    WashPin(type: primaryType(l), selected: selected?.id == l.id, suitable: true)
-                        .accessibilityLabel(Text(verbatim: L("map.pin", l.name, Format.typesLine(l), L("place.recommended"))))
+                    WashPin(type: primaryType(l), selected: selected?.id == l.id, suitable: ok)
+                        .accessibilityLabel(Text(verbatim: L("map.pin", l.name, Format.typesLine(l), L(ok ? "place.recommended" : "place.notToday"))))
                 }
                 .tag(l.id)
                 .annotationTitles(.hidden)
@@ -162,20 +160,19 @@ struct MapScreen: View {
         .background(Theme.paper)
     }
 
+    /// Coming back from a profile or another tab keeps the map where the person left it.
+    private func recenterIfMoved() {
+        guard let p = model.point else { return }
+        if let c = centred, CLLocation(latitude: c.lat, longitude: c.lon).distance(from: CLLocation(latitude: p.lat, longitude: p.lon)) < 1000 { return }
+        recenter()
+    }
+
     private func recenter() {
         guard let p = model.point else { return }
+        centred = p
         let km = Double(model.prefs.radiusKm ?? 10)
         let span = min(km / 111 * 2.2, 3)
         camera = .region(MKCoordinateRegion(center: p.coordinate, span: MKCoordinateSpan(latitudeDelta: span, longitudeDelta: span * 1.7)))
-    }
-}
-
-extension AppModel {
-    /// With "Der šodien" off, unsuitable sites are shown grey and dashed (08b); explicit filters still apply.
-    func mapAllForGrey() -> [WashLocation] {
-        guard !filters.suitableOnly else { return [] }
-        var f = filters; f.suitableOnly = false
-        return results(filters: f).filter { !suitable($0, offset: mapDay, types: filters.types) }
     }
 }
 
@@ -187,7 +184,7 @@ struct NoMatchesCard: View {
             Text("map.empty.title").font(.headline)
             Text("map.empty.body").font(.subheadline).foregroundStyle(Theme.muted).multilineTextAlignment(.center)
             Button("map.empty.cta") {
-                model.filters = MapFilterState(suitableOnly: true)
+                model.clearFilters()
             }
             .font(.headline).foregroundStyle(Theme.link).frame(minHeight: 44)
         }
@@ -223,7 +220,7 @@ struct DaySummaryCard: View {
     private func message(_ a: Advice?) -> String {
         guard let a else { return "" }
         if !a.recommendWash || a.addUnderbody { return L("today.recommended.salt") }
-        if offset == 0 && model.rainingNow { return L("today.recommended.indoor") }
+        if offset == 0 && model.rainingNow { return L(model.snowingNow ? "today.recommended.indoorOnly" : "today.recommended.indoor") }
         if a.indoorOnly { return L("today.recommended.indoorOnly") }
         return L("today.recommended.all")
     }
