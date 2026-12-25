@@ -184,7 +184,7 @@ struct DistanceStep: View {
                     Text("distance.only").font(.title3.bold()).padding(.top, 28).padding(.bottom, 4)
                     Toggle("distance.open", isOn: $setup.draft.openNow).frame(minHeight: 56).tint(Theme.green)
                     RowDivider()
-                    Toggle("chip.underbody", isOn: $setup.draft.underbody).frame(minHeight: 56).tint(Theme.green)
+                    Toggle(L("chip.underbody").sentenceCased, isOn: $setup.draft.underbody).frame(minHeight: 56).tint(Theme.green)
                     Text("distance.note").font(.footnote).foregroundStyle(Theme.muted).padding(.top, 18)
                 }
                 .padding(.horizontal, Theme.inset)
@@ -254,7 +254,7 @@ struct LocationStep: View {
                 }
                 .ignoresSafeArea(edges: .top)
                 .accessibilityHidden(true)
-                StepHeader(step: 3, back: back)
+                StepHeader(step: 3, back: back, onMap: true)
                     .background(alignment: .center) { Capsule().fill(.regularMaterial).frame(width: 170, height: 34) }
             }
             .frame(maxHeight: .infinity)
@@ -333,7 +333,7 @@ struct AlertPreviewCard: View {
     var body: some View {
         let text = WashCopy.tomorrow(score: 78, city: city.components(separatedBy: ",").first ?? city, start: "12", end: "16")
         ZStack {
-            Image("car").resizable().scaledToFill().frame(height: 200).clipped()
+            Color.clear.overlay { Image("car").resizable().scaledToFill() }.clipped()
             VStack(alignment: .leading, spacing: 6) {
                 HStack {
                     Image("mark").renderingMode(.template).resizable().scaledToFit().frame(width: 14, height: 16)

@@ -61,6 +61,12 @@ struct SettingsScreen: View {
     @AppStorage("appearance") private var appearance = 0
     @State private var path = NavigationPath()
 
+    /// The language the app runs in, in its own words ("Latviešu", "English").
+    static var languageName: String {
+        let code = Bundle.main.preferredLocalizations.first ?? "lv"
+        return code == "lv" ? L("settings.latvian") : (Locale(identifier: code).localizedString(forLanguageCode: code) ?? code).sentenceCased
+    }
+
     enum Route: Hashable { case preferences, alerts, city, guide, privacy, reset }
 
     var body: some View {
@@ -81,7 +87,7 @@ struct SettingsScreen: View {
                         PillSegments(items: [(0, L("settings.system")), (1, L("settings.light")), (2, L("settings.dark"))], selection: $appearance)
                             .padding(.bottom, 12)
                         RowDivider()
-                        NavRow(title: L("settings.language"), value: L("settings.latvian")) {
+                        NavRow(title: L("settings.language"), value: Self.languageName) {
                             if let url = URL(string: UIApplication.openSettingsURLString) { UIApplication.shared.open(url) }
                         }
                         RowDivider()
@@ -151,7 +157,7 @@ struct PreferencesScreen: View {
                     RadiusPicker(radius: $setup.draft.radiusKm).padding(.vertical, 6)
                     Toggle("distance.open", isOn: $setup.draft.openNow).frame(minHeight: 56)
                     RowDivider()
-                    Toggle("chip.underbody", isOn: $setup.draft.underbody).frame(minHeight: 56)
+                    Toggle(L("chip.underbody").sentenceCased, isOn: $setup.draft.underbody).frame(minHeight: 56)
                 }
                 .tint(Theme.green)
                 .padding(.horizontal, Theme.inset).padding(.bottom, 20)
@@ -172,6 +178,7 @@ struct AlertsSettingsScreen: View {
     @EnvironmentObject private var model: AppModel
     @EnvironmentObject private var setup: WashSetup
     @Environment(\.dismiss) private var dismiss
+    @State private var refused = false
 
     var body: some View {
         VStack(spacing: 0) {
@@ -181,9 +188,21 @@ struct AlertsSettingsScreen: View {
                     Text("ob3.body").foregroundStyle(Theme.muted).padding(.bottom, 16)
                     AlertPreviewCard(city: model.cityLabel, time: setup.draft.reminderHour, minute: setup.draft.reminderMinute)
                     Toggle("settings.push", isOn: Binding(get: { setup.draft.alerts }, set: { on in
-                        if on { Task { setup.draft.alerts = await AlertScheduler.requestPermission() } } else { setup.draft.alerts = false }
+                        if on {
+                            Task {
+                                let ok = await AlertScheduler.requestPermission()
+                                setup.draft.alerts = ok; refused = !ok
+                            }
+                        } else { setup.draft.alerts = false }
                     }))
                     .frame(minHeight: 56).padding(.top, 12).tint(Theme.green)
+                    if refused {
+                        // iOS asks only once; after a "no" the switch can only be turned on in iOS Settings.
+                        Button("city.openSettings") {
+                            if let url = URL(string: UIApplication.openNotificationSettingsURLString) { UIApplication.shared.open(url) }
+                        }
+                        .foregroundStyle(Theme.link).frame(minHeight: 44)
+                    }
                     if setup.draft.alerts { AlertControls(prefs: $setup.draft) }
                 }
                 .padding(.horizontal, Theme.inset)

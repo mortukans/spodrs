@@ -68,6 +68,11 @@ enum Tier: String, Codable, Hashable, CaseIterable {
     }
 }
 
+extension String {
+    /// "ar apakšas mazgāšanu" → "Ar apakšas mazgāšanu" when it stands alone.
+    var sentenceCased: String { prefix(1).uppercased() + dropFirst() }
+}
+
 /// Localised string for a catalog key (runtime keys such as "reason.salt").
 func L(_ key: String) -> String { NSLocalizedString(key, comment: "") }
 func L(_ key: String, _ args: CVarArg...) -> String {

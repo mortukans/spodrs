@@ -5028,6 +5028,40 @@
           }
         }
       }
+    },
+    "reason.snowingNow": {
+      "localizations": {
+        "lv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Šobrīd snieg"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Snowing now"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "place.unverified": {
+      "localizations": {
+        "lv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dati vēl nav pārbaudīti."
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Not yet verified."
+          }
+        }
+      },
+      "extractionState": "manual"
     }
   }
 }

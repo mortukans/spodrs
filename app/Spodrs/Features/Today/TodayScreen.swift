@@ -59,9 +59,30 @@ enum TodayCopy {
         return .clear
     }
 
+    /// The words for one reason, true for the day shown. The engine's keys are written for "today, rain":
+    /// "Rīt līs" would be the wrong day on tomorrow's page, and wrong weather when it snows.
+    static func wording(_ key: String, day: DayIndex, bundle: ForecastBundle, offset: Int, now: Date) -> String {
+        guard ["reason.rainingNow", "reason.rain24", "reason.rain48", "reason.snow", "reason.dayRain"].contains(key) else { return key }
+        if key == "reason.rainingNow" { return bundle.snowing(at: now) ? "reason.snowingNow" : key }
+        guard let best = day.hourly.first(where: { $0.index == day.index })?.time,
+              let i = bundle.hours.firstIndex(where: { $0.time == best }) else { return key }
+        func after(_ a: Int, _ b: Int) -> [WashIndex.Hour] { (a...b).compactMap { bundle.hours[safe: i + $0] } }
+        let tomorrow = ForecastService.dayString(ForecastService.midnight(now, offset: offset + 1))
+        let next = key == "reason.rain48" ? after(25, 48) : key == "reason.snow" ? after(1, 48)
+            : key == "reason.rain24" ? after(1, 24) : bundle.dayHours(day.date).filter { $0.precipMm >= WashIndex.Rules.wetMm }
+        let snow = next.filter(Weather.isSnow)
+        if offset > 0 { return snow.isEmpty ? key.replacingOccurrences(of: "reason.", with: "factor.") : "factor.snow" }
+        if !snow.isEmpty { return key != "reason.dayRain" && snow.contains { $0.time.hasPrefix(tomorrow) } ? "reason.snow" : "reason.snowExpected" }
+        if key == "reason.rain24" {
+            let top = next.map(\.precipProb).max() ?? 0
+            return next.contains { $0.precipProb == top && $0.time.hasPrefix(tomorrow) } ? key : "reason.dayRain"
+        }
+        return key
+    }
+
     /// Reason line: 1–2 parts, " · ". Second part starts lower-case in Latvian ("Šobrīd līst · uz ceļiem sāls").
-    static func reason(_ day: DayIndex) -> String {
-        let keys = day.reasonKeys
+    static func reason(_ day: DayIndex, bundle: ForecastBundle, offset: Int, now: Date = Date()) -> String {
+        let keys = day.reasonKeys.map { wording($0, day: day, bundle: bundle, offset: offset, now: now) }
         if keys == ["reason.salt"] && (day.tier == .good || day.tier == .excellent) {
             return L("reason.saltTemp", Format.signed(day.tempAtBest))
         }
@@ -92,6 +113,13 @@ enum TodayCopy {
 }
 
 extension Format {
+    /// "14:20" today, "24.12. 14:20" for an older forecast.
+    static func saved(_ date: Date, now: Date = Date()) -> String {
+        let day = ForecastService.dayString(date)
+        guard day != ForecastService.dayString(now) else { return time(date) }
+        return "\(day.suffix(2)).\(day.dropFirst(5).prefix(2)). \(time(date))"
+    }
+
     static func signed(_ t: Double) -> String {
         let n = Int(t.rounded()); return n > 0 ? "+\(n)" : "\(n)"
     }
@@ -119,8 +147,10 @@ struct TodayContent: View {
         let scene = TodayCopy.scene(today, bundle: bundle, rainingNow: bundle.response.rainingNow)
         let weather = bundle.weather(for: today.date)
         let verdict = L(today.tier.key)
-        let reason = TodayCopy.reason(today)
+        let reason = TodayCopy.reason(today, bundle: bundle, offset: 0)
         let degrees = Format.degrees(bundle.response.currentTemp)
+        // Only the weather service failing (phone online) must not lock the map.
+        let noMap = offline && !model.online
 
         GeometryReader { geo in
             let compact = geo.size.height < 630
@@ -144,7 +174,7 @@ struct TodayContent: View {
                             RoundIconButton(systemImage: "slider.horizontal.3", label: "settings.title", material: true, action: openSettings)
                         }
                         if offline {
-                            Text(verbatim: L("offline.title", Format.time(bundle.savedAt)))
+                            Text(verbatim: L("offline.title", Format.saved(bundle.savedAt)))
                                 .font(.footnote.weight(.semibold)).padding(.horizontal, 12).padding(.vertical, 6)
                                 .background(.regularMaterial, in: Capsule())
                         }
@@ -165,7 +195,7 @@ struct TodayContent: View {
                         .accessibilityElement(children: .ignore)
                         .accessibilityLabel(Text(verbatim: L("today.accessibility", Int64(today.index), verdict, reason, L(weather.labelKey), degrees)))
                         .accessibilityAddTraits(.isButton)
-                        Color.clear.frame(height: geo.size.width * 0.49)
+                        Color.clear.frame(height: geo.size.width * 0.44)
                     }
                     .padding(.horizontal, Theme.inset)
                     .padding(.top, 6)
@@ -190,12 +220,12 @@ struct TodayContent: View {
                                         degrees: Format.degrees(day.tempAtBest), compact: compact, animate: appeared,
                                         delay: Double(i) * 0.08) { showDay(i) }
                         }
-                        PrimaryButton(title: TodayCopy.actionKey(advice, offline: offline), systemImage: "map") {
+                        PrimaryButton(title: TodayCopy.actionKey(advice, offline: noMap), systemImage: "map") {
                             model.openMap(day: 0)
                         }
-                        .disabled(offline).opacity(offline ? 0.4 : 1)
+                        .disabled(noMap).opacity(noMap ? 0.4 : 1)
                         .padding(.top, 16).padding(.bottom, 10)
-                        if offline {
+                        if noMap {
                             Text("offline.body").font(.footnote).foregroundStyle(Theme.muted).frame(maxWidth: .infinity)
                         } else {
                             if let hint = TodayCopy.hintKey(advice) {

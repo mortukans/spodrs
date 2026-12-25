@@ -104,11 +104,13 @@ struct ScreenHeader: View {
 struct StepHeader: View {
     let step: Int
     var back: (() -> Void)?
+    var onMap = false      // 02: readable over the map
     var body: some View {
         HStack {
             Button { back?() } label: {
                 Image(systemName: "chevron.left").font(.system(size: 20, weight: .medium))
                     .frame(width: 44, height: 44)
+                    .background { if onMap { Circle().fill(.regularMaterial) } }
             }
             .opacity(back == nil ? 0 : 1)
             .accessibilityLabel(Text("common.back"))
@@ -117,7 +119,8 @@ struct StepHeader: View {
             Spacer()
             Text(verbatim: L("common.stepShort", Int64(step)))
                 .font(.subheadline).foregroundStyle(Theme.muted).monospacedDigit()
-                .frame(width: 44, alignment: .trailing)
+                .frame(width: 44, height: onMap ? 34 : nil, alignment: onMap ? .center : .trailing)
+                .background { if onMap { Capsule().fill(.regularMaterial) } }
                 .accessibilityHidden(true)
         }
         .foregroundStyle(Theme.ink)

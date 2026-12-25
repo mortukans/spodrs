@@ -26,7 +26,7 @@ struct DayDetailScreen: View {
                         .padding(.top, 28)
                         .accessibilityElement(children: .combine)
                         Text(LocalizedStringKey(day.tier.key)).font(.title2.bold())
-                        Text(TodayCopy.reason(day)).foregroundStyle(Theme.muted).padding(.top, 2)
+                        Text(TodayCopy.reason(day, bundle: bundle, offset: offset)).foregroundStyle(Theme.muted).padding(.top, 2)
 
                         RowDivider().padding(.vertical, 22)
 
