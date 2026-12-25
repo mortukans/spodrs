@@ -21,8 +21,8 @@ struct OnboardingFlow: View {
             case .methods: MethodsStep(next: { go(.distance) }, back: { go(.welcome) }).transition(move)
             case .distance: DistanceStep(next: { go(.location) }, back: { go(.methods) }).transition(move)
             case .location:
-                LocationStep(next: { go(.alerts) }, back: { go(.distance) },
-                             chooseCity: { citySheet = true }, denied: { deniedSheet = true }).transition(move)
+                LocationStep(next: { if step == .location { go(.alerts) } }, back: { go(.distance) },
+                             chooseCity: { citySheet = true }, denied: { if step == .location { deniedSheet = true } }).transition(move)
             case .alerts: AlertsStep(next: { go(.review) }, back: { go(.location) }).transition(move)
             case .review: ReviewStep(edit: { go($0) }, back: { go(.alerts) }, finish: finish).transition(move)
             }
@@ -271,7 +271,7 @@ struct LocationStep: View {
                     Task {
                         let ok = await model.useGPS()
                         busy = false
-                        if ok { next() } else { denied() }
+                        if ok == true { next() } else if ok == false { denied() }   // nil: a city was chosen meanwhile
                     }
                 }
                 .disabled(busy)

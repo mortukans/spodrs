@@ -89,15 +89,18 @@ final class LocationService: NSObject, ObservableObject, CLLocationManagerDelega
             Task { [weak self] in
                 try? await Task.sleep(nanoseconds: 12_000_000_000)
                 guard let self, let w = self.waiters.removeValue(forKey: id) else { return }
-                w.resume(returning: self.last)
+                w.resume(returning: self.recent)
             }
         }
     }
 
+    /// When the phone finds no position, an earlier one counts only for a few minutes: the car may be in another town by now.
+    private var recent: CLLocation? { last.flatMap { Date().timeIntervalSince($0.timestamp) < 10 * 60 ? $0 : nil } }
+
     private func finish(_ l: CLLocation?) {
         if let l { last = l }
         let w = waiters; waiters = [:]
-        w.values.forEach { $0.resume(returning: l ?? last) }
+        w.values.forEach { $0.resume(returning: l ?? recent) }
     }
 
     nonisolated func locationManagerDidChangeAuthorization(_ m: CLLocationManager) {
@@ -151,6 +154,19 @@ final class Favourites: ObservableObject {
 
 // MARK: - Tomorrow alert (spec §9), on-phone version
 
+/// The part of the notification centre used here, so tests can put their own in its place.
+protocol AlertCenter {
+    func pendingIds() async -> [String]
+    func remove(_ ids: [String])
+    func schedule(_ r: UNNotificationRequest) async throws
+}
+
+extension UNUserNotificationCenter: AlertCenter {
+    func pendingIds() async -> [String] { await pendingNotificationRequests().map(\.identifier) }
+    func remove(_ ids: [String]) { removePendingNotificationRequests(withIdentifiers: ids) }
+    func schedule(_ r: UNNotificationRequest) async throws { try await add(r) }
+}
+
 /// With no server yet, the phone checks tomorrow's score itself: whenever a forecast is refreshed
 /// (app open or background refresh) it schedules one local notification for today's chosen time if
 /// tomorrow meets the minimum. Same text as the push (push.title / push.body), at most one per day.
@@ -162,17 +178,28 @@ enum AlertScheduler {
         (try? await UNUserNotificationCenter.current().requestAuthorization(options: [.alert, .sound, .badge])) ?? false
     }
 
-    static func reschedule(prefs: WashPreferences, bundle: ForecastBundle?, city: String, now: Date = Date()) async {
-        let center = UNUserNotificationCenter.current()
+    static var center: AlertCenter = UNUserNotificationCenter.current()   // replaced in tests
+    @MainActor private static var last: Task<Void, Never>?
+
+    /// One at a time, in the order of the calls: otherwise an earlier call could add its alert after a later one
+    /// (other city, alerts off) had already looked for alerts to cancel.
+    @MainActor static func reschedule(prefs: WashPreferences, bundle: ForecastBundle?, city: String, now: Date = Date()) async {
+        let before = last
+        let task = Task { await before?.value; await apply(prefs: prefs, bundle: bundle, city: city, now: now) }
+        last = task
+        await task.value
+    }
+
+    private static func apply(prefs: WashPreferences, bundle: ForecastBundle?, city: String, now: Date) async {
         let store = UserDefaults.standard
-        let pending = await center.pendingNotificationRequests().map(\.identifier).filter { $0.hasPrefix(prefix) }
+        let pending = await center.pendingIds().filter { $0.hasPrefix(prefix) }
         guard let plan = Self.plan(prefs: prefs, bundle: bundle, now: now, lastFire: store.object(forKey: fireKey) as? Date) else {
-            center.removePendingNotificationRequests(withIdentifiers: pending)
+            center.remove(pending)
             // What was cancelled was never shown, so it must not count as today's alert.
             if let f = store.object(forKey: fireKey) as? Date, f > now { store.removeObject(forKey: fireKey) }
             return
         }
-        center.removePendingNotificationRequests(withIdentifiers: pending.filter { $0 != plan.id })
+        center.remove(pending.filter { $0 != plan.id })
 
         var cal = Calendar(identifier: .gregorian); cal.timeZone = ForecastService.riga
         let text = WashCopy.tomorrow(score: plan.score, city: city, start: Format.hour(plan.start), end: Format.hour(plan.end))
@@ -181,7 +208,7 @@ enum AlertScheduler {
         content.userInfo = ["route": "tomorrow", "date": plan.washDate]
         let trigger = UNCalendarNotificationTrigger(dateMatching: cal.dateComponents(in: ForecastService.riga, from: plan.fire).filtered, repeats: false)
         do {
-            try await center.add(UNNotificationRequest(identifier: plan.id, content: content, trigger: trigger))
+            try await center.schedule(UNNotificationRequest(identifier: plan.id, content: content, trigger: trigger))
             store.set(plan.fire, forKey: fireKey)
         } catch {}
     }

@@ -118,7 +118,7 @@ struct SettingsScreen: View {
                     switch r {
                     case .preferences: PreferencesScreen()
                     case .alerts: AlertsSettingsScreen()
-                    case .city: CityScreen(pushed: true) { c in model.choose(c); try? setup.finish(); path.removeLast(); Task { await model.refresh(force: true) } }
+                    case .city: CityScreen(pushed: true) { c in model.saveCity(c); path.removeLast(); Task { await model.refresh(force: true) } }
                     case .guide: GuideScreen()
                     case .privacy: PrivacyScreen()
                     case .reset: ResetScreen()
@@ -280,7 +280,7 @@ struct CityScreen: View {
                         .background(Theme.soft, in: RoundedRectangle(cornerRadius: 18, style: .continuous))
                     if model.location.allowed || model.location.status == .notDetermined {
                         Button {
-                            Task { if await model.useGPS() { dismiss(); await model.refresh(force: true) } }
+                            Task { if await model.useGPS() == true { dismiss(); await model.refresh(force: true) } }
                         } label: {
                             Label("settings.myLocation", systemImage: "location").frame(maxWidth: .infinity, minHeight: 56, alignment: .leading)
                         }

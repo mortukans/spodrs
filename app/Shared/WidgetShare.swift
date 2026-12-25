@@ -39,7 +39,11 @@ struct WidgetShare: Codable, Equatable {
         return q
     }
 
+    /// Tests keep the share in memory (unsigned test builds have no keychain group).
+    static var stub: (load: () -> WidgetShare?, save: (WidgetShare) -> Void)?
+
     static func load() -> WidgetShare? {
+        if let stub { return stub.load() }
         var q = query()
         q[kSecReturnData as String] = true
         q[kSecMatchLimit as String] = kSecMatchLimitOne
@@ -50,6 +54,7 @@ struct WidgetShare: Codable, Equatable {
 
     /// Stores the share; `reload` asks WidgetKit to redraw (the app does, the widget itself does not).
     static func save(_ s: WidgetShare, reload: Bool = true) {
+        if let stub { stub.save(s); return }
         guard let data = try? JSONEncoder().encode(s) else { return }
         let attrs: [String: Any] = [
             kSecValueData as String: data,

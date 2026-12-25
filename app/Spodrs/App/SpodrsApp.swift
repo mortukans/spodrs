@@ -43,16 +43,8 @@ final class AppDelegate: NSObject, UIApplicationDelegate, UNUserNotificationCent
 
     static func handleRefresh(_ task: BGAppRefreshTask) {
         let work = Task { @MainActor in
-            let setup = WashSetup()
-            if let d = UserDefaults.standard.data(forKey: "spodrs.point"),
-               let p = try? JSONDecoder().decode(UserPoint.self, from: d),
-               let b = try? await ForecastService().fetch(lat: p.lat, lon: p.lon) {
-                ForecastCache.save(b)
-                // The widget and the alert get the same new forecast.
-                WidgetShare.save(WidgetShare(bundle: b, lat: p.lat, lon: p.lon, label: p.label))
-                await AlertScheduler.reschedule(prefs: setup.current, bundle: b, city: p.label)
-            }
-            AlertScheduler.scheduleRefresh(prefs: setup.current)
+            await AppModel.backgroundRefresh()
+            AlertScheduler.scheduleRefresh(prefs: WashSetup().current)
             task.setTaskCompleted(success: true)
         }
         task.expirationHandler = { work.cancel() }
