@@ -114,7 +114,11 @@ final class RaceTests: XCTestCase {
         XCTAssertEqual(share?.label, "Liepāja")
         XCTAssertEqual(share?.days.first?.index, 24)
         XCTAssertEqual(ForecastCache.load()?.response.cellId, cell(liepaja))
-        XCTAssertTrue(center.alerts.isEmpty)
+        // One alert, Liepāja's own (tomorrow 52), not the late one for Rīga (over 80).
+        XCTAssertEqual(center.alerts.count, 1)
+        let text = try XCTUnwrap(center.alerts.first?.content)
+        XCTAssertTrue(text.body.contains("Liepāja"), text.body)
+        XCTAssertTrue(text.title.contains("52"), text.title)
     }
 
     func testAlertsSwitchedOffDuringTheBackgroundRefreshStayOff() async throws {
