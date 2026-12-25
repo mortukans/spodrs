@@ -19,8 +19,10 @@ struct PlaceScreen: View {
         ScrollView {
             VStack(alignment: .leading, spacing: 0) {
                 ZStack(alignment: .top) {
-                    Image(place.offers.first?.type == .selfService ? "photo_bays" : "bay").resizable().scaledToFill()
-                        .frame(height: 300).frame(maxWidth: .infinity).clipped()
+                    // The photo fills a box of the screen's width; sized by itself it would widen the whole page.
+                    Color.clear.frame(height: 300)
+                        .overlay { Image(place.offers.first?.type == .selfService ? "photo_bays" : "bay").resizable().scaledToFill() }
+                        .clipped().allowsHitTesting(false)
                         .accessibilityHidden(true)
                     HStack {
                         RoundIconButton(systemImage: "chevron.left", label: "common.back", material: true) { dismiss() }
@@ -133,7 +135,7 @@ struct PlaceScreen: View {
     private var sourceText: String {
         if place.source == .osm { return L("place.sourceOsm") }
         if let d = place.verifiedAt { return L("place.source", Format.shortDate(d)) }
-        return ""
+        return place.verified ? "" : L("place.unverified")
     }
 }
 
