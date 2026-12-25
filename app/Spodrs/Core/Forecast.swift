@@ -9,6 +9,17 @@ struct ForecastBundle: Codable, Equatable {
     var longitude: Double
     var savedAt: Date
 
+    /// The same saved hours scored again for `now`: after midnight yesterday's "tomorrow" becomes today, and
+    /// the current temperature and "raining now" follow the clock. nil when the hours no longer reach far enough.
+    func current(now: Date = Date()) -> ForecastBundle? {
+        try? ForecastService.bundle(hours: hours, cellId: response.cellId, lat: latitude, lon: longitude, now: now, savedAt: savedAt)
+    }
+
+    func snowing(at now: Date) -> Bool {
+        let key = ForecastService.hourString(now)
+        return hours.first { $0.time == key }.map(Weather.isSnow) ?? false
+    }
+
     /// Hours 09…18 of a day (for the chart on screen 07).
     func dayHours(_ date: String) -> [WashIndex.Hour] {
         hours.filter { $0.time.hasPrefix(date) && (9...18).contains(WashIndex.hourOf($0.time)) }
@@ -27,9 +38,11 @@ extension IndexResponse: Equatable {
 }
 
 enum Weather {
+    static func isSnow(_ h: WashIndex.Hour) -> Bool { h.snowfallCm > 0 || WashIndex.Rules.snowCodes.contains(h.weatherCode) }
+
     static func summary(_ hours: [WashIndex.Hour]) -> (symbol: String, labelKey: String) {
         guard !hours.isEmpty else { return ("cloud", "weather.cloud") }
-        if hours.contains(where: { $0.snowfallCm > 0 || WashIndex.Rules.snowCodes.contains($0.weatherCode) }) {
+        if hours.contains(where: isSnow) {
             return ("cloud.snow", "weather.snow")
         }
         if hours.contains(where: { $0.precipMm >= 0.1 || (51...67).contains($0.weatherCode) || (80...82).contains($0.weatherCode) }) {
@@ -47,6 +60,8 @@ enum ForecastError: Error { case network, decoding, empty }
 struct ForecastService {
     static let riga = TimeZone(identifier: "Europe/Riga")!
     var session: URLSession = .shared
+    /// Tests and screenshot runs give the hours directly instead of asking Open-Meteo.
+    var stub: ((_ cell: String, _ now: Date) async throws -> [WashIndex.Hour])?
 
     /// Weather grid cell (spec §8): floor(lat/0.1)_floor(lon/0.15); the forecast is taken at its centre.
     static func cell(lat: Double, lon: Double) -> (id: String, lat: Double, lon: Double) {
@@ -61,6 +76,13 @@ struct ForecastService {
         return String(format: "%04d-%02d-%02d", c.year ?? 0, c.month ?? 0, c.day ?? 0)
     }
 
+    /// 00:00 in Riga, `offset` days from `date`.
+    static func midnight(_ date: Date, offset: Int = 0) -> Date {
+        var cal = Calendar(identifier: .gregorian); cal.timeZone = riga
+        let start = cal.startOfDay(for: date)
+        return cal.date(byAdding: .day, value: offset, to: start) ?? start
+    }
+
     static func hourString(_ date: Date) -> String {
         var cal = Calendar(identifier: .gregorian); cal.timeZone = riga
         let c = cal.dateComponents([.year, .month, .day, .hour], from: date)
@@ -69,6 +91,7 @@ struct ForecastService {
 
     func fetch(lat: Double, lon: Double, now: Date = Date()) async throws -> ForecastBundle {
         let cell = Self.cell(lat: lat, lon: lon)
+        if let stub { return try await Self.bundle(hours: stub(cell.id, now), cellId: cell.id, lat: cell.lat, lon: cell.lon, now: now) }
         var weather = URLComponents(string: "https://api.open-meteo.com/v1/forecast")!
         weather.queryItems = [
             .init(name: "latitude", value: String(format: "%.3f", cell.lat)),
@@ -157,18 +180,25 @@ struct ForecastService {
         return out
     }
 
-    static func bundle(hours: [WashIndex.Hour], cellId: String, lat: Double, lon: Double, now: Date) throws -> ForecastBundle {
+    static func bundle(hours: [WashIndex.Hour], cellId: String, lat: Double, lon: Double, now: Date, savedAt: Date? = nil) throws -> ForecastBundle {
         let nowKey = hourString(now)
         let nowIndex = hours.firstIndex { $0.time == nowKey }
-        let days = (0..<3).compactMap { WashIndex.scoreDay(hours, date: dayString(now, offset: $0), nowIndex: $0 == 0 ? nowIndex : nil) }
+        // A day counts only while the hours reach 48 h past its last start hour (spec §5.2). Without this an old
+        // forecast would score too high: missing hours look dry.
+        let days = (0..<3).filter { covers(hours, dayString(now, offset: $0)) }.compactMap { WashIndex.scoreDay(hours, date: dayString(now, offset: $0), nowIndex: $0 == 0 ? nowIndex : nil) }
         guard !days.isEmpty else { throw ForecastError.empty }
         let current = nowIndex.map { hours[$0] }
         let response = IndexResponse(
-            cellId: cellId, updatedAt: now,
+            cellId: cellId, updatedAt: savedAt ?? now,
             rainingNow: (current?.precipMm ?? 0) >= WashIndex.Rules.wetMm,
             currentTemp: current?.temp ?? days[0].tempAtBest,
             days: days)
-        return ForecastBundle(response: response, hours: hours, latitude: lat, longitude: lon, savedAt: now)
+        return ForecastBundle(response: response, hours: hours, latitude: lat, longitude: lon, savedAt: savedAt ?? now)
+    }
+
+    private static func covers(_ hours: [WashIndex.Hour], _ date: String) -> Bool {
+        guard let last = hours.lastIndex(where: { $0.time.hasPrefix(date) && WashIndex.hourOf($0.time) <= WashIndex.Rules.windowLastHour }) else { return false }
+        return last + 48 < hours.count
     }
 }
 

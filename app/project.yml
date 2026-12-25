@@ -110,11 +110,13 @@ targets:
     deploymentTarget: "17.0"
     sources:
       - path: SpodrsTests
+      - path: SpodrsWidget/WidgetViews.swift
     dependencies:
       - target: Spodrs
     settings:
       base:
         PRODUCT_BUNDLE_IDENTIFIER: lv.spodrs.app.tests
+        SWIFT_ACTIVE_COMPILATION_CONDITIONS: "$(inherited) SPODRS_TESTS"
         GENERATE_INFOPLIST_FILE: YES
         TEST_HOST: $(BUILT_PRODUCTS_DIR)/Spodrs.app/Spodrs
         BUNDLE_LOADER: $(TEST_HOST)

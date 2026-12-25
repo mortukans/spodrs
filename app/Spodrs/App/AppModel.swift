@@ -12,6 +12,7 @@ struct MapFilterState: Equatable {
     var underbody = false
     var types: Set<WashType> = []    // empty = Visi veidi
     var query = ""
+    var anyDistance = false          // set when clearing filters found nothing within the saved radius
 
     var activeCount: Int {
         [!suitableOnly, openNow, alwaysOpen, underbody, !types.isEmpty].filter { $0 }.count
@@ -42,9 +43,14 @@ final class AppModel: ObservableObject {
     @Published var showOnboardingAgain = false
 
     private let monitor = NWPathMonitor()
-    private let service = ForecastService()
+    private let service: ForecastService
+    private let clock: () -> Date
+    private var inFlight: (cell: String, task: Task<Void, Never>)?
+    private var locatedAt = Date.distantPast
 
-    init(setup: WashSetup? = nil) {
+    init(setup: WashSetup? = nil, service: ForecastService = ForecastService(), online: Bool? = nil, clock: @escaping () -> Date = Date.init) {
+        self.service = service
+        self.clock = clock
         self.setup = setup ?? WashSetup()
         places = PlaceStore()
         location = LocationService()
@@ -52,13 +58,24 @@ final class AppModel: ObservableObject {
         if let d = UserDefaults.standard.data(forKey: "spodrs.point"), let p = try? JSONDecoder().decode(UserPoint.self, from: d) {
             point = p
         }
-        if let cached = ForecastCache.load() { forecast = .loaded(cached) }
+        if let point, let cached = usable(at: point) { forecast = .loaded(cached) }
         resetFilters()
+        if let online { self.online = online; return }   // fixed in tests
         monitor.pathUpdateHandler = { [weak self] path in
             let ok = path.status == .satisfied
-            Task { @MainActor in self?.online = ok }
+            Task { @MainActor in self?.setOnline(ok) }
         }
         monitor.start(queue: DispatchQueue(label: "spodrs.net"))
+    }
+
+    private func setOnline(_ ok: Bool) {
+        let cameBack = ok && !online
+        online = ok
+        guard cameBack else { return }
+        switch forecast {
+        case .offline, .failed: Task { await refresh(force: true) }
+        default: break
+        }
     }
 
     private func savePoint() {
@@ -76,6 +93,8 @@ final class AppModel: ObservableObject {
     var days: [DayIndex] { bundle?.response.days ?? [] }
     var rainingNow: Bool { bundle?.response.rainingNow ?? false }
 
+    var snowingNow: Bool { bundle?.snowing(at: clock()) ?? false }
+
     func day(_ offset: Int) -> DayIndex? { days[safe: offset] }
 
     func advice(_ offset: Int) -> Advice? {
@@ -85,26 +104,78 @@ final class AppModel: ObservableObject {
 
     // MARK: forecast
 
+    private static func cellId(_ p: UserPoint) -> String { ForecastService.cell(lat: p.lat, lon: p.lon).id }
+
+    /// The newest saved forecast for this place (memory or disk: the background refresh writes the disk copy),
+    /// scored for the current day. nil for another place or when it is too old to score today.
+    private func usable(at p: UserPoint) -> ForecastBundle? {
+        let id = Self.cellId(p)
+        return [bundle, ForecastCache.load()].compactMap { $0 }
+            .filter { $0.response.cellId == id }
+            .max { $0.savedAt < $1.savedAt }?
+            .current(now: clock())
+    }
+
+    private func show(_ s: ForecastState) { if forecast != s { forecast = s } }
+
     func refresh(force: Bool = false) async {
         guard let p = point else { return }
-        if !force, let b = bundle, Date().timeIntervalSince(b.savedAt) < 30 * 60,
-           ForecastService.cell(lat: p.lat, lon: p.lon).id == b.response.cellId,
-           b.response.days.first?.date == ForecastService.dayString(Date()) {
-            WidgetShare.save(WidgetShare(bundle: b, lat: p.lat, lon: p.lon, label: cityLabel))
-            return
+        let cell = Self.cellId(p)
+        let saved = usable(at: p)
+        if let saved {
+            if case .offline = forecast { show(.offline(saved)) } else { show(.loaded(saved)) }
+            if !force, (0..<30 * 60).contains(clock().timeIntervalSince(saved.savedAt)) {
+                show(.loaded(saved))
+                await publish(saved, for: p)
+                return
+            }
+        } else {
+            show(.loading)
         }
-        if bundle == nil { forecast = .loading }
-        do {
-            let b = try await service.fetch(lat: p.lat, lon: p.lon)
-            ForecastCache.save(b)
-            forecast = .loaded(b)
-        } catch {
-            if let cached = ForecastCache.load(), !online || error as? ForecastError == .network { forecast = .offline(cached) }
-            else { forecast = .failed }
+        // One request per place at a time. It runs in its own task, so leaving a screen cannot cancel it half-way.
+        if let running = inFlight, running.cell == cell { await running.task.value; return }
+        let task = Task { await load(p, cell: cell) }
+        inFlight = (cell, task)
+        await task.value
+    }
+
+    private func load(_ p: UserPoint, cell: String) async {
+        let fresh = try? await service.fetch(lat: p.lat, lon: p.lon, now: clock())
+        if inFlight?.cell == cell { inFlight = nil }
+        // Another place was chosen while this was loading: its own request decides what is shown.
+        guard let here = point, Self.cellId(here) == cell else { return }
+        if let fresh {
+            ForecastCache.save(fresh)
+            show(.loaded(fresh))
+        } else if let saved = usable(at: here) {
+            show(.offline(saved))
+        } else {
+            show(.failed)
         }
-        if let b = bundle { WidgetShare.save(WidgetShare(bundle: b, lat: p.lat, lon: p.lon, label: cityLabel)) }
-        await AlertScheduler.reschedule(prefs: prefs, bundle: bundle, city: cityLabel)
+        await publish(bundle, for: here)
+    }
+
+    /// The widget and the alert always get exactly the forecast that Today shows.
+    private func publish(_ b: ForecastBundle?, for p: UserPoint) async {
+        let share = b.map { WidgetShare(bundle: $0, lat: p.lat, lon: p.lon, label: p.label) }
+            // Nothing for this place yet: the widget must not keep the previous place's score. It fetches by itself.
+            ?? WidgetShare(lat: p.lat, lon: p.lon, label: p.label, days: [], bestStart: nil, bestEnd: nil, symbol: nil, savedAt: .distantPast)
+        if WidgetShare.load() != share { WidgetShare.save(share) }
+        await AlertScheduler.reschedule(prefs: prefs, bundle: b, city: p.label, now: clock())
         AlertScheduler.scheduleRefresh(prefs: prefs)
+    }
+
+    /// App opened or back in front: refresh, and follow the phone when "Mana vieta" is the chosen place.
+    func activate() async {
+        await refresh()
+        guard let p = point, p.isGPS, location.allowed, clock().timeIntervalSince(locatedAt) > 10 * 60 else { return }
+        locatedAt = clock()
+        guard let l = await location.requestAndLocate(),
+              l.distance(from: CLLocation(latitude: p.lat, longitude: p.lon)) > 500 else { return }
+        let label = await LocationService.label(for: l)
+        guard point == p else { return }   // a city was chosen meanwhile
+        point = UserPoint(lat: l.coordinate.latitude, lon: l.coordinate.longitude, label: label, isGPS: true)
+        await refresh()
     }
 
     // MARK: location
@@ -112,6 +183,7 @@ final class AppModel: ObservableObject {
     func useGPS() async -> Bool {
         guard let l = await location.requestAndLocate() else { return false }
         let label = await LocationService.label(for: l)
+        locatedAt = clock()
         point = UserPoint(lat: l.coordinate.latitude, lon: l.coordinate.longitude, label: label, isGPS: true)
         return true
     }
@@ -130,6 +202,14 @@ final class AppModel: ObservableObject {
         filters = MapFilterState(suitableOnly: true, openNow: p.openNow, alwaysOpen: false, underbody: p.underbody, types: p.methods, query: "")
     }
 
+    /// "Notīrīt filtrus" must always lead somewhere: when even the weather rules or the saved radius
+    /// leave nothing (few places offer underbody washing), those are lifted too.
+    func clearFilters() {
+        filters = MapFilterState()
+        if results().isEmpty { filters.suitableOnly = false }
+        if results().isEmpty { filters.anyDistance = true }
+    }
+
     /// Does `l` pass the weather rules for `offset` with the chosen types (spec §5.5: same offer)?
     func suitable(_ l: WashLocation, offset: Int, types: Set<WashType>) -> Bool {
         guard let a = advice(offset) else { return true }
@@ -142,9 +222,9 @@ final class AppModel: ObservableObject {
         let f = f ?? filters
         let advice = advice(day)
         let applyOpenNow = f.openNow && day == 0 && !mapFromAlert
-        let radius = setup.current.radiusKm
+        let radius = f.anyDistance ? nil : setup.current.radiusKm
         let q = f.query.trimmingCharacters(in: .whitespaces).folding(options: [.diacriticInsensitive, .caseInsensitive], locale: nil)
-        let now = Date()
+        let now = clock()
         let xs = nearby.filter { l in
             if let radius, let d = l.distanceM, d > Double(radius) * 1000 { return false }
             if !f.types.isEmpty && !l.offers.contains(where: { f.types.contains($0.type) }) { return false }
@@ -191,8 +271,12 @@ final class AppModel: ObservableObject {
         tab = .today
     }
 
-    func handleNotification(route: String?) {
-        if route == "tomorrow" { openMap(day: 1, fromAlert: true) }
+    /// The alert is about one calendar day: tapped the next morning that day is already "today".
+    func handleNotification(route: String?, date: String? = nil) {
+        guard route == "tomorrow" else { return }
+        let offset = date.map { d in (0..<3).first { ForecastService.dayString(clock(), offset: $0) == d } } ?? 1
+        guard let offset else { returnToToday(); return }   // an old alert: that day is over
+        openMap(day: offset, fromAlert: offset > 0)
     }
 
     // MARK: settings

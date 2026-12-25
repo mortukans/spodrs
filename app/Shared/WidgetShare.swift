@@ -82,6 +82,12 @@ extension WidgetShare {
         return days.filter { $0.date >= today }
     }
 
+    /// When the widget has to redraw without new data: now and every Riga midnight the saved days cross.
+    func timelineDates(now: Date = Date()) -> [Date] {
+        let ahead = current(now: now).count
+        return [now] + (ahead > 0 ? (1...ahead).map { ForecastService.midnight(now, offset: $0) } : [])
+    }
+
     /// Recent enough to show without fetching again.
     func isFresh(now: Date = Date()) -> Bool {
         now.timeIntervalSince(savedAt) < 60 * 60 && days.first?.date == ForecastService.dayString(now)

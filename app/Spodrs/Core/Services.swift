@@ -58,7 +58,8 @@ final class LocationService: NSObject, ObservableObject, CLLocationManagerDelega
     @Published private(set) var status: CLAuthorizationStatus
     @Published private(set) var last: CLLocation?
     private let manager = CLLocationManager()
-    private var waiters: [CheckedContinuation<CLLocation?, Never>] = []
+    private var waiters: [UUID: CheckedContinuation<CLLocation?, Never>] = [:]
+    private var answers: [CheckedContinuation<Void, Never>] = []
 
     override init() {
         status = manager.authorizationStatus
@@ -72,31 +73,40 @@ final class LocationService: NSObject, ObservableObject, CLLocationManagerDelega
 
     /// Asks for permission only when the user chose "Izmantot manu atrašanās vietu" (spec §3).
     func requestAndLocate() async -> CLLocation? {
-        if status == .notDetermined { manager.requestWhenInUseAuthorization() }
-        else if !allowed { return nil }
+        if status == .notDetermined {
+            // The person may take their time with the question: no time limit here.
+            await withCheckedContinuation { c in
+                answers.append(c)
+                manager.requestWhenInUseAuthorization()
+            }
+        }
+        guard allowed else { return nil }
+        let id = UUID()
         return await withCheckedContinuation { c in
-            waiters.append(c)
-            if allowed { manager.requestLocation() }
-            // Fails soft after 12 s.
+            waiters[id] = c
+            manager.requestLocation()
+            // Fails soft after 12 s, this request only.
             Task { [weak self] in
                 try? await Task.sleep(nanoseconds: 12_000_000_000)
-                self?.finish(nil)
+                guard let self, let w = self.waiters.removeValue(forKey: id) else { return }
+                w.resume(returning: self.last)
             }
         }
     }
 
     private func finish(_ l: CLLocation?) {
         if let l { last = l }
-        let w = waiters; waiters = []
-        w.forEach { $0.resume(returning: l ?? last) }
+        let w = waiters; waiters = [:]
+        w.values.forEach { $0.resume(returning: l ?? last) }
     }
 
     nonisolated func locationManagerDidChangeAuthorization(_ m: CLLocationManager) {
         let s = m.authorizationStatus
         Task { @MainActor in
             self.status = s
-            if self.allowed, !self.waiters.isEmpty { self.manager.requestLocation() }
-            if self.denied { self.finish(nil) }
+            guard s != .notDetermined else { return }
+            let a = self.answers; self.answers = []
+            a.forEach { $0.resume() }
         }
     }
     nonisolated func locationManager(_ m: CLLocationManager, didUpdateLocations locations: [CLLocation]) {
@@ -154,31 +164,53 @@ enum AlertScheduler {
 
     static func reschedule(prefs: WashPreferences, bundle: ForecastBundle?, city: String, now: Date = Date()) async {
         let center = UNUserNotificationCenter.current()
+        let store = UserDefaults.standard
         let pending = await center.pendingNotificationRequests().map(\.identifier).filter { $0.hasPrefix(prefix) }
-        guard prefs.alerts, let bundle, bundle.response.days.count > 1 else {
-            center.removePendingNotificationRequests(withIdentifiers: pending); return
+        guard let plan = Self.plan(prefs: prefs, bundle: bundle, now: now, lastFire: store.object(forKey: fireKey) as? Date) else {
+            center.removePendingNotificationRequests(withIdentifiers: pending)
+            // What was cancelled was never shown, so it must not count as today's alert.
+            if let f = store.object(forKey: fireKey) as? Date, f > now { store.removeObject(forKey: fireKey) }
+            return
         }
+        center.removePendingNotificationRequests(withIdentifiers: pending.filter { $0 != plan.id })
+
+        var cal = Calendar(identifier: .gregorian); cal.timeZone = ForecastService.riga
+        let text = WashCopy.tomorrow(score: plan.score, city: city, start: Format.hour(plan.start), end: Format.hour(plan.end))
+        let content = UNMutableNotificationContent()
+        content.title = text.title; content.body = text.body; content.sound = .default
+        content.userInfo = ["route": "tomorrow", "date": plan.washDate]
+        let trigger = UNCalendarNotificationTrigger(dateMatching: cal.dateComponents(in: ForecastService.riga, from: plan.fire).filtered, repeats: false)
+        do {
+            try await center.add(UNNotificationRequest(identifier: plan.id, content: content, trigger: trigger))
+            store.set(plan.fire, forKey: fireKey)
+        } catch {}
+    }
+
+    private static let fireKey = "spodrs.alert.fireAt"
+
+    struct Plan: Equatable {
+        let id: String          // one per Riga day
+        let fire: Date
+        let washDate: String    // the day the score is for
+        let score: Int
+        let start: String
+        let end: String
+    }
+
+    /// Today's alert, or nil: alerts off, tomorrow below the minimum, the time has passed, or today's was already shown.
+    /// `lastFire` is when the last scheduled alert was (or is) due.
+    static func plan(prefs: WashPreferences, bundle: ForecastBundle?, now: Date, lastFire: Date?) -> Plan? {
         let today = ForecastService.dayString(now)
-        let tomorrow = bundle.response.days.first { $0.date == ForecastService.dayString(now, offset: 1) }
-        let id = prefix + today
-        center.removePendingNotificationRequests(withIdentifiers: pending.filter { $0 != id })
-        guard let tomorrow, tomorrow.index >= prefs.minimumScore else {
-            center.removePendingNotificationRequests(withIdentifiers: [id]); return
-        }
+        guard prefs.alerts,
+              let tomorrow = bundle?.response.days.first(where: { $0.date == ForecastService.dayString(now, offset: 1) }),
+              tomorrow.index >= prefs.minimumScore else { return nil }
+        if let lastFire, lastFire <= now, ForecastService.dayString(lastFire) == today { return nil }
         var cal = Calendar(identifier: .gregorian); cal.timeZone = ForecastService.riga
         var c = cal.dateComponents([.year, .month, .day], from: now)
         c.hour = prefs.reminderHour; c.minute = prefs.reminderMinute
-        guard let fire = cal.date(from: c), fire > now else { return }
-        if UserDefaults.standard.string(forKey: "spodrs.alert.lastSentOn") == today && !pending.contains(id) { return }
-
-        let text = WashCopy.tomorrow(score: tomorrow.index, city: city,
-                                     start: Format.hour(tomorrow.bestWindow.start), end: Format.hour(tomorrow.bestWindow.end))
-        let content = UNMutableNotificationContent()
-        content.title = text.title; content.body = text.body; content.sound = .default
-        content.userInfo = ["route": "tomorrow"]
-        let trigger = UNCalendarNotificationTrigger(dateMatching: cal.dateComponents(in: ForecastService.riga, from: fire).filtered, repeats: false)
-        try? await center.add(UNNotificationRequest(identifier: id, content: content, trigger: trigger))
-        UserDefaults.standard.set(today, forKey: "spodrs.alert.lastSentOn")
+        guard let fire = cal.date(from: c), fire > now else { return nil }
+        return Plan(id: prefix + today, fire: fire, washDate: tomorrow.date, score: tomorrow.index,
+                    start: tomorrow.bestWindow.start, end: tomorrow.bestWindow.end)
     }
 
     /// Ask iOS to wake the app before the alert time to refresh the forecast.
